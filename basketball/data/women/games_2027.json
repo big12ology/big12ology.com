@@ -3589,10 +3589,10 @@
   "tbd": false,
   "home": "Boston College",
   "away": "BYU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 56,
+  "ap": 79,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3608,7 +3608,8 @@
   "aseed": null,
   "tv": [
    "BallerTV"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401921215,
