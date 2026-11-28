@@ -1493,6 +1493,7 @@ season,team,week,date,opponent,conference_game,venue,attendance,capacity,pct_of_
 2026,Utah,6,2026-10-10,Kansas,true,Rice-Eccles Stadium,51467,51444,1.0004,false
 2026,Utah,8,2026-10-24,Houston,true,Rice-Eccles Stadium,51864,51444,1.0082,false
 2026,Utah,10,2026-11-07,BYU,true,Rice-Eccles Stadium,52901,51444,1.0283,false
+2026,Utah,13,2026-11-27,West Virginia,true,Rice-Eccles Stadium,51544,51444,1.0019,false
 2026,West Virginia,1,2026-09-05,Coastal Carolina,false,Milan Puskar Stadium,54158,60000,0.9026,false
 2026,West Virginia,2,2026-09-12,UT Martin,false,Milan Puskar Stadium,47049,60000,0.7842,false
 2026,West Virginia,4,2026-09-26,Oklahoma State,true,Milan Puskar Stadium,57756,60000,0.9626,false

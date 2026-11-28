@@ -3238,7 +3238,15 @@
       "espnId": 401856880,
       "conferenceGame": true,
       "opponent": "West Virginia",
-      "attendance": null
+      "attendance": 51544,
+      "pointsFor": 52,
+      "pointsAgainst": 28,
+      "attendanceSource": "ESPN gamepackage (not yet in CFBD)",
+      "weather": {
+        "tempF": 46,
+        "windMph": 2,
+        "precipIn": 0
+      }
     },
     {
       "team": "West Virginia",
@@ -3252,7 +3260,9 @@
       "role": "away",
       "venue": "Rice-Eccles Stadium",
       "city": "Salt Lake City",
-      "state": "UT"
+      "state": "UT",
+      "pointsFor": 28,
+      "pointsAgainst": 52
     },
     {
       "team": "Texas Tech",

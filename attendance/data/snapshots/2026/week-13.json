@@ -103,7 +103,7 @@
       "color": "#ea002a",
       "logo": "assets/logos/utah.svg",
       "multiVenue": false,
-      "games": 6,
+      "games": 7,
       "weeks": [
         {
           "week": 1,
@@ -134,10 +134,15 @@
           "week": 10,
           "attendance": 52901,
           "pct": 1.028322058937874
+        },
+        {
+          "week": 13,
+          "attendance": 51544,
+          "pct": 1.0019438612860587
         }
       ],
-      "total": 310663,
-      "pct": 1.0064762978513853
+      "total": 362207,
+      "pct": 1.0058288069134815
     },
     {
       "team": "Texas Tech",
@@ -816,10 +821,10 @@
     },
     {
       "week": 13,
-      "games": 1,
-      "attendance": 60229,
-      "capacity": 60229,
-      "pct": 1
+      "games": 2,
+      "attendance": 111773,
+      "capacity": 111673,
+      "pct": 1.0008954716001182
     },
     {
       "week": 14,
@@ -830,9 +835,9 @@
     }
   ],
   "totals": {
-    "games": 99,
-    "attendance": 4600094,
-    "capacity": 4940814,
-    "pct": 0.9310397031744162
+    "games": 100,
+    "attendance": 4651638,
+    "capacity": 4992258,
+    "pct": 0.931770353214918
   }
 }

@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "summary": {
-    "agree": 99
+    "agree": 100
   },
   "games": [
     {
@@ -1090,6 +1090,17 @@
       "espnId": 401856879,
       "ours": 60229,
       "espn": 60229,
+      "source": "ESPN gamepackage (not yet in CFBD)",
+      "status": "agree"
+    },
+    {
+      "team": "Utah",
+      "week": 13,
+      "opponent": "West Virginia",
+      "date": "2026-11-27",
+      "espnId": 401856880,
+      "ours": 51544,
+      "espn": 51544,
       "source": "ESPN gamepackage (not yet in CFBD)",
       "status": "agree"
     }
