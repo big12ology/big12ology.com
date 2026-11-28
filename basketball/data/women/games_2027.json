@@ -3535,10 +3535,10 @@
   "tbd": false,
   "home": "UCF",
   "away": "Central Michigan",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 80,
+  "ap": 64,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3552,7 +3552,8 @@
   "espn": "401919063",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [],
+  "src": "espn"
  },
  {
   "id": 401929184,
@@ -3560,10 +3561,10 @@
   "tbd": false,
   "home": "Oklahoma State",
   "away": "Massachusetts",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 92,
+  "ap": 63,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3579,7 +3580,8 @@
   "aseed": null,
   "tv": [
    "BDG Sports Live"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401906059,
