@@ -30,21 +30,6 @@
    },
    "week": 13
   },
-  "401856875": {
-   "away": "UCF",
-   "home": "Colorado",
-   "margin": -3.29,
-   "p_home": 0.404,
-   "spread": -2.5,
-   "systems": {
-    "Big12ology": -4.49,
-    "Elo": -5.22,
-    "FPI": -1.61,
-    "SP+": -1.9,
-    "SRS": -3.2
-   },
-   "week": 13
-  },
   "401856876": {
    "away": "Cincinnati",
    "home": "BYU",
@@ -74,29 +59,14 @@
     "SRS": 9.9
    },
    "week": 13
-  },
-  "401856878": {
-   "away": "Kansas State",
-   "home": "Iowa State",
-   "margin": 2.83,
-   "p_home": 0.582,
-   "spread": -4.0,
-   "systems": {
-    "Big12ology": 5.07,
-    "Elo": 3.07,
-    "FPI": 2.81,
-    "SP+": -1.9,
-    "SRS": 5.1
-   },
-   "week": 13
   }
  },
- "games_complete": 114,
- "generated": "2026-11-28T05:41:39+00:00",
+ "games_complete": 116,
+ "generated": "2026-11-28T22:31:56+00:00",
  "model": {
   "margin_sigma": 13.5,
   "n_sims": 40000,
-  "rating_sigma": 3.585,
+  "rating_sigma": 3.556,
   "systems": {
    "Big12ology": {
     "regressed": null,
@@ -123,35 +93,35 @@
  "season": 2026,
  "teams": {
   "Arizona": {
-   "exp_w": 5.803,
+   "exp_w": 5.808,
    "p_ccg": 0.0
   },
   "Arizona State": {
-   "exp_w": 4.197,
+   "exp_w": 4.192,
    "p_ccg": 0.0
   },
   "BYU": {
-   "exp_w": 6.862,
+   "exp_w": 6.866,
    "p_ccg": 0.0
   },
   "Baylor": {
-   "exp_w": 4.401,
+   "exp_w": 4.406,
    "p_ccg": 0.0
   },
   "Cincinnati": {
-   "exp_w": 3.138,
+   "exp_w": 3.134,
    "p_ccg": 0.0
   },
   "Colorado": {
-   "exp_w": 2.411,
+   "exp_w": 3.0,
    "p_ccg": 0.0
   },
   "Houston": {
-   "exp_w": 5.599,
+   "exp_w": 5.594,
    "p_ccg": 0.0
   },
   "Iowa State": {
-   "exp_w": 3.579,
+   "exp_w": 4.0,
    "p_ccg": 0.0
   },
   "Kansas": {
@@ -159,7 +129,7 @@
    "p_ccg": 0.0
   },
   "Kansas State": {
-   "exp_w": 1.421,
+   "exp_w": 1.0,
    "p_ccg": 0.0
   },
   "Oklahoma State": {
@@ -175,7 +145,7 @@
    "p_ccg": 1.0
   },
   "UCF": {
-   "exp_w": 4.589,
+   "exp_w": 4.0,
    "p_ccg": 0.0
   },
   "Utah": {

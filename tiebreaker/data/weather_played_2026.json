@@ -872,6 +872,22 @@
    "tempF": 65.8,
    "windMph": 7.5
   },
+  "401856875": {
+   "precipChance": 41.7,
+   "precipIn": 0.01,
+   "precipType": "rain",
+   "snowIn": 0.0,
+   "tempF": 51.6,
+   "windMph": 11.2
+  },
+  "401856878": {
+   "precipChance": 0.0,
+   "precipIn": 0.0,
+   "precipType": "rain",
+   "snowIn": 0.0,
+   "tempF": 52.3,
+   "windMph": 6.5
+  },
   "401856879": {
    "precipChance": 0.0,
    "precipIn": 0.0,
