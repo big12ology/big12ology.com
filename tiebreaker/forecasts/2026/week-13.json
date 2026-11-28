@@ -20,7 +20,7 @@
    "home": "Houston",
    "margin": 3.48,
    "p_home": 0.601,
-   "spread": -3.5,
+   "spread": -3.2,
    "systems": {
     "Big12ology": 5.91,
     "Elo": -0.93,
@@ -50,7 +50,7 @@
    "home": "Oklahoma State",
    "margin": 7.5,
    "p_home": 0.704,
-   "spread": -6.0,
+   "spread": -5.8,
    "systems": {
     "Big12ology": 10.02,
     "Elo": -0.26,
@@ -62,7 +62,7 @@
   }
  },
  "games_complete": 116,
- "generated": "2026-11-28T22:31:56+00:00",
+ "generated": "2026-11-28T22:43:01+00:00",
  "model": {
   "margin_sigma": 13.5,
   "n_sims": 40000,

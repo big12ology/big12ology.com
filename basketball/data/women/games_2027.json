@@ -3617,10 +3617,10 @@
   "tbd": false,
   "home": "Santa Clara",
   "away": "Texas Tech",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 75,
+  "ap": 73,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3636,7 +3636,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401916087,
