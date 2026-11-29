@@ -1,27 +1,11 @@
 {
- "games": {
-  "401856874": {
-   "away": "Baylor",
-   "home": "Houston",
-   "margin": 3.48,
-   "p_home": 0.601,
-   "spread": -3.2,
-   "systems": {
-    "Big12ology": 5.91,
-    "Elo": -0.93,
-    "FPI": 3.62,
-    "SP+": 4.5,
-    "SRS": 4.3
-   },
-   "week": 13
-  }
- },
- "games_complete": 119,
- "generated": "2026-11-29T06:01:57+00:00",
+ "games": {},
+ "games_complete": 120,
+ "generated": "2026-11-29T06:21:17+00:00",
  "model": {
   "margin_sigma": 13.5,
   "n_sims": 40000,
-  "rating_sigma": 3.514,
+  "rating_sigma": 3.5,
   "systems": {
    "Big12ology": {
     "regressed": null,
@@ -60,7 +44,7 @@
    "p_ccg": 0.0
   },
   "Baylor": {
-   "exp_w": 4.407,
+   "exp_w": 4.0,
    "p_ccg": 0.0
   },
   "Cincinnati": {
@@ -72,7 +56,7 @@
    "p_ccg": 0.0
   },
   "Houston": {
-   "exp_w": 5.593,
+   "exp_w": 6.0,
    "p_ccg": 0.0
   },
   "Iowa State": {
