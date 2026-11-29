@@ -3492,14 +3492,13 @@
   "venue_id": null,
   "city": "Cancun",
   "state": "Mexico",
-  "attendance": null,
+  "attendance": 300,
   "espn": "401903576",
   "hseed": null,
   "aseed": null,
   "tv": [
    "FloSports"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918005,
@@ -3520,23 +3519,22 @@
   "venue_id": null,
   "city": "Fort Myers",
   "state": "FL",
-  "attendance": null,
+  "attendance": 528,
   "espn": "401918005",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ION"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401919063,
   "start": "2026-11-28T18:15:00.000Z",
   "tbd": false,
-  "home": "UCF",
-  "away": "Central Michigan",
-  "hp": 80,
-  "ap": 64,
+  "home": "Central Michigan",
+  "away": "UCF",
+  "hp": 64,
+  "ap": 80,
   "final": true,
   "status": "final",
   "neutral": true,
@@ -3548,21 +3546,20 @@
   "venue_id": null,
   "city": "Naples",
   "state": "FL",
-  "attendance": null,
+  "attendance": 180,
   "espn": "401919063",
   "hseed": null,
   "aseed": null,
-  "tv": [],
-  "src": "espn"
+  "tv": []
  },
  {
   "id": 401929184,
   "start": "2026-11-28T18:30:00.000Z",
   "tbd": false,
-  "home": "Oklahoma State",
-  "away": "Massachusetts",
-  "hp": 92,
-  "ap": 63,
+  "home": "Massachusetts",
+  "away": "Oklahoma State",
+  "hp": 63,
+  "ap": 92,
   "final": true,
   "status": "final",
   "neutral": true,
@@ -3574,14 +3571,13 @@
   "venue_id": null,
   "city": "Fort Myers",
   "state": "FL",
-  "attendance": null,
+  "attendance": 241,
   "espn": "401929184",
   "hseed": null,
   "aseed": null,
   "tv": [
    "BDG Sports Live"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906059,
@@ -3608,8 +3604,7 @@
   "aseed": null,
   "tv": [
    "BallerTV"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401921215,
@@ -3630,14 +3625,13 @@
   "venue_id": null,
   "city": "Charlotte Amalie",
   "state": "Virgin Islands",
-  "attendance": null,
+  "attendance": 199,
   "espn": "401921215",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916087,
@@ -3658,23 +3652,22 @@
   "venue_id": null,
   "city": "Tempe",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 2267,
   "espn": "401916087",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906987,
   "start": "2026-11-29T00:00:00.000Z",
   "tbd": false,
-  "home": "Kansas State",
-  "away": "Villanova",
-  "hp": 61,
-  "ap": 69,
+  "home": "Villanova",
+  "away": "Kansas State",
+  "hp": 69,
+  "ap": 61,
   "final": true,
   "status": "final",
   "neutral": true,
@@ -3686,23 +3679,22 @@
   "venue_id": null,
   "city": "Fort Myers",
   "state": "FL",
-  "attendance": null,
+  "attendance": 1544,
   "espn": "401906987",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ION"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401921214,
   "start": "2026-11-29T01:00:00.000Z",
   "tbd": false,
-  "home": "Baylor",
-  "away": "Seton Hall",
-  "hp": 70,
-  "ap": 60,
+  "home": "Seton Hall",
+  "away": "Baylor",
+  "hp": 60,
+  "ap": 70,
   "final": true,
   "status": "final",
   "neutral": true,
@@ -3714,12 +3706,13 @@
   "venue_id": null,
   "city": "Charlotte Amalie",
   "state": "Virgin Islands",
-  "attendance": null,
+  "attendance": 2424,
   "espn": "401921214",
   "hseed": null,
   "aseed": null,
-  "tv": [],
-  "src": "espn"
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401917934,
