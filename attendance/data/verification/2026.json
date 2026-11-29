@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "summary": {
-    "agree": 100
+    "agree": 103
   },
   "games": [
     {
@@ -1079,6 +1079,39 @@
       "espnId": 401856868,
       "ours": 37380,
       "espn": 37380,
+      "source": "ESPN gamepackage (not yet in CFBD)",
+      "status": "agree"
+    },
+    {
+      "team": "BYU",
+      "week": 13,
+      "opponent": "Cincinnati",
+      "date": "2026-11-28",
+      "espnId": 401856876,
+      "ours": 64522,
+      "espn": 64522,
+      "source": "ESPN gamepackage (not yet in CFBD)",
+      "status": "agree"
+    },
+    {
+      "team": "Colorado",
+      "week": 13,
+      "opponent": "UCF",
+      "date": "2026-11-28",
+      "espnId": 401856875,
+      "ours": 44292,
+      "espn": 44292,
+      "source": "ESPN gamepackage (not yet in CFBD)",
+      "status": "agree"
+    },
+    {
+      "team": "Iowa State",
+      "week": 13,
+      "opponent": "Kansas State",
+      "date": "2026-11-28",
+      "espnId": 401856878,
+      "ours": 50320,
+      "espn": 50320,
       "source": "ESPN gamepackage (not yet in CFBD)",
       "status": "agree"
     },

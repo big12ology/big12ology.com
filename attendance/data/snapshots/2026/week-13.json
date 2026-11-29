@@ -10,7 +10,7 @@
       "color": "#003da5",
       "logo": "assets/logos/byu.png",
       "multiVenue": false,
-      "games": 6,
+      "games": 7,
       "weeks": [
         {
           "week": 1,
@@ -41,10 +41,15 @@
           "week": 11,
           "attendance": 63008,
           "pct": 1.015062909799752
+        },
+        {
+          "week": 13,
+          "attendance": 64522,
+          "pct": 1.03945354663058
         }
       ],
-      "total": 384637,
-      "pct": 1.0327544450351467
+      "total": 449159,
+      "pct": 1.0337114595487802
     },
     {
       "team": "Kansas State",
@@ -233,45 +238,6 @@
       "pct": 0.9950078541052066
     },
     {
-      "team": "Colorado",
-      "stadium": "Folsom Field",
-      "capacity": 50183,
-      "capacityEstimate": null,
-      "color": "#cfb87c",
-      "logo": "assets/logos/cu.svg",
-      "multiVenue": false,
-      "games": 5,
-      "weeks": [
-        {
-          "week": 2,
-          "attendance": 49363,
-          "pct": 0.9836598051132853
-        },
-        {
-          "week": 5,
-          "attendance": 50106,
-          "pct": 0.9984656158460036
-        },
-        {
-          "week": 7,
-          "attendance": 52489,
-          "pct": 1.045951816352151
-        },
-        {
-          "week": 9,
-          "attendance": 46325,
-          "pct": 0.9231213757647012
-        },
-        {
-          "week": 11,
-          "attendance": 47495,
-          "pct": 0.9464360440786721
-        }
-      ],
-      "total": 245778,
-      "pct": 0.9795269314309627
-    },
-    {
       "team": "Kansas",
       "stadium": "David Booth Kansas Memorial Stadium",
       "capacity": 32000,
@@ -363,6 +329,50 @@
       ],
       "total": 300134,
       "pct": 0.969920049637735
+    },
+    {
+      "team": "Colorado",
+      "stadium": "Folsom Field",
+      "capacity": 50183,
+      "capacityEstimate": null,
+      "color": "#cfb87c",
+      "logo": "assets/logos/cu.svg",
+      "multiVenue": false,
+      "games": 6,
+      "weeks": [
+        {
+          "week": 2,
+          "attendance": 49363,
+          "pct": 0.9836598051132853
+        },
+        {
+          "week": 5,
+          "attendance": 50106,
+          "pct": 0.9984656158460036
+        },
+        {
+          "week": 7,
+          "attendance": 52489,
+          "pct": 1.045951816352151
+        },
+        {
+          "week": 9,
+          "attendance": 46325,
+          "pct": 0.9231213757647012
+        },
+        {
+          "week": 11,
+          "attendance": 47495,
+          "pct": 0.9464360440786721
+        },
+        {
+          "week": 13,
+          "attendance": 44292,
+          "pct": 0.8826096486858099
+        }
+      ],
+      "total": 290070,
+      "pct": 0.9633740509734372
     },
     {
       "team": "Arizona State",
@@ -553,7 +563,7 @@
       "color": "#822433",
       "logo": "assets/logos/isu.svg",
       "multiVenue": false,
-      "games": 6,
+      "games": 7,
       "weeks": [
         {
           "week": 1,
@@ -584,10 +594,15 @@
           "week": 11,
           "attendance": 50162,
           "pct": 0.8156422764227642
+        },
+        {
+          "week": 13,
+          "attendance": 50320,
+          "pct": 0.8182113821138212
         }
       ],
-      "total": 307528,
-      "pct": 0.833409214092141
+      "total": 357848,
+      "pct": 0.8312380952380952
     },
     {
       "team": "TCU",
@@ -821,10 +836,10 @@
     },
     {
       "week": 13,
-      "games": 2,
-      "attendance": 111773,
-      "capacity": 111673,
-      "pct": 1.0008954716001182
+      "games": 5,
+      "attendance": 270907,
+      "capacity": 285429,
+      "pct": 0.9491221985152174
     },
     {
       "week": 14,
@@ -835,9 +850,9 @@
     }
   ],
   "totals": {
-    "games": 100,
-    "attendance": 4651638,
-    "capacity": 4992258,
-    "pct": 0.931770353214918
+    "games": 103,
+    "attendance": 4810772,
+    "capacity": 5166014,
+    "pct": 0.9312347972731007
   }
 }

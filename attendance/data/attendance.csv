@@ -1419,6 +1419,7 @@ season,team,week,date,opponent,conference_game,venue,attendance,capacity,pct_of_
 2026,BYU,7,2026-10-17,Notre Dame,false,LaVell Edwards Stadium,65179,62073,1.0500,false
 2026,BYU,9,2026-10-31,Arizona State,true,LaVell Edwards Stadium,63332,62073,1.0203,false
 2026,BYU,11,2026-11-14,Baylor,true,LaVell Edwards Stadium,63008,62073,1.0151,false
+2026,BYU,13,2026-11-28,Cincinnati,true,LaVell Edwards Stadium,64522,62073,1.0395,false
 2026,Baylor,2,2026-09-12,Prairie View A&M,false,McLane Stadium,38642,45140,0.8560,false
 2026,Baylor,3,2026-09-19,Louisiana Tech,false,McLane Stadium,41343,45140,0.9159,false
 2026,Baylor,4,2026-09-26,Colorado,true,McLane Stadium,40015,45140,0.8865,false
@@ -1437,6 +1438,7 @@ season,team,week,date,opponent,conference_game,venue,attendance,capacity,pct_of_
 2026,Colorado,7,2026-10-17,Utah,true,Folsom Field,52489,50183,1.0460,false
 2026,Colorado,9,2026-10-31,Kansas State,true,Folsom Field,46325,50183,0.9231,false
 2026,Colorado,11,2026-11-13,Houston,true,Folsom Field,47495,50183,0.9464,false
+2026,Colorado,13,2026-11-28,UCF,true,Folsom Field,44292,50183,0.8826,false
 2026,Houston,1,2026-09-05,Oregon State,false,TDECU Stadium,28742,40000,0.7186,false
 2026,Houston,2,2026-09-12,Southern,false,TDECU Stadium,28936,40000,0.7234,false
 2026,Houston,5,2026-10-03,UCF,true,TDECU Stadium,25593,40000,0.6398,false
@@ -1448,6 +1450,7 @@ season,team,week,date,opponent,conference_game,venue,attendance,capacity,pct_of_
 2026,Iowa State,5,2026-10-03,West Virginia,true,Jack Trice Stadium,52724,61500,0.8573,false
 2026,Iowa State,9,2026-10-31,Oklahoma State,true,Jack Trice Stadium,50295,61500,0.8178,false
 2026,Iowa State,11,2026-11-14,Cincinnati,true,Jack Trice Stadium,50162,61500,0.8156,false
+2026,Iowa State,13,2026-11-28,Kansas State,true,Jack Trice Stadium,50320,61500,0.8182,false
 2026,Kansas,1,2026-09-04,Long Island University,false,David Booth Kansas Memorial Stadium,30904,32000,0.9657,false
 2026,Kansas,2,2026-09-11,Missouri,false,David Booth Kansas Memorial Stadium,32000,32000,1.0000,false
 2026,Kansas,5,2026-10-03,Middle Tennessee,false,David Booth Kansas Memorial Stadium,32000,32000,1.0000,false

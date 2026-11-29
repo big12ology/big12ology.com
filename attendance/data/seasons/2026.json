@@ -3084,7 +3084,15 @@
       "espnId": 401856876,
       "conferenceGame": true,
       "opponent": "Cincinnati",
-      "attendance": null
+      "attendance": 64522,
+      "pointsFor": 42,
+      "pointsAgainst": 10,
+      "attendanceSource": "ESPN gamepackage (not yet in CFBD)",
+      "weather": {
+        "tempF": 45,
+        "windMph": 10,
+        "precipIn": 0
+      }
     },
     {
       "team": "Baylor",
@@ -3112,7 +3120,9 @@
       "role": "away",
       "venue": "LaVell Edwards Stadium",
       "city": "Provo",
-      "state": "UT"
+      "state": "UT",
+      "pointsFor": 10,
+      "pointsAgainst": 42
     },
     {
       "team": "Colorado",
@@ -3122,7 +3132,15 @@
       "espnId": 401856875,
       "conferenceGame": true,
       "opponent": "UCF",
-      "attendance": null
+      "attendance": 44292,
+      "pointsFor": 47,
+      "pointsAgainst": 28,
+      "attendanceSource": "ESPN gamepackage (not yet in CFBD)",
+      "weather": {
+        "tempF": 51,
+        "windMph": 8,
+        "precipIn": 0.01
+      }
     },
     {
       "team": "Houston",
@@ -3142,7 +3160,15 @@
       "espnId": 401856878,
       "conferenceGame": true,
       "opponent": "Kansas State",
-      "attendance": null
+      "attendance": 50320,
+      "pointsFor": 38,
+      "pointsAgainst": 20,
+      "attendanceSource": "ESPN gamepackage (not yet in CFBD)",
+      "weather": {
+        "tempF": 52,
+        "windMph": 6,
+        "precipIn": 0
+      }
     },
     {
       "team": "Kansas",
@@ -3170,7 +3196,9 @@
       "role": "away",
       "venue": "Jack Trice Stadium",
       "city": "Ames",
-      "state": "IA"
+      "state": "IA",
+      "pointsFor": 20,
+      "pointsAgainst": 38
     },
     {
       "team": "Oklahoma State",
@@ -3228,7 +3256,9 @@
       "role": "away",
       "venue": "Folsom Field",
       "city": "Boulder",
-      "state": "CO"
+      "state": "CO",
+      "pointsFor": 28,
+      "pointsAgainst": 47
     },
     {
       "team": "Utah",
