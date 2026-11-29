@@ -2462,7 +2462,7 @@
   "notes": "",
   "ccg": false,
   "start": "2026-11-28T23:15:00.000Z",
-  "completed": false,
+  "completed": true,
   "conference_game": true,
   "venue": "Boone Pickens Stadium",
   "venue_id": 3646,
@@ -2474,8 +2474,8 @@
   "away_conf": "Big 12",
   "home_class": "fbs",
   "away_class": "fbs",
-  "home_points": null,
-  "away_points": null
+  "home_points": 49,
+  "away_points": 47
  },
  {
   "id": 401856873,

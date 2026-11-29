@@ -3701,10 +3701,10 @@
   "tbd": false,
   "home": "Baylor",
   "away": "Seton Hall",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 70,
+  "ap": 60,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3718,7 +3718,8 @@
   "espn": "401921214",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [],
+  "src": "espn"
  },
  {
   "id": 401917934,
