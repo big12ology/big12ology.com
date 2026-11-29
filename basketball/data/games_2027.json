@@ -2862,10 +2862,10 @@
   "tbd": false,
   "home": "Houston",
   "away": "Queens University",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 95,
+  "ap": 60,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -2878,7 +2878,8 @@
   "attendance": null,
   "espn": "401922232",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375471,
