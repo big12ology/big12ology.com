@@ -3720,10 +3720,10 @@
   "tbd": false,
   "home": "USC",
   "away": "Iowa State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 90,
+  "ap": 59,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3739,7 +3739,8 @@
   "aseed": null,
   "tv": [
    "BDG Sports Live"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401906110,

@@ -2864,7 +2864,7 @@
   "hp": null,
   "ap": null,
   "final": false,
-  "status": "scheduled",
+  "status": "in_progress",
   "neutral": false,
   "conf": false,
   "tourney": false,
