@@ -1,20 +1,5 @@
 {
  "games": {
-  "401856873": {
-   "away": "Arizona State",
-   "home": "Arizona",
-   "margin": 12.39,
-   "p_home": 0.82,
-   "spread": -8.5,
-   "systems": {
-    "Big12ology": 11.27,
-    "Elo": 12.74,
-    "FPI": 10.84,
-    "SP+": 14.4,
-    "SRS": 12.7
-   },
-   "week": 13
-  },
   "401856874": {
    "away": "Baylor",
    "home": "Houston",
@@ -31,12 +16,12 @@
    "week": 13
   }
  },
- "games_complete": 118,
- "generated": "2026-11-29T03:36:49+00:00",
+ "games_complete": 119,
+ "generated": "2026-11-29T06:01:57+00:00",
  "model": {
   "margin_sigma": 13.5,
   "n_sims": 40000,
-  "rating_sigma": 3.528,
+  "rating_sigma": 3.514,
   "systems": {
    "Big12ology": {
     "regressed": null,
@@ -63,11 +48,11 @@
  "season": 2026,
  "teams": {
   "Arizona": {
-   "exp_w": 5.802,
+   "exp_w": 6.0,
    "p_ccg": 0.0
   },
   "Arizona State": {
-   "exp_w": 4.198,
+   "exp_w": 4.0,
    "p_ccg": 0.0
   },
   "BYU": {
@@ -75,7 +60,7 @@
    "p_ccg": 0.0
   },
   "Baylor": {
-   "exp_w": 4.404,
+   "exp_w": 4.407,
    "p_ccg": 0.0
   },
   "Cincinnati": {
@@ -87,7 +72,7 @@
    "p_ccg": 0.0
   },
   "Houston": {
-   "exp_w": 5.596,
+   "exp_w": 5.593,
    "p_ccg": 0.0
   },
   "Iowa State": {
