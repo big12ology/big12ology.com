@@ -3645,10 +3645,10 @@
   "tbd": false,
   "home": "Arizona State",
   "away": "Cal State Bakersfield",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 77,
+  "ap": 41,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3664,7 +3664,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401906987,
@@ -3672,10 +3673,10 @@
   "tbd": false,
   "home": "Kansas State",
   "away": "Villanova",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 61,
+  "ap": 69,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3691,7 +3692,8 @@
   "aseed": null,
   "tv": [
    "ION"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401921214,
