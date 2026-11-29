@@ -3060,7 +3060,15 @@
       "espnId": 401856873,
       "conferenceGame": true,
       "opponent": "Arizona State",
-      "attendance": null
+      "attendance": 49820,
+      "pointsFor": 42,
+      "pointsAgainst": 21,
+      "attendanceSource": "ESPN gamepackage (not yet in CFBD)",
+      "weather": {
+        "tempF": 62,
+        "windMph": 1,
+        "precipIn": 0
+      }
     },
     {
       "team": "Arizona State",
@@ -3074,7 +3082,9 @@
       "role": "away",
       "venue": "Arizona Stadium",
       "city": "Tucson",
-      "state": "AZ"
+      "state": "AZ",
+      "pointsFor": 21,
+      "pointsAgainst": 42
     },
     {
       "team": "BYU",
@@ -3106,7 +3116,9 @@
       "role": "away",
       "venue": "TDECU Stadium",
       "city": "Houston",
-      "state": "TX"
+      "state": "TX",
+      "pointsFor": 27,
+      "pointsAgainst": 30
     },
     {
       "team": "Cincinnati",
@@ -3150,7 +3162,15 @@
       "espnId": 401856874,
       "conferenceGame": true,
       "opponent": "Baylor",
-      "attendance": null
+      "attendance": 35889,
+      "pointsFor": 30,
+      "pointsAgainst": 27,
+      "attendanceSource": "ESPN gamepackage (not yet in CFBD)",
+      "weather": {
+        "tempF": 68,
+        "windMph": 12,
+        "precipIn": 0
+      }
     },
     {
       "team": "Iowa State",
@@ -3182,7 +3202,9 @@
       "role": "away",
       "venue": "Boone Pickens Stadium",
       "city": "Stillwater",
-      "state": "OK"
+      "state": "OK",
+      "pointsFor": 47,
+      "pointsAgainst": 49
     },
     {
       "team": "Kansas State",
@@ -3208,7 +3230,15 @@
       "espnId": 401856877,
       "conferenceGame": true,
       "opponent": "Kansas",
-      "attendance": null
+      "attendance": 52168,
+      "pointsFor": 49,
+      "pointsAgainst": 47,
+      "attendanceSource": "ESPN gamepackage (not yet in CFBD)",
+      "weather": {
+        "tempF": 58,
+        "windMph": 13,
+        "precipIn": 0
+      }
     },
     {
       "team": "TCU",

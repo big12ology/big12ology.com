@@ -206,7 +206,7 @@
       "color": "#ff7300",
       "logo": "assets/logos/okst.svg",
       "multiVenue": false,
-      "games": 5,
+      "games": 6,
       "weeks": [
         {
           "week": 2,
@@ -232,10 +232,15 @@
           "week": 11,
           "attendance": 52168,
           "pct": 0.999348683958469
+        },
+        {
+          "week": 13,
+          "attendance": 52168,
+          "pct": 0.999348683958469
         }
       ],
-      "total": 259707,
-      "pct": 0.9950078541052066
+      "total": 311875,
+      "pct": 0.9957313257474171
     },
     {
       "team": "Kansas",
@@ -519,7 +524,7 @@
       "color": "#0c234b",
       "logo": "assets/logos/ariz.svg",
       "multiVenue": false,
-      "games": 6,
+      "games": 7,
       "weeks": [
         {
           "week": 1,
@@ -550,10 +555,15 @@
           "week": 11,
           "attendance": 48858,
           "pct": 0.962112559568351
+        },
+        {
+          "week": 13,
+          "attendance": 49820,
+          "pct": 0.9810562797841755
         }
       ],
-      "total": 259138,
-      "pct": 0.8504916440208473
+      "total": 308958,
+      "pct": 0.8691437348441798
     },
     {
       "team": "Iowa State",
@@ -710,7 +720,7 @@
       "color": "#c92a39",
       "logo": "assets/logos/hou.svg",
       "multiVenue": false,
-      "games": 5,
+      "games": 6,
       "weeks": [
         {
           "week": 1,
@@ -736,10 +746,15 @@
           "week": 10,
           "attendance": 32372,
           "pct": 0.8093
+        },
+        {
+          "week": 13,
+          "attendance": 35889,
+          "pct": 0.897225
         }
       ],
-      "total": 158187,
-      "pct": 0.790935
+      "total": 194076,
+      "pct": 0.80865
     }
   ],
   "weeks": [
@@ -836,10 +851,10 @@
     },
     {
       "week": 13,
-      "games": 5,
-      "attendance": 270907,
-      "capacity": 285429,
-      "pct": 0.9491221985152174
+      "games": 8,
+      "attendance": 408784,
+      "capacity": 428413,
+      "pct": 0.9541820626358211
     },
     {
       "week": 14,
@@ -850,9 +865,9 @@
     }
   ],
   "totals": {
-    "games": 103,
-    "attendance": 4810772,
-    "capacity": 5166014,
-    "pct": 0.9312347972731007
+    "games": 106,
+    "attendance": 4948649,
+    "capacity": 5308998,
+    "pct": 0.9321248567055402
   }
 }

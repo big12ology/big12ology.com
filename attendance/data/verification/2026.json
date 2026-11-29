@@ -1,7 +1,7 @@
 {
   "season": 2026,
   "summary": {
-    "agree": 103
+    "agree": 106
   },
   "games": [
     {
@@ -1083,6 +1083,17 @@
       "status": "agree"
     },
     {
+      "team": "Arizona",
+      "week": 13,
+      "opponent": "Arizona State",
+      "date": "2026-11-28",
+      "espnId": 401856873,
+      "ours": 49820,
+      "espn": 49820,
+      "source": "ESPN gamepackage (not yet in CFBD)",
+      "status": "agree"
+    },
+    {
       "team": "BYU",
       "week": 13,
       "opponent": "Cincinnati",
@@ -1105,6 +1116,17 @@
       "status": "agree"
     },
     {
+      "team": "Houston",
+      "week": 13,
+      "opponent": "Baylor",
+      "date": "2026-11-28",
+      "espnId": 401856874,
+      "ours": 35889,
+      "espn": 35889,
+      "source": "ESPN gamepackage (not yet in CFBD)",
+      "status": "agree"
+    },
+    {
       "team": "Iowa State",
       "week": 13,
       "opponent": "Kansas State",
@@ -1112,6 +1134,17 @@
       "espnId": 401856878,
       "ours": 50320,
       "espn": 50320,
+      "source": "ESPN gamepackage (not yet in CFBD)",
+      "status": "agree"
+    },
+    {
+      "team": "Oklahoma State",
+      "week": 13,
+      "opponent": "Kansas",
+      "date": "2026-11-28",
+      "espnId": 401856877,
+      "ours": 52168,
+      "espn": 52168,
       "source": "ESPN gamepackage (not yet in CFBD)",
       "status": "agree"
     },

@@ -1407,6 +1407,7 @@ season,team,week,date,opponent,conference_game,venue,attendance,capacity,pct_of_
 2026,Arizona,8,2026-10-24,Iowa State,true,Casino Del Sol Stadium,45477,50782,0.8955,false
 2026,Arizona,10,2026-11-06,TCU,true,Casino Del Sol Stadium,40501,50782,0.7975,false
 2026,Arizona,11,2026-11-14,Utah,true,Casino Del Sol Stadium,48858,50782,0.9621,false
+2026,Arizona,13,2026-11-28,Arizona State,true,Casino Del Sol Stadium,49820,50782,0.9811,false
 2026,Arizona State,1,2026-09-05,Morgan State,false,Mountain America Stadium,54004,53599,1.0076,false
 2026,Arizona State,5,2026-10-03,Baylor,true,Mountain America Stadium,54063,53599,1.0087,false
 2026,Arizona State,6,2026-10-10,Hawai'i,false,Mountain America Stadium,47931,53599,0.8943,false
@@ -1444,6 +1445,7 @@ season,team,week,date,opponent,conference_game,venue,attendance,capacity,pct_of_
 2026,Houston,5,2026-10-03,UCF,true,TDECU Stadium,25593,40000,0.6398,false
 2026,Houston,7,2026-10-17,Oklahoma State,true,TDECU Stadium,42544,40000,1.0636,false
 2026,Houston,10,2026-11-07,Cincinnati,true,TDECU Stadium,32372,40000,0.8093,false
+2026,Houston,13,2026-11-28,Baylor,true,TDECU Stadium,35889,40000,0.8972,false
 2026,Iowa State,1,2026-09-05,Southeast Missouri State,false,Jack Trice Stadium,51802,61500,0.8423,false
 2026,Iowa State,3,2026-09-19,Bowling Green,false,Jack Trice Stadium,50395,61500,0.8194,false
 2026,Iowa State,4,2026-09-26,Utah,true,Jack Trice Stadium,52150,61500,0.8480,false
@@ -1469,6 +1471,7 @@ season,team,week,date,opponent,conference_game,venue,attendance,capacity,pct_of_
 2026,Oklahoma State,6,2026-10-10,UCF,true,Boone Pickens Stadium,52168,52202,0.9993,false
 2026,Oklahoma State,8,2026-10-24,Colorado,true,Boone Pickens Stadium,52168,52202,0.9993,false
 2026,Oklahoma State,11,2026-11-14,Texas Tech,true,Boone Pickens Stadium,52168,52202,0.9993,false
+2026,Oklahoma State,13,2026-11-28,Kansas,true,Boone Pickens Stadium,52168,52202,0.9993,false
 2026,TCU,2,2026-09-12,Grambling,false,Amon G. Carter Stadium,37600,46000,0.8174,false
 2026,TCU,3,2026-09-19,Arkansas State,false,Amon G. Carter Stadium,46139,46000,1.0030,false
 2026,TCU,5,2026-10-03,BYU,true,Amon G. Carter Stadium,38327,46000,0.8332,false
