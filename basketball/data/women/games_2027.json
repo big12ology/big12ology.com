@@ -3733,14 +3733,13 @@
   "venue_id": null,
   "city": "Nassau",
   "state": "Bahamas",
-  "attendance": null,
+  "attendance": 597,
   "espn": "401917934",
   "hseed": null,
   "aseed": null,
   "tv": [
    "BDG Sports Live"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906110,
@@ -3761,14 +3760,13 @@
   "venue_id": null,
   "city": "Tempe",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 2276,
   "espn": "401906110",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401913061,
@@ -3789,23 +3787,22 @@
   "venue_id": null,
   "city": "Tucson",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 4982,
   "espn": "401913061",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401929191,
   "start": "2026-11-29T23:30:00.000Z",
   "tbd": false,
-  "home": "Houston",
-  "away": "Tennessee",
-  "hp": 82,
-  "ap": 103,
+  "home": "Tennessee",
+  "away": "Houston",
+  "hp": 103,
+  "ap": 82,
   "final": true,
   "status": "final",
   "neutral": true,
@@ -3817,12 +3814,11 @@
   "venue_id": null,
   "city": "Fort Myers",
   "state": "FL",
-  "attendance": null,
+  "attendance": 650,
   "espn": "401929191",
   "hseed": null,
   "aseed": null,
-  "tv": [],
-  "src": "espn"
+  "tv": []
  },
  {
   "id": 401907168,
