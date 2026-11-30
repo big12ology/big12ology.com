@@ -7155,10 +7155,10 @@
  "401869533": {
   "spread": -2.5,
   "spread_open": -2.5,
-  "over_under": 61.2,
+  "over_under": 61.5,
   "over_under_open": 59.2,
-  "home_ml": -144.0,
-  "away_ml": 122.0,
+  "home_ml": -141.0,
+  "away_ml": 120.0,
   "books": [
    {
     "provider": "DraftKings",
@@ -7166,14 +7166,14 @@
     "spread_open": -2.5,
     "over_under": 61.5,
     "over_under_open": 57.5,
-    "home_ml": -148,
-    "away_ml": 124
+    "home_ml": -142,
+    "away_ml": 120
    },
    {
     "provider": "Bovada",
     "spread": -2.5,
     "spread_open": -2.5,
-    "over_under": 61,
+    "over_under": 61.5,
     "over_under_open": 61,
     "home_ml": -140,
     "away_ml": 120
@@ -7182,6 +7182,6 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-11-29T21:38:12+00:00"
+  "as_of": "2026-11-30T19:58:27+00:00"
  }
 }
