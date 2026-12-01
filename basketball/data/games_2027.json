@@ -2861,10 +2861,10 @@
   "tbd": false,
   "home": "Arizona State",
   "away": "Montana",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 72,
+  "ap": 57,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -2877,7 +2877,8 @@
   "attendance": null,
   "espn": "401921735",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375492,
