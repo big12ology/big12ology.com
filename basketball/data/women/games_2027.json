@@ -3826,10 +3826,10 @@
   "tbd": false,
   "home": "West Virginia",
   "away": "Coppin State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 82,
+  "ap": 30,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3839,7 +3839,7 @@
   "venue_id": null,
   "city": "Morgantown",
   "state": "WV",
-  "attendance": null,
+  "attendance": 3069,
   "espn": "401907168",
   "hseed": null,
   "aseed": null,
@@ -4334,35 +4334,8 @@
   ]
  },
  {
-  "id": 401916192,
-  "start": "2026-12-06T19:00:00.000Z",
-  "tbd": false,
-  "home": "Toledo",
-  "away": "Cincinnati",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": false,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Savage Arena",
-  "venue_id": null,
-  "city": "Toledo",
-  "state": "OH",
-  "attendance": null,
-  "espn": "401916192",
-  "hseed": null,
-  "aseed": null,
-  "tv": [
-   "ESPN+"
-  ]
- },
- {
   "id": 401906969,
-  "start": "2026-12-06T20:00:00.000Z",
+  "start": "2026-12-06T18:00:00.000Z",
   "tbd": false,
   "home": "Kansas",
   "away": "Kansas City",
@@ -4389,7 +4362,7 @@
  },
  {
   "id": 401906990,
-  "start": "2026-12-06T20:00:00.000Z",
+  "start": "2026-12-06T19:00:00.000Z",
   "tbd": false,
   "home": "Kansas State",
   "away": "Stephen F. Austin",
@@ -4408,6 +4381,33 @@
   "state": "KS",
   "attendance": null,
   "espn": "401906990",
+  "hseed": null,
+  "aseed": null,
+  "tv": [
+   "ESPN+"
+  ]
+ },
+ {
+  "id": 401916192,
+  "start": "2026-12-06T19:00:00.000Z",
+  "tbd": false,
+  "home": "Toledo",
+  "away": "Cincinnati",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": false,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Savage Arena",
+  "venue_id": null,
+  "city": "Toledo",
+  "state": "OH",
+  "attendance": null,
+  "espn": "401916192",
   "hseed": null,
   "aseed": null,
   "tv": [
@@ -5592,7 +5592,9 @@
   "espn": "401915988",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ACCNX"
+  ]
  },
  {
   "id": 401912962,
