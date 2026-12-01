@@ -1,0 +1,81 @@
+{
+ "game_count": 1,
+ "games": [
+  {
+   "away": "Texas Tech",
+   "b12": "both",
+   "book_lines": [
+    {
+     "away_ml": 120,
+     "home_ml": -142,
+     "over_under": 61.5,
+     "provider": "DraftKings",
+     "spread": -2.5
+    },
+    {
+     "away_ml": 120,
+     "home_ml": -142,
+     "over_under": 61.5,
+     "provider": "FanDuel",
+     "spread": -2.5
+    },
+    {
+     "away_ml": 118,
+     "home_ml": -144,
+     "over_under": 61.5,
+     "provider": "MyBookie.ag",
+     "spread": -2.5
+    },
+    {
+     "away_ml": 125,
+     "home_ml": -145,
+     "over_under": 61.5,
+     "provider": "BetOnline.ag",
+     "spread": -2.5
+    },
+    {
+     "away_ml": 133,
+     "home_ml": -165,
+     "over_under": 60.5,
+     "provider": "BetRivers",
+     "spread": -3.0
+    },
+    {
+     "away_ml": 120,
+     "home_ml": -145,
+     "over_under": 61.5,
+     "provider": "BetMGM",
+     "spread": -2.5
+    },
+    {
+     "away_ml": 125,
+     "home_ml": -145,
+     "over_under": 61.5,
+     "provider": "BetUS",
+     "spread": -2.5
+    },
+    {
+     "away_ml": 120,
+     "home_ml": -140,
+     "over_under": 61.5,
+     "provider": "Bovada",
+     "spread": -2.5
+    }
+   ],
+   "books": 8,
+   "game_id": 401869533,
+   "home": "Utah",
+   "kickoff": "2026-12-05T01:00:00.000Z",
+   "kickoff_at": 1796432400,
+   "neutral": true,
+   "spread_raw": -2.6,
+   "spread_x2": -5
+  }
+ ],
+ "lock_at": 1796432400,
+ "pickable_count": 1,
+ "published": "2026-12-01T07:31:33+00:00",
+ "season": 2026,
+ "status": "published",
+ "week": 14
+}

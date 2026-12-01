@@ -7153,35 +7153,73 @@
   "as_of": "2026-11-28T00:55:13+00:00"
  },
  "401869533": {
-  "spread": -2.5,
-  "spread_open": -2.5,
-  "over_under": 61.5,
-  "over_under_open": 59.2,
-  "home_ml": -141.0,
-  "away_ml": 120.0,
+  "spread": -2.6,
+  "over_under": 61.4,
+  "home_ml": -146,
+  "away_ml": 123,
   "books": [
    {
     "provider": "DraftKings",
     "spread": -2.5,
-    "spread_open": -2.5,
     "over_under": 61.5,
-    "over_under_open": 57.5,
     "home_ml": -142,
     "away_ml": 120
    },
    {
+    "provider": "FanDuel",
+    "spread": -2.5,
+    "over_under": 61.5,
+    "home_ml": -142,
+    "away_ml": 120
+   },
+   {
+    "provider": "MyBookie.ag",
+    "spread": -2.5,
+    "over_under": 61.5,
+    "home_ml": -144,
+    "away_ml": 118
+   },
+   {
+    "provider": "BetOnline.ag",
+    "spread": -2.5,
+    "over_under": 61.5,
+    "home_ml": -145,
+    "away_ml": 125
+   },
+   {
+    "provider": "BetRivers",
+    "spread": -3.0,
+    "over_under": 60.5,
+    "home_ml": -165,
+    "away_ml": 133
+   },
+   {
+    "provider": "BetMGM",
+    "spread": -2.5,
+    "over_under": 61.5,
+    "home_ml": -145,
+    "away_ml": 120
+   },
+   {
+    "provider": "BetUS",
+    "spread": -2.5,
+    "over_under": 61.5,
+    "home_ml": -145,
+    "away_ml": 125
+   },
+   {
     "provider": "Bovada",
     "spread": -2.5,
-    "spread_open": -2.5,
     "over_under": 61.5,
-    "over_under_open": 61,
     "home_ml": -140,
     "away_ml": 120
    }
   ],
-  "source": "collegefootballdata.com",
+  "source": "the-odds-api.com",
+  "as_of": "2026-12-01T07:31:15+00:00",
+  "spread_open": -2.5,
+  "over_under_open": 59.2,
   "spread_open_books": 2,
-  "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-11-30T19:58:27+00:00"
+  "spread_open_src": "collegefootballdata.com"
  }
 }
