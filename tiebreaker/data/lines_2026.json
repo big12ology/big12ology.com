@@ -7153,24 +7153,24 @@
   "as_of": "2026-11-28T00:55:13+00:00"
  },
  "401869533": {
-  "spread": -2.6,
-  "over_under": 61.4,
+  "spread": -2.7,
+  "over_under": 61.5,
   "home_ml": -146,
-  "away_ml": 123,
+  "away_ml": 122,
   "books": [
    {
     "provider": "DraftKings",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -142,
-    "away_ml": 120
+    "home_ml": -148,
+    "away_ml": 124
    },
    {
     "provider": "FanDuel",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -142,
-    "away_ml": 120
+    "home_ml": -146,
+    "away_ml": 122
    },
    {
     "provider": "MyBookie.ag",
@@ -7183,40 +7183,40 @@
     "provider": "BetOnline.ag",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -145,
-    "away_ml": 125
+    "home_ml": -142,
+    "away_ml": 122
    },
    {
     "provider": "BetRivers",
     "spread": -3.0,
-    "over_under": 60.5,
-    "home_ml": -165,
-    "away_ml": 133
+    "over_under": 61.5,
+    "home_ml": -157,
+    "away_ml": 125
    },
    {
     "provider": "BetMGM",
-    "spread": -2.5,
+    "spread": -3.0,
     "over_under": 61.5,
     "home_ml": -145,
     "away_ml": 120
    },
    {
     "provider": "BetUS",
-    "spread": -2.5,
+    "spread": -3.0,
     "over_under": 61.5,
-    "home_ml": -145,
-    "away_ml": 125
+    "home_ml": -140,
+    "away_ml": 120
    },
    {
     "provider": "Bovada",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -140,
-    "away_ml": 120
+    "home_ml": -142,
+    "away_ml": 122
    }
   ],
   "source": "the-odds-api.com",
-  "as_of": "2026-12-01T07:31:15+00:00",
+  "as_of": "2026-12-02T04:12:43+00:00",
   "spread_open": -2.5,
   "over_under_open": 59.2,
   "spread_open_books": 2,

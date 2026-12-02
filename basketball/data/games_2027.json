@@ -2935,10 +2935,10 @@
   "tbd": false,
   "home": "Kansas",
   "away": "Northern Iowa",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 80,
+  "ap": 57,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -2951,7 +2951,8 @@
   "attendance": null,
   "espn": "401909790",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375485,
@@ -2959,10 +2960,10 @@
   "tbd": false,
   "home": "Iowa State",
   "away": "Alcorn State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 96,
+  "ap": 50,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -2975,7 +2976,8 @@
   "attendance": null,
   "espn": "401925689",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 372985,
