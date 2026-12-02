@@ -2985,10 +2985,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "UTEP",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 88,
+  "ap": 56,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3001,7 +3001,8 @@
   "attendance": null,
   "espn": "401909764",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 372986,
@@ -3009,10 +3010,10 @@
   "tbd": false,
   "home": "Arizona",
   "away": "New Orleans",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 97,
+  "ap": 63,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3025,7 +3026,8 @@
   "attendance": null,
   "espn": "401909744",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375522,
