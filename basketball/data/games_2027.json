@@ -2885,10 +2885,10 @@
   "tbd": false,
   "home": "UCF",
   "away": "Jacksonville",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 97,
+  "ap": 72,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -2901,7 +2901,8 @@
   "attendance": null,
   "espn": "401920880",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375495,
@@ -2909,10 +2910,10 @@
   "tbd": false,
   "home": "West Virginia",
   "away": "Mercyhurst",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 87,
+  "ap": 46,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -2925,7 +2926,8 @@
   "attendance": null,
   "espn": "401919830",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 372984,
