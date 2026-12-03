@@ -7155,8 +7155,8 @@
  "401869533": {
   "spread": -2.5,
   "over_under": 61.5,
-  "home_ml": -138,
-  "away_ml": 116,
+  "home_ml": -139,
+  "away_ml": 117,
   "books": [
    {
     "provider": "DraftKings",
@@ -7169,8 +7169,8 @@
     "provider": "FanDuel",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -134,
-    "away_ml": 112
+    "home_ml": -137,
+    "away_ml": 114
    },
    {
     "provider": "MyBookie.ag",
@@ -7190,14 +7190,14 @@
     "provider": "BetRivers",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -148,
-    "away_ml": 118
+    "home_ml": -143,
+    "away_ml": 116
    },
    {
     "provider": "BetMGM",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -135,
+    "home_ml": -140,
     "away_ml": 115
    },
    {
@@ -7211,12 +7211,12 @@
     "provider": "Bovada",
     "spread": -2.5,
     "over_under": 61.5,
-    "home_ml": -137,
-    "away_ml": 117
+    "home_ml": -142,
+    "away_ml": 122
    }
   ],
   "source": "the-odds-api.com",
-  "as_of": "2026-12-03T10:24:30+00:00",
+  "as_of": "2026-12-03T19:11:45+00:00",
   "spread_open": -2.5,
   "over_under_open": 59.2,
   "spread_open_books": 2,
