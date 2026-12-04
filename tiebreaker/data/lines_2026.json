@@ -7153,70 +7153,70 @@
   "as_of": "2026-11-28T00:55:13+00:00"
  },
  "401869533": {
-  "spread": -2.5,
-  "over_under": 61.4,
-  "home_ml": -135,
-  "away_ml": 113,
+  "spread": -1.5,
+  "over_under": 61.6,
+  "home_ml": -118,
+  "away_ml": -1,
   "books": [
    {
     "provider": "DraftKings",
-    "spread": -2.5,
+    "spread": -1.5,
     "over_under": 61.5,
-    "home_ml": -135,
-    "away_ml": 114
+    "home_ml": -120,
+    "away_ml": 100
    },
    {
     "provider": "FanDuel",
-    "spread": -2.5,
+    "spread": -1.5,
     "over_under": 61.5,
-    "home_ml": -138,
-    "away_ml": 116
+    "home_ml": -115,
+    "away_ml": -104
    },
    {
     "provider": "MyBookie.ag",
-    "spread": -2.5,
-    "over_under": 61.5,
-    "home_ml": -138,
-    "away_ml": 112
+    "spread": -1.5,
+    "over_under": 62.0,
+    "home_ml": -117,
+    "away_ml": 100
    },
    {
     "provider": "BetOnline.ag",
-    "spread": -2.5,
+    "spread": -1.5,
     "over_under": 61.5,
-    "home_ml": -132,
-    "away_ml": 112
+    "home_ml": -116,
+    "away_ml": -104
    },
    {
     "provider": "BetRivers",
-    "spread": -2.5,
+    "spread": -2.0,
     "over_under": 61.5,
-    "home_ml": -143,
-    "away_ml": 116
+    "home_ml": -125,
+    "away_ml": 102
    },
    {
     "provider": "BetMGM",
-    "spread": -2.5,
+    "spread": -1.0,
     "over_under": 61.5,
-    "home_ml": -130,
-    "away_ml": 110
+    "home_ml": -115,
+    "away_ml": -102
    },
    {
     "provider": "BetUS",
-    "spread": -2.5,
+    "spread": -1.5,
     "over_under": 61.5,
-    "home_ml": -130,
-    "away_ml": 110
+    "home_ml": -115,
+    "away_ml": -105
    },
    {
     "provider": "Bovada",
-    "spread": -2.5,
-    "over_under": 61.0,
-    "home_ml": -137,
-    "away_ml": 117
+    "spread": -1.5,
+    "over_under": 62.0,
+    "home_ml": -122,
+    "away_ml": 102
    }
   ],
   "source": "the-odds-api.com",
-  "as_of": "2026-12-04T09:03:34+00:00",
+  "as_of": "2026-12-04T19:29:58+00:00",
   "spread_open": -2.5,
   "over_under_open": 59.2,
   "spread_open_books": 2,
