@@ -1263,6 +1263,32 @@
   "source": "the-odds-api.com",
   "spread": -37.5
  },
+ "373057": {
+  "as_of": "2026-12-04T04:31:37+00:00",
+  "books": [
+   {
+    "over_under": 166.5,
+    "provider": "DraftKings",
+    "spread": -3.5
+   }
+  ],
+  "over_under": 166.5,
+  "source": "the-odds-api.com",
+  "spread": -3.5
+ },
+ "373074": {
+  "as_of": "2026-12-04T04:31:37+00:00",
+  "books": [
+   {
+    "over_under": 141.5,
+    "provider": "DraftKings",
+    "spread": -6.5
+   }
+  ],
+  "over_under": 141.5,
+  "source": "the-odds-api.com",
+  "spread": -6.5
+ },
  "374504": {
   "as_of": "2026-11-02T18:38:05+00:00",
   "books": [
