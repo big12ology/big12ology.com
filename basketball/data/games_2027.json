@@ -3296,10 +3296,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "Northwestern",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 91,
+  "ap": 57,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3312,7 +3312,8 @@
   "attendance": null,
   "espn": "401920738",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375620,
