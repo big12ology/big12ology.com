@@ -4244,14 +4244,13 @@
   "venue_id": null,
   "city": "Cincinnati",
   "state": "OH",
-  "attendance": null,
+  "attendance": 1482,
   "espn": "401916191",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401907170,
@@ -4272,14 +4271,13 @@
   "venue_id": null,
   "city": "Morgantown",
   "state": "WV",
-  "attendance": null,
+  "attendance": 3712,
   "espn": "401907170",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916157,
@@ -7452,7 +7450,9 @@
   "espn": "401922923",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922924,
