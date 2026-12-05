@@ -4109,14 +4109,13 @@
   "venue_id": null,
   "city": "Morgantown",
   "state": "WV",
-  "attendance": null,
+  "attendance": 3052,
   "espn": "401907169",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918006,
@@ -4137,14 +4136,13 @@
   "venue_id": null,
   "city": "Memphis",
   "state": "TN",
-  "attendance": null,
+  "attendance": 1188,
   "espn": "401918006",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906968,
@@ -4165,14 +4163,13 @@
   "venue_id": null,
   "city": "Lawrence",
   "state": "KS",
-  "attendance": null,
+  "attendance": 3126,
   "espn": "401906968",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906989,
@@ -4193,14 +4190,13 @@
   "venue_id": null,
   "city": "Manhattan",
   "state": "KS",
-  "attendance": null,
+  "attendance": 2803,
   "espn": "401906989",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401923331,
@@ -4221,14 +4217,13 @@
   "venue_id": null,
   "city": "Denver",
   "state": "CO",
-  "attendance": null,
+  "attendance": 611,
   "espn": "401923331",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916191,
@@ -5629,33 +5624,6 @@
   ]
  },
  {
-  "id": 401922857,
-  "start": "2026-12-19T19:00:00.000Z",
-  "tbd": false,
-  "home": "Kansas State",
-  "away": "Iowa State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": true,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Bramlage Coliseum",
-  "venue_id": null,
-  "city": "Manhattan",
-  "state": "KS",
-  "attendance": null,
-  "espn": "401922857",
-  "hseed": null,
-  "aseed": null,
-  "tv": [
-   "ESPN+"
-  ]
- },
- {
   "id": 401922856,
   "start": "2026-12-19T21:00:00.000Z",
   "tbd": false,
@@ -5676,6 +5644,33 @@
   "state": "AZ",
   "attendance": null,
   "espn": "401922856",
+  "hseed": null,
+  "aseed": null,
+  "tv": [
+   "ESPN+"
+  ]
+ },
+ {
+  "id": 401922857,
+  "start": "2026-12-19T22:00:00.000Z",
+  "tbd": false,
+  "home": "Kansas State",
+  "away": "Iowa State",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": true,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Bramlage Coliseum",
+  "venue_id": null,
+  "city": "Manhattan",
+  "state": "KS",
+  "attendance": null,
+  "espn": "401922857",
   "hseed": null,
   "aseed": null,
   "tv": [
@@ -6083,7 +6078,9 @@
   "espn": "401922872",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922874,
@@ -6108,7 +6105,9 @@
   "espn": "401922874",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922873,
@@ -6160,7 +6159,9 @@
   "espn": "401922875",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922876,
@@ -6185,7 +6186,9 @@
   "espn": "401922876",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922877,
@@ -6210,7 +6213,9 @@
   "espn": "401922877",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922878,
@@ -6235,7 +6240,9 @@
   "espn": "401922878",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922879,
@@ -6260,7 +6267,9 @@
   "espn": "401922879",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN2"
+  ]
  },
  {
   "id": 401922880,
@@ -6285,7 +6294,9 @@
   "espn": "401922880",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922881,
@@ -6310,7 +6321,9 @@
   "espn": "401922881",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922883,
@@ -6335,7 +6348,9 @@
   "espn": "401922883",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922884,
@@ -6360,7 +6375,9 @@
   "espn": "401922884",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922886,
@@ -6385,7 +6402,9 @@
   "espn": "401922886",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922882,
@@ -6410,7 +6429,9 @@
   "espn": "401922882",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922887,
@@ -6435,7 +6456,9 @@
   "espn": "401922887",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922885,
@@ -6485,7 +6508,9 @@
   "espn": "401922892",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922894,
@@ -6510,7 +6535,9 @@
   "espn": "401922894",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922888,
@@ -6535,7 +6562,9 @@
   "espn": "401922888",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922889,
@@ -6560,7 +6589,9 @@
   "espn": "401922889",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922891,
@@ -6585,7 +6616,9 @@
   "espn": "401922891",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922893,
@@ -6689,7 +6722,9 @@
   "espn": "401922896",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922899,
@@ -6741,7 +6776,9 @@
   "espn": "401922898",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922897,
@@ -6766,7 +6803,9 @@
   "espn": "401922897",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922900,
@@ -6791,7 +6830,9 @@
   "espn": "401922900",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922901,
@@ -6816,7 +6857,9 @@
   "espn": "401922901",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN2"
+  ]
  },
  {
   "id": 401922902,
@@ -6841,7 +6884,9 @@
   "espn": "401922902",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922905,
@@ -6867,6 +6912,7 @@
   "hseed": null,
   "aseed": null,
   "tv": [
+   "ESPN+",
    "CBSSN"
   ]
  },
@@ -6893,7 +6939,9 @@
   "espn": "401922904",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922906,
@@ -6918,7 +6966,9 @@
   "espn": "401922906",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922903,
@@ -6943,7 +6993,9 @@
   "espn": "401922903",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922907,
@@ -6968,7 +7020,9 @@
   "espn": "401922907",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922908,
@@ -6993,7 +7047,9 @@
   "espn": "401922908",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922909,
@@ -7018,7 +7074,9 @@
   "espn": "401922909",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN"
+  ]
  },
  {
   "id": 401922910,
@@ -7043,7 +7101,9 @@
   "espn": "401922910",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922911,
@@ -7068,7 +7128,9 @@
   "espn": "401922911",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922912,
@@ -7093,7 +7155,9 @@
   "espn": "401922912",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922913,
@@ -7118,7 +7182,9 @@
   "espn": "401922913",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922916,
@@ -7170,7 +7236,9 @@
   "espn": "401922914",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922915,
@@ -7195,7 +7263,9 @@
   "espn": "401922915",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922917,
@@ -7220,7 +7290,9 @@
   "espn": "401922917",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922920,
@@ -7245,7 +7317,9 @@
   "espn": "401922920",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922921,
@@ -7270,7 +7344,9 @@
   "espn": "401922921",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922922,
@@ -7295,7 +7371,9 @@
   "espn": "401922922",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922919,
@@ -7397,7 +7475,9 @@
   "espn": "401922924",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922928,
@@ -7422,7 +7502,9 @@
   "espn": "401922928",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922930,
@@ -7447,7 +7529,9 @@
   "espn": "401922930",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922925,
@@ -7472,7 +7556,9 @@
   "espn": "401922925",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922927,
@@ -7497,7 +7583,9 @@
   "espn": "401922927",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922929,
@@ -7522,7 +7610,9 @@
   "espn": "401922929",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922926,
@@ -7547,7 +7637,9 @@
   "espn": "401922926",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922931,
@@ -7572,7 +7664,9 @@
   "espn": "401922931",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN"
+  ]
  },
  {
   "id": 401922935,
@@ -7597,7 +7691,9 @@
   "espn": "401922935",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922932,
@@ -7622,7 +7718,9 @@
   "espn": "401922932",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922934,
@@ -7647,7 +7745,9 @@
   "espn": "401922934",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922936,
@@ -7699,7 +7799,9 @@
   "espn": "401922933",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922937,
@@ -7724,7 +7826,9 @@
   "espn": "401922937",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN2"
+  ]
  },
  {
   "id": 401922938,
@@ -7749,7 +7853,9 @@
   "espn": "401922938",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922939,
@@ -7774,7 +7880,9 @@
   "espn": "401922939",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "ESPN+"
+  ]
  },
  {
   "id": 401922943,
