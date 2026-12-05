@@ -3336,7 +3336,9 @@
       "role": "neutral",
       "venue": "AT&T Stadium",
       "city": "Arlington",
-      "state": "TX"
+      "state": "TX",
+      "pointsFor": 33,
+      "pointsAgainst": 34
     },
     {
       "team": "Utah",
@@ -3350,7 +3352,9 @@
       "role": "neutral",
       "venue": "AT&T Stadium",
       "city": "Arlington",
-      "state": "TX"
+      "state": "TX",
+      "pointsFor": 34,
+      "pointsAgainst": 33
     }
   ],
   "conferences": {
