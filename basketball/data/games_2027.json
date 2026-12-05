@@ -3221,10 +3221,10 @@
   "tbd": false,
   "home": "Notre Dame",
   "away": "TCU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 73,
+  "ap": 76,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3237,7 +3237,8 @@
   "attendance": null,
   "espn": "401919051",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 374967,
