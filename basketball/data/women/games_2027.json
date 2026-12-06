@@ -4339,10 +4339,10 @@
   "tbd": false,
   "home": "Kansas",
   "away": "Kansas City",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 86,
+  "ap": 60,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4358,7 +4358,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401906990,
