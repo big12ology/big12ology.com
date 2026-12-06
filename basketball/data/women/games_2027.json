@@ -4285,10 +4285,10 @@
   "tbd": false,
   "home": "Oregon State",
   "away": "BYU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 65,
+  "ap": 64,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4304,7 +4304,8 @@
   "aseed": null,
   "tv": [
    "CW"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401913062,
