@@ -166,6 +166,19 @@
   "source": "the-odds-api.com",
   "spread": -24.5
  },
+ "401913062": {
+  "as_of": "2026-12-06T01:31:33+00:00",
+  "books": [
+   {
+    "over_under": 132.5,
+    "provider": "DraftKings",
+    "spread": 2.5
+   }
+  ],
+  "over_under": 132.5,
+  "source": "the-odds-api.com",
+  "spread": 2.5
+ },
  "401916152": {
   "as_of": "2026-11-11T16:26:37+00:00",
   "books": [
