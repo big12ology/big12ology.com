@@ -4367,10 +4367,10 @@
   "tbd": false,
   "home": "Kansas State",
   "away": "Stephen F. Austin",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 79,
+  "ap": 44,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4386,7 +4386,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401916192,
@@ -4394,10 +4395,10 @@
   "tbd": false,
   "home": "Toledo",
   "away": "Cincinnati",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 61,
+  "ap": 68,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4413,7 +4414,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401911761,
@@ -4421,10 +4423,10 @@
   "tbd": false,
   "home": "Iowa State",
   "away": "Loyola Chicago",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 85,
+  "ap": 50,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4440,7 +4442,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401918470,
@@ -4448,10 +4451,10 @@
   "tbd": false,
   "home": "Baylor",
   "away": "UTSA",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 77,
+  "ap": 51,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4467,7 +4470,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401920503,
@@ -4475,10 +4479,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "Wyoming",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 71,
+  "ap": 47,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4494,7 +4498,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401907095,
@@ -4502,10 +4507,10 @@
   "tbd": false,
   "home": "South Carolina",
   "away": "Oklahoma State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 98,
+  "ap": 76,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4521,7 +4526,8 @@
   "aseed": null,
   "tv": [
    "ABC"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401916088,
@@ -4529,10 +4535,10 @@
   "tbd": false,
   "home": "Arizona State",
   "away": "Gonzaga",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 82,
+  "ap": 54,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4548,7 +4554,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401918937,
@@ -4556,10 +4563,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "Denver",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 82,
+  "ap": 54,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4575,7 +4582,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401918007,
