@@ -4367,10 +4367,10 @@
   "tbd": false,
   "home": "Kansas State",
   "away": "Stephen F. Austin",
-  "hp": 79,
-  "ap": 44,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4386,8 +4386,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916192,
@@ -4395,10 +4394,10 @@
   "tbd": false,
   "home": "Toledo",
   "away": "Cincinnati",
-  "hp": 61,
-  "ap": 68,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4414,8 +4413,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401911761,
@@ -4423,10 +4421,10 @@
   "tbd": false,
   "home": "Iowa State",
   "away": "Loyola Chicago",
-  "hp": 85,
-  "ap": 50,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4442,8 +4440,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918470,
@@ -4451,10 +4448,10 @@
   "tbd": false,
   "home": "Baylor",
   "away": "UTSA",
-  "hp": 77,
-  "ap": 51,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4470,8 +4467,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401920503,
@@ -4479,10 +4475,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "Wyoming",
-  "hp": 71,
-  "ap": 47,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4498,8 +4494,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401907095,
