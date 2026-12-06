@@ -3282,7 +3282,7 @@
   "venue_id": 175,
   "city": "Stillwater",
   "state": "OK",
-  "attendance": null,
+  "attendance": 5621,
   "espn": "401917558",
   "hseed": null,
   "aseed": null
@@ -3306,7 +3306,7 @@
   "venue_id": 427,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 8667,
   "espn": "401920738",
   "hseed": null,
   "aseed": null
@@ -3330,7 +3330,7 @@
   "venue_id": 87,
   "city": "Morgantown",
   "state": "WV",
-  "attendance": null,
+  "attendance": 13011,
   "espn": "401920384",
   "hseed": null,
   "aseed": null
@@ -3354,11 +3354,10 @@
   "venue_id": 3,
   "city": "Houston",
   "state": "TX",
-  "attendance": null,
+  "attendance": 7035,
   "espn": "401925704",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373061,
@@ -3379,11 +3378,10 @@
   "venue_id": 14,
   "city": "Cincinnati",
   "state": "OH",
-  "attendance": null,
+  "attendance": 12302,
   "espn": "401909547",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373074,
@@ -3404,11 +3402,10 @@
   "venue_id": 4,
   "city": "Ames",
   "state": "IA",
-  "attendance": null,
+  "attendance": 14267,
   "espn": "401909777",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373055,
@@ -3429,11 +3426,10 @@
   "venue_id": 176,
   "city": "Boulder",
   "state": "CO",
-  "attendance": null,
+  "attendance": 8965,
   "espn": "401909765",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373070,
@@ -3457,8 +3453,7 @@
   "attendance": null,
   "espn": "401912217",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373073,
@@ -4541,30 +4536,6 @@
   "aseed": null
  },
  {
-  "id": 376058,
-  "start": "2026-12-20T05:00:00.000Z",
-  "tbd": true,
-  "home": "Arizona State",
-  "away": "San Diego",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": false,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Desert Financial Arena",
-  "venue_id": 203,
-  "city": "Tempe",
-  "state": "AZ",
-  "attendance": null,
-  "espn": "401917582",
-  "hseed": null,
-  "aseed": null
- },
- {
   "id": 373229,
   "start": "2026-12-20T18:00:00.000Z",
   "tbd": false,
@@ -4609,6 +4580,30 @@
   "state": "OK",
   "attendance": null,
   "espn": "401919045",
+  "hseed": null,
+  "aseed": null
+ },
+ {
+  "id": 376058,
+  "start": "2026-12-21T00:00:00.000Z",
+  "tbd": false,
+  "home": "Arizona State",
+  "away": "San Diego",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": false,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Desert Financial Arena",
+  "venue_id": 203,
+  "city": "Tempe",
+  "state": "AZ",
+  "attendance": null,
+  "espn": "401917582",
   "hseed": null,
   "aseed": null
  },

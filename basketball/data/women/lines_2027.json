@@ -297,6 +297,39 @@
   "source": "the-odds-api.com",
   "spread": 17.8
  },
+ "401918007": {
+  "as_of": "2026-12-06T21:31:52+00:00",
+  "books": [
+   {
+    "over_under": 136.5,
+    "provider": "DraftKings",
+    "spread": -10.5
+   },
+   {
+    "over_under": 137.5,
+    "provider": "LowVig.ag",
+    "spread": -9.5
+   },
+   {
+    "over_under": 137.5,
+    "provider": "BetOnline.ag",
+    "spread": -9.5
+   },
+   {
+    "over_under": 138.5,
+    "provider": "BetRivers",
+    "spread": -8.5
+   },
+   {
+    "over_under": 136.5,
+    "provider": "FanDuel",
+    "spread": -10.5
+   }
+  ],
+  "over_under": 137.3,
+  "source": "the-odds-api.com",
+  "spread": -9.7
+ },
  "401918467": {
   "as_of": "2026-11-20T17:25:50+00:00",
   "books": [
