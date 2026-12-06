@@ -4298,14 +4298,13 @@
   "venue_id": null,
   "city": "Corvallis",
   "state": "OR",
-  "attendance": null,
+  "attendance": 3231,
   "espn": "401916157",
   "hseed": null,
   "aseed": null,
   "tv": [
    "CW"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401913062,
@@ -4326,14 +4325,13 @@
   "venue_id": null,
   "city": "Albuquerque",
   "state": "NM",
-  "attendance": null,
+  "attendance": 4113,
   "espn": "401913062",
   "hseed": null,
   "aseed": null,
   "tv": [
    "CW"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906969,
