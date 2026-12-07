@@ -4591,10 +4591,10 @@
   "tbd": false,
   "home": "Texas",
   "away": "TCU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 72,
+  "ap": 57,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4610,7 +4610,8 @@
   "aseed": null,
   "tv": [
    "ESPN2"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401919064,
