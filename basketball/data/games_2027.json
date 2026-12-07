@@ -3461,10 +3461,10 @@
   "tbd": false,
   "home": "Kansas",
   "away": "Missouri",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 97,
+  "ap": 64,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3477,7 +3477,8 @@
   "attendance": null,
   "espn": "401909791",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373093,
