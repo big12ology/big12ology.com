@@ -4352,14 +4352,13 @@
   "venue_id": null,
   "city": "Lawrence",
   "state": "KS",
-  "attendance": null,
+  "attendance": 3432,
   "espn": "401906969",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906990,
@@ -4380,14 +4379,13 @@
   "venue_id": null,
   "city": "Manhattan",
   "state": "KS",
-  "attendance": null,
+  "attendance": 3176,
   "espn": "401906990",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916192,
@@ -4408,14 +4406,13 @@
   "venue_id": null,
   "city": "Toledo",
   "state": "OH",
-  "attendance": null,
+  "attendance": 4132,
   "espn": "401916192",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401911761,
@@ -4436,14 +4433,13 @@
   "venue_id": null,
   "city": "Ames",
   "state": "IA",
-  "attendance": null,
+  "attendance": 9177,
   "espn": "401911761",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918470,
@@ -4464,14 +4460,13 @@
   "venue_id": null,
   "city": "Waco",
   "state": "TX",
-  "attendance": null,
+  "attendance": 3103,
   "espn": "401918470",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401920503,
@@ -4492,14 +4487,13 @@
   "venue_id": null,
   "city": "Boulder",
   "state": "CO",
-  "attendance": null,
+  "attendance": 2165,
   "espn": "401920503",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401907095,
@@ -4520,14 +4514,13 @@
   "venue_id": null,
   "city": "Columbia",
   "state": "SC",
-  "attendance": null,
+  "attendance": 15524,
   "espn": "401907095",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ABC"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916088,
@@ -4548,14 +4541,13 @@
   "venue_id": null,
   "city": "Tempe",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 2265,
   "espn": "401916088",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918937,
@@ -4576,14 +4568,13 @@
   "venue_id": null,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 1287,
   "espn": "401918937",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918007,
@@ -4610,8 +4601,7 @@
   "aseed": null,
   "tv": [
    "ESPN2"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401919064,
@@ -5150,6 +5140,33 @@
   ]
  },
  {
+  "id": 401917937,
+  "start": "2026-12-13T18:00:00.000Z",
+  "tbd": false,
+  "home": "Iowa State",
+  "away": "Chicago State",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": false,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Hilton Coliseum",
+  "venue_id": null,
+  "city": "Ames",
+  "state": "IA",
+  "attendance": null,
+  "espn": "401917937",
+  "hseed": null,
+  "aseed": null,
+  "tv": [
+   "ESPN+"
+  ]
+ },
+ {
   "id": 401906971,
   "start": "2026-12-13T20:00:00.000Z",
   "tbd": false,
@@ -5251,33 +5268,6 @@
   "state": "AZ",
   "attendance": null,
   "espn": "401913064",
-  "hseed": null,
-  "aseed": null,
-  "tv": [
-   "ESPN+"
-  ]
- },
- {
-  "id": 401917937,
-  "start": "2026-12-13T23:00:00.000Z",
-  "tbd": false,
-  "home": "Iowa State",
-  "away": "Chicago State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": false,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Hilton Coliseum",
-  "venue_id": null,
-  "city": "Ames",
-  "state": "IA",
-  "attendance": null,
-  "espn": "401917937",
   "hseed": null,
   "aseed": null,
   "tv": [

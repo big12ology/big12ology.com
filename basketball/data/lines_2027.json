@@ -1507,6 +1507,29 @@
   "source": "the-odds-api.com",
   "spread": -8.9
  },
+ "373093": {
+  "as_of": "2026-12-07T20:31:57+00:00",
+  "books": [
+   {
+    "over_under": 155.5,
+    "provider": "BetOnline.ag",
+    "spread": 10.5
+   },
+   {
+    "over_under": 155.5,
+    "provider": "LowVig.ag",
+    "spread": 10.5
+   },
+   {
+    "over_under": 156.5,
+    "provider": "FanDuel",
+    "spread": 10.5
+   }
+  ],
+  "over_under": 155.8,
+  "source": "the-odds-api.com",
+  "spread": 10.5
+ },
  "374504": {
   "as_of": "2026-11-02T18:38:05+00:00",
   "books": [
@@ -3197,6 +3220,29 @@
   "over_under": 152.4,
   "source": "the-odds-api.com",
   "spread": -0.6
+ },
+ "375718": {
+  "as_of": "2026-12-07T20:31:57+00:00",
+  "books": [
+   {
+    "over_under": 142.5,
+    "provider": "BetOnline.ag",
+    "spread": -33.0
+   },
+   {
+    "over_under": 142.5,
+    "provider": "LowVig.ag",
+    "spread": -33.0
+   },
+   {
+    "over_under": 142.5,
+    "provider": "FanDuel",
+    "spread": -33.5
+   }
+  ],
+  "over_under": 142.5,
+  "source": "the-odds-api.com",
+  "spread": -33.2
  },
  "378688": {
   "as_of": "2026-11-19T17:29:12+00:00",
