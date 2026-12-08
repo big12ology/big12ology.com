@@ -7250,7 +7250,7 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874295": {
   "spread": -1.5,
@@ -7280,7 +7280,7 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874411": {
   "spread": -4.8,
@@ -7312,7 +7312,7 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874425": {
   "spread": 2.2,
@@ -7344,7 +7344,7 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401915453": {
   "spread": -5.0,
@@ -7376,7 +7376,7 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874422": {
   "spread": -3.5,
@@ -7408,7 +7408,7 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874426": {
   "spread": -4.0,
@@ -7440,7 +7440,7 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874431": {
   "spread": -2.5,
@@ -7472,19 +7472,19 @@
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874395": {
-  "spread": -6.8,
+  "spread": -6.2,
   "spread_open": -6.5,
   "over_under": 52.2,
   "over_under_open": 52.2,
-  "home_ml": -257.5,
-  "away_ml": 212.5,
+  "home_ml": -251.5,
+  "away_ml": 207.5,
   "books": [
    {
     "provider": "Bovada",
-    "spread": -7,
+    "spread": -6,
     "spread_open": -6.5,
     "over_under": 52,
     "over_under_open": 52,
@@ -7497,36 +7497,45 @@
     "spread_open": -6.5,
     "over_under": 52.5,
     "over_under_open": 52.5,
-    "home_ml": -270,
-    "away_ml": 220
+    "home_ml": -258,
+    "away_ml": 210
    }
   ],
   "source": "collegefootballdata.com",
   "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  },
  "401874406": {
-  "spread": -13.5,
-  "spread_open": -11.5,
+  "spread": -11.8,
+  "spread_open": -11.2,
   "over_under": 54.5,
   "over_under_open": 54.5,
-  "home_ml": -520.0,
-  "away_ml": 390.0,
+  "home_ml": -482.5,
+  "away_ml": 367.5,
   "books": [
    {
     "provider": "DraftKings",
-    "spread": -13.5,
+    "spread": -12.5,
     "spread_open": -11.5,
     "over_under": 54.5,
     "over_under_open": 54.5,
-    "home_ml": -520,
-    "away_ml": 390
+    "home_ml": -485,
+    "away_ml": 370
+   },
+   {
+    "provider": "Bovada",
+    "spread": -11,
+    "spread_open": -11,
+    "over_under": 54.5,
+    "over_under_open": 54.5,
+    "home_ml": -480,
+    "away_ml": 365
    }
   ],
   "source": "collegefootballdata.com",
-  "spread_open_books": 1,
+  "spread_open_books": 2,
   "spread_open_src": "collegefootballdata.com",
-  "as_of": "2026-12-08T09:31:13+00:00"
+  "as_of": "2026-12-08T12:31:19+00:00"
  }
 }
