@@ -3522,7 +3522,7 @@
   "venue_id": 201,
   "city": "Lubbock",
   "state": "TX",
-  "attendance": null,
+  "attendance": 12226,
   "espn": "401921135",
   "hseed": null,
   "aseed": null
@@ -3546,7 +3546,7 @@
   "venue_id": 150,
   "city": "Fort Worth",
   "state": "TX",
-  "attendance": null,
+  "attendance": 4573,
   "espn": "401919052",
   "hseed": null,
   "aseed": null
@@ -3570,11 +3570,10 @@
   "venue_id": 202,
   "city": "Manhattan",
   "state": "KS",
-  "attendance": null,
+  "attendance": 6065,
   "espn": "401909802",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375715,
@@ -3595,11 +3594,10 @@
   "venue_id": 203,
   "city": "Tempe",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 5322,
   "espn": "401921736",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373104,
@@ -3610,7 +3608,7 @@
   "hp": null,
   "ap": null,
   "final": false,
-  "status": "scheduled",
+  "status": "in_progress",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4923,8 +4921,8 @@
  },
  {
   "id": 376165,
-  "start": "2026-12-23T05:00:00.000Z",
-  "tbd": true,
+  "start": "2026-12-24T01:00:00.000Z",
+  "tbd": false,
   "home": "Arizona State",
   "away": "Idaho",
   "hp": null,

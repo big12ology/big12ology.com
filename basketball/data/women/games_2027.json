@@ -4676,14 +4676,13 @@
   "venue_id": null,
   "city": "Manhattan",
   "state": "KS",
-  "attendance": null,
+  "attendance": 2815,
   "espn": "401906991",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916089,
@@ -4704,14 +4703,13 @@
   "venue_id": null,
   "city": "Tempe",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 1926,
   "espn": "401916089",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918471,
@@ -4719,10 +4717,10 @@
   "tbd": false,
   "home": "Baylor",
   "away": "Texas Southern",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 115,
+  "ap": 51,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4732,7 +4730,7 @@
   "venue_id": null,
   "city": "Waco",
   "state": "TX",
-  "attendance": null,
+  "attendance": 3897,
   "espn": "401918471",
   "hseed": null,
   "aseed": null,
@@ -4746,10 +4744,10 @@
   "tbd": false,
   "home": "Arizona",
   "away": "Southeast Missouri State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 82,
+  "ap": 50,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4759,7 +4757,7 @@
   "venue_id": null,
   "city": "Tucson",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 10743,
   "espn": "401913063",
   "hseed": null,
   "aseed": null,
@@ -4773,10 +4771,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "Southern Utah",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 70,
+  "ap": 57,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4786,7 +4784,7 @@
   "venue_id": null,
   "city": "Provo",
   "state": "UT",
-  "attendance": null,
+  "attendance": 1560,
   "espn": "401916158",
   "hseed": null,
   "aseed": null,
@@ -5006,7 +5004,9 @@
   "espn": "401906992",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [
+   "Hudl.com"
+  ]
  },
  {
   "id": 401917751,
