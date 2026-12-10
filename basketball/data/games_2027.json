@@ -3621,8 +3621,7 @@
   "attendance": null,
   "espn": "401909712",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373103,
@@ -3646,8 +3645,7 @@
   "attendance": null,
   "espn": "401909755",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375749,
@@ -3668,11 +3666,10 @@
   "venue_id": 173,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 5336,
   "espn": "401920346",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375744,
@@ -3680,10 +3677,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "Utah State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 82,
+  "ap": 95,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
