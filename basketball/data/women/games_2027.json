@@ -4798,10 +4798,10 @@
   "tbd": false,
   "home": "Iowa",
   "away": "Iowa State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 65,
+  "ap": 51,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4817,7 +4817,8 @@
   "aseed": null,
   "tv": [
    "FS1"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401906970,
