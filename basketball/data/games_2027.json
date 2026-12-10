@@ -3605,10 +3605,10 @@
   "tbd": false,
   "home": "Pittsburgh",
   "away": "West Virginia",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 59,
+  "ap": 93,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3621,7 +3621,8 @@
   "attendance": null,
   "espn": "401909712",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373103,
