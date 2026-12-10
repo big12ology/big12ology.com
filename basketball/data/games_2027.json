@@ -3630,10 +3630,10 @@
   "tbd": false,
   "home": "Baylor",
   "away": "Queens University",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 85,
+  "ap": 60,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3646,7 +3646,8 @@
   "attendance": null,
   "espn": "401909755",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375749,
@@ -3654,10 +3655,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "California Baptist",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 77,
+  "ap": 80,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3670,7 +3671,8 @@
   "attendance": null,
   "espn": "401920346",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375744,
