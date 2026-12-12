@@ -3750,10 +3750,10 @@
   "tbd": false,
   "home": "Indiana",
   "away": "UCF",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 82,
+  "ap": 80,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3766,7 +3766,8 @@
   "attendance": null,
   "espn": "401916293",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373132,
