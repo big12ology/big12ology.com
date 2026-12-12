@@ -4838,14 +4838,13 @@
   "venue_id": null,
   "city": "Lawrence",
   "state": "KS",
-  "attendance": null,
+  "attendance": 2736,
   "espn": "401906970",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918008,
@@ -4866,14 +4865,13 @@
   "venue_id": null,
   "city": "Fort Worth",
   "state": "TX",
-  "attendance": null,
+  "attendance": 2313,
   "espn": "401918008",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401913839,
@@ -4881,10 +4879,10 @@
   "tbd": false,
   "home": "Rice",
   "away": "Houston",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 75,
+  "ap": 44,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4894,7 +4892,7 @@
   "venue_id": null,
   "city": "Houston",
   "state": "TX",
-  "attendance": null,
+  "attendance": 1095,
   "espn": "401913839",
   "hseed": null,
   "aseed": null,
@@ -5871,6 +5869,33 @@
   ]
  },
  {
+  "id": 401922864,
+  "start": "2026-12-31T00:00:00.000Z",
+  "tbd": false,
+  "home": "Oklahoma State",
+  "away": "Arizona",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": true,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Gallagher-Iba Arena",
+  "venue_id": null,
+  "city": "Stillwater",
+  "state": "OK",
+  "attendance": null,
+  "espn": "401922864",
+  "hseed": null,
+  "aseed": null,
+  "tv": [
+   "ESPN+"
+  ]
+ },
+ {
   "id": 401922868,
   "start": "2026-12-31T00:00:00.000Z",
   "tbd": false,
@@ -5918,33 +5943,6 @@
   "state": "TX",
   "attendance": null,
   "espn": "401922871",
-  "hseed": null,
-  "aseed": null,
-  "tv": [
-   "ESPN+"
-  ]
- },
- {
-  "id": 401922864,
-  "start": "2026-12-31T00:30:00.000Z",
-  "tbd": false,
-  "home": "Oklahoma State",
-  "away": "Arizona",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": true,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Gallagher-Iba Arena",
-  "venue_id": null,
-  "city": "Stillwater",
-  "state": "OK",
-  "attendance": null,
-  "espn": "401922864",
   "hseed": null,
   "aseed": null,
   "tv": [

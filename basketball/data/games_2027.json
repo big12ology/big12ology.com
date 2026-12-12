@@ -3714,11 +3714,10 @@
   "venue_id": 144,
   "city": "Iowa City",
   "state": "IA",
-  "attendance": null,
+  "attendance": 14057,
   "espn": "401909778",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373115,

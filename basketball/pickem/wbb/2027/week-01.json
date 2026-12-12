@@ -1,0 +1,84 @@
+{
+ "game_count": 6,
+ "games": [
+  {
+   "away": "BYU",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922856,
+   "home": "Arizona",
+   "kickoff": "2026-12-19T21:00:00.000Z",
+   "kickoff_at": 1797714000,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  },
+  {
+   "away": "Iowa State",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922857,
+   "home": "Kansas State",
+   "kickoff": "2026-12-19T22:00:00.000Z",
+   "kickoff_at": 1797717600,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  },
+  {
+   "away": "Colorado",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922859,
+   "home": "Texas Tech",
+   "kickoff": "2026-12-20T19:00:00.000Z",
+   "kickoff_at": 1797793200,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  },
+  {
+   "away": "West Virginia",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922861,
+   "home": "UCF",
+   "kickoff": "2026-12-20T19:00:00.000Z",
+   "kickoff_at": 1797793200,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  },
+  {
+   "away": "Cincinnati",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922858,
+   "home": "TCU",
+   "kickoff": "2026-12-20T20:00:00.000Z",
+   "kickoff_at": 1797796800,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  },
+  {
+   "away": "Oklahoma State",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922860,
+   "home": "Kansas",
+   "kickoff": "2026-12-20T20:00:00.000Z",
+   "kickoff_at": 1797796800,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  }
+ ],
+ "league": "wbb",
+ "lock_at": null,
+ "pickable_count": 0,
+ "published": "2026-12-12T00:31:54+00:00",
+ "season": 2027,
+ "status": "no_contest",
+ "week": 1
+}
