@@ -3738,11 +3738,10 @@
   "venue_id": 394,
   "city": "Kansas City",
   "state": "MO",
-  "attendance": null,
+  "attendance": 6103,
   "espn": "401909803",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373120,
@@ -3763,11 +3762,10 @@
   "venue_id": 212,
   "city": "Bloomington",
   "state": "IN",
-  "attendance": null,
+  "attendance": 17222,
   "espn": "401916293",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373132,
@@ -3775,10 +3773,10 @@
   "tbd": false,
   "home": "Arizona",
   "away": "Tennessee Tech",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 132,
+  "ap": 101,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3802,7 +3800,7 @@
   "hp": null,
   "ap": null,
   "final": false,
-  "status": "scheduled",
+  "status": "in_progress",
   "neutral": true,
   "conf": false,
   "tourney": false,

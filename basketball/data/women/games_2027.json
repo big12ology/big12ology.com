@@ -4925,8 +4925,7 @@
   "aseed": null,
   "tv": [
    "ESPN2"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401916193,
@@ -4934,10 +4933,10 @@
   "tbd": false,
   "home": "Cincinnati",
   "away": "IU Indianapolis",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 75,
+  "ap": 42,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4947,7 +4946,7 @@
   "venue_id": null,
   "city": "Cincinnati",
   "state": "OH",
-  "attendance": null,
+  "attendance": 1445,
   "espn": "401916193",
   "hseed": null,
   "aseed": null,
