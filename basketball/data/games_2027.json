@@ -3822,10 +3822,10 @@
   "tbd": false,
   "home": "TCU",
   "away": "Clemson",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 69,
+  "ap": 53,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3838,7 +3838,8 @@
   "attendance": null,
   "espn": "401918079",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375849,
@@ -3846,10 +3847,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "Cal State Fullerton",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 98,
+  "ap": 57,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3862,7 +3863,8 @@
   "attendance": null,
   "espn": "401920162",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373130,
