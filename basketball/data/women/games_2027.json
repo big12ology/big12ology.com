@@ -4919,7 +4919,7 @@
   "venue_id": null,
   "city": "Oklahoma City",
   "state": "OK",
-  "attendance": null,
+  "attendance": 7468,
   "espn": "401907096",
   "hseed": null,
   "aseed": null,
@@ -4973,23 +4973,22 @@
   "venue_id": null,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 1516,
   "espn": "401918938",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401906992,
   "start": "2026-12-12T23:00:00.000Z",
   "tbd": false,
-  "home": "Kansas State",
-  "away": "Creighton",
-  "hp": 64,
-  "ap": 63,
+  "home": "Creighton",
+  "away": "Kansas State",
+  "hp": 63,
+  "ap": 64,
   "final": true,
   "status": "final",
   "neutral": true,
@@ -5001,14 +5000,13 @@
   "venue_id": null,
   "city": "Saint Joseph",
   "state": "MO",
-  "attendance": null,
+  "attendance": 1547,
   "espn": "401906992",
   "hseed": null,
   "aseed": null,
   "tv": [
    "Hudl.com"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401917751,
@@ -5029,14 +5027,13 @@
   "venue_id": null,
   "city": "Boulder",
   "state": "CO",
-  "attendance": null,
+  "attendance": 2409,
   "espn": "401917751",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401907171,
@@ -5057,14 +5054,13 @@
   "venue_id": null,
   "city": "Villanova",
   "state": "PA",
-  "attendance": null,
+  "attendance": 2311,
   "espn": "401907171",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401903563,
@@ -5085,12 +5081,11 @@
   "venue_id": null,
   "city": "San Diego",
   "state": "CA",
-  "attendance": null,
+  "attendance": 161,
   "espn": "401903563",
   "hseed": null,
   "aseed": null,
-  "tv": [],
-  "src": "espn"
+  "tv": []
  },
  {
   "id": 401916159,
@@ -5111,14 +5106,13 @@
   "venue_id": null,
   "city": "Provo",
   "state": "UT",
-  "attendance": null,
+  "attendance": 2268,
   "espn": "401916159",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401912974,
