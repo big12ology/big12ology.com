@@ -3967,10 +3967,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "Abilene Christian",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 100,
+  "ap": 96,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3983,7 +3983,8 @@
   "attendance": null,
   "espn": "401917972",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375866,
@@ -3991,10 +3992,10 @@
   "tbd": false,
   "home": "Houston",
   "away": "LSU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 63,
+  "ap": 76,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4007,7 +4008,8 @@
   "attendance": null,
   "espn": "401921705",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373146,
