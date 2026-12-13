@@ -3872,10 +3872,10 @@
   "tbd": false,
   "home": "UConn",
   "away": "Kansas",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 84,
+  "ap": 77,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -3888,7 +3888,8 @@
   "attendance": null,
   "espn": "401909792",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373131,
