@@ -1836,6 +1836,49 @@
   "source": "the-odds-api.com",
   "spread": -25.3
  },
+ "373146": {
+  "as_of": "2026-12-13T17:31:37+00:00",
+  "books": [
+   {
+    "over_under": 136.5,
+    "provider": "BetOnline.ag",
+    "spread": -40.0
+   },
+   {
+    "over_under": 136.5,
+    "provider": "LowVig.ag",
+    "spread": -40.0
+   },
+   {
+    "over_under": 137.5,
+    "provider": "BetMGM",
+    "spread": -40.5
+   },
+   {
+    "over_under": 137.5,
+    "provider": "DraftKings",
+    "spread": -40.5
+   },
+   {
+    "over_under": 137.0,
+    "provider": "Bovada",
+    "spread": -40.5
+   },
+   {
+    "over_under": 137.5,
+    "provider": "BetRivers",
+    "spread": -40.5
+   },
+   {
+    "over_under": 137.5,
+    "provider": "FanDuel",
+    "spread": -40.5
+   }
+  ],
+  "over_under": 137.1,
+  "source": "the-odds-api.com",
+  "spread": -40.4
+ },
  "374504": {
   "as_of": "2026-11-02T18:38:05+00:00",
   "books": [
@@ -3667,58 +3710,163 @@
   "spread": -11.2
  },
  "375866": {
-  "as_of": "2026-12-12T21:31:32+00:00",
+  "as_of": "2026-12-13T17:31:37+00:00",
   "books": [
    {
-    "over_under": 145.0,
+    "over_under": 144.0,
     "provider": "BetOnline.ag",
-    "spread": -12.0
+    "spread": -11.5
    },
    {
-    "over_under": 145.0,
+    "over_under": 144.0,
     "provider": "LowVig.ag",
-    "spread": -12.0
+    "spread": -11.5
+   },
+   {
+    "over_under": 143.5,
+    "provider": "FanDuel",
+    "spread": -10.5
+   },
+   {
+    "over_under": 143.5,
+    "provider": "DraftKings",
+    "spread": -11.5
+   },
+   {
+    "over_under": 143.5,
+    "provider": "BetRivers",
+    "spread": -11.5
+   },
+   {
+    "over_under": 143.5,
+    "provider": "BetMGM",
+    "spread": -11.5
+   },
+   {
+    "over_under": 144.0,
+    "provider": "BetUS",
+    "spread": -11.0
+   },
+   {
+    "over_under": 143.5,
+    "provider": "Bovada",
+    "spread": -11.0
+   },
+   {
+    "over_under": 144.0,
+    "provider": "MyBookie.ag",
+    "spread": -11.0
    }
   ],
-  "over_under": 145.0,
+  "over_under": 143.7,
   "source": "the-odds-api.com",
-  "spread": -12.0
+  "spread": -11.2
  },
  "375869": {
-  "as_of": "2026-12-12T21:31:32+00:00",
+  "as_of": "2026-12-13T17:31:37+00:00",
   "books": [
    {
-    "over_under": 145.0,
+    "over_under": 143.5,
     "provider": "BetOnline.ag",
-    "spread": -5.0
+    "spread": -6.5
    },
    {
-    "over_under": 145.0,
+    "over_under": 143.5,
     "provider": "LowVig.ag",
-    "spread": -5.0
+    "spread": -6.5
+   },
+   {
+    "over_under": 144.5,
+    "provider": "FanDuel",
+    "spread": -6.5
+   },
+   {
+    "over_under": 144.5,
+    "provider": "DraftKings",
+    "spread": -6.5
+   },
+   {
+    "over_under": 144.5,
+    "provider": "BetRivers",
+    "spread": -6.5
+   },
+   {
+    "over_under": 144.5,
+    "provider": "BetMGM",
+    "spread": -6.5
+   },
+   {
+    "over_under": 144.0,
+    "provider": "BetUS",
+    "spread": -6.5
+   },
+   {
+    "over_under": 144.5,
+    "provider": "Bovada",
+    "spread": -6.5
+   },
+   {
+    "over_under": 144.5,
+    "provider": "MyBookie.ag",
+    "spread": -6.5
    }
   ],
-  "over_under": 145.0,
+  "over_under": 144.2,
   "source": "the-odds-api.com",
-  "spread": -5.0
+  "spread": -6.5
  },
  "375876": {
-  "as_of": "2026-12-12T21:31:32+00:00",
+  "as_of": "2026-12-13T17:31:37+00:00",
   "books": [
    {
-    "over_under": 139.5,
+    "over_under": 141.5,
     "provider": "BetOnline.ag",
+    "spread": -12.0
+   },
+   {
+    "over_under": 141.5,
+    "provider": "LowVig.ag",
+    "spread": -12.0
+   },
+   {
+    "over_under": 141.5,
+    "provider": "DraftKings",
+    "spread": -12.5
+   },
+   {
+    "over_under": 140.5,
+    "provider": "FanDuel",
     "spread": -11.5
    },
    {
-    "over_under": 139.5,
-    "provider": "LowVig.ag",
-    "spread": -11.5
+    "over_under": 141.5,
+    "provider": "BetMGM",
+    "spread": -12.5
+   },
+   {
+    "over_under": 140.5,
+    "provider": "BetRivers",
+    "spread": -12.5
+   },
+   {
+    "over_under": 141.5,
+    "provider": "BetUS",
+    "spread": -12.0
+   },
+   {
+    "over_under": 141.0,
+    "provider": "Bovada",
+    "spread": -12.0
+   },
+   {
+    "over_under": 141.5,
+    "provider": "MyBookie.ag",
+    "spread": -12.0
    }
   ],
-  "over_under": 139.5,
+  "over_under": 141.2,
   "source": "the-odds-api.com",
-  "spread": -11.5
+  "spread": -12.1
  },
  "378688": {
   "as_of": "2026-11-19T17:29:12+00:00",
