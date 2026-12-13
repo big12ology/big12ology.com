@@ -5176,10 +5176,10 @@
   "tbd": false,
   "home": "Kansas",
   "away": "Northwestern",
-  "hp": 73,
-  "ap": 75,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5195,8 +5195,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918009,
@@ -5204,10 +5203,10 @@
   "tbd": false,
   "home": "TCU",
   "away": "Penn State",
-  "hp": 66,
-  "ap": 43,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5223,8 +5222,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401918861,
@@ -5232,10 +5230,10 @@
   "tbd": false,
   "home": "Mississippi State",
   "away": "Texas Tech",
-  "hp": 76,
-  "ap": 62,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5251,8 +5249,7 @@
   "aseed": null,
   "tv": [
    "SECN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401913064,
