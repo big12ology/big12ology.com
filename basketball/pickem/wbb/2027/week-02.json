@@ -1,0 +1,36 @@
+{
+ "game_count": 2,
+ "games": [
+  {
+   "away": "Utah",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922863,
+   "home": "Arizona State",
+   "kickoff": "2026-12-21T20:00:00.000Z",
+   "kickoff_at": 1797883200,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  },
+  {
+   "away": "Baylor",
+   "b12": "both",
+   "books": null,
+   "game_id": 401922862,
+   "home": "Houston",
+   "kickoff": "2026-12-22T01:00:00.000Z",
+   "kickoff_at": 1797901200,
+   "neutral": false,
+   "spread_raw": null,
+   "spread_x2": null
+  }
+ ],
+ "league": "wbb",
+ "lock_at": null,
+ "pickable_count": 0,
+ "published": "2026-12-13T20:31:54+00:00",
+ "season": 2027,
+ "status": "no_contest",
+ "week": 2
+}

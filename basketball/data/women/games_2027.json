@@ -5120,10 +5120,10 @@
   "tbd": false,
   "home": "Houston",
   "away": "LSU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 49,
+  "ap": 94,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -5139,7 +5139,8 @@
   "aseed": null,
   "tv": [
    "ESPN"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401917937,
@@ -5147,10 +5148,10 @@
   "tbd": false,
   "home": "Iowa State",
   "away": "Chicago State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 81,
+  "ap": 58,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5166,7 +5167,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401906971,
