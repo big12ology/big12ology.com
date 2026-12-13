@@ -4988,10 +4988,10 @@
   "tbd": false,
   "home": "Kansas State",
   "away": "Creighton",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 64,
+  "ap": 63,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -5007,7 +5007,8 @@
   "aseed": null,
   "tv": [
    "Hudl.com"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401917751,
@@ -5015,10 +5016,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "San Francisco",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 79,
+  "ap": 73,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5034,7 +5035,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401907171,
@@ -5042,10 +5044,10 @@
   "tbd": false,
   "home": "Villanova",
   "away": "West Virginia",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 61,
+  "ap": 81,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5061,7 +5063,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401903563,
@@ -5069,10 +5072,10 @@
   "tbd": false,
   "home": "Washington State",
   "away": "Arizona State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 57,
+  "ap": 73,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -5086,7 +5089,8 @@
   "espn": "401903563",
   "hseed": null,
   "aseed": null,
-  "tv": []
+  "tv": [],
+  "src": "espn"
  },
  {
   "id": 401916159,
@@ -5094,10 +5098,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "California Baptist",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 96,
+  "ap": 53,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5113,7 +5117,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401912974,
