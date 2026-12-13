@@ -3917,10 +3917,10 @@
   "tbd": false,
   "home": "Texas Tech",
   "away": "USC",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 63,
+  "ap": 69,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -3933,7 +3933,8 @@
   "attendance": null,
   "espn": "401921136",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375865,
