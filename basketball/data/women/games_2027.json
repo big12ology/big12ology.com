@@ -5288,10 +5288,10 @@
   "tbd": false,
   "home": "Arizona State",
   "away": "Colorado State",
-  "hp": 69,
-  "ap": 57,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -5305,8 +5305,7 @@
   "espn": "401916090",
   "hseed": null,
   "aseed": null,
-  "tv": [],
-  "src": "espn"
+  "tv": []
  },
  {
   "id": 401907097,
