@@ -4062,10 +4062,10 @@
   "tbd": false,
   "home": "Oregon State",
   "away": "Arizona State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 83,
+  "ap": 81,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4078,7 +4078,8 @@
   "attendance": null,
   "espn": "401921737",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375907,
