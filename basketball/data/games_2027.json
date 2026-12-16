@@ -4110,10 +4110,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "Cal Poly",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 99,
+  "ap": 79,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4126,7 +4126,8 @@
   "attendance": null,
   "espn": "401909767",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375904,
@@ -4134,10 +4135,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "Weber State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 106,
+  "ap": 57,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4150,7 +4151,8 @@
   "attendance": null,
   "espn": "401921744",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375933,
