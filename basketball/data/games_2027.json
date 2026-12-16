@@ -4098,11 +4098,10 @@
   "venue_id": 201,
   "city": "Lubbock",
   "state": "TX",
-  "attendance": null,
+  "attendance": 10833,
   "espn": "401921137",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373154,
@@ -4123,11 +4122,10 @@
   "venue_id": 176,
   "city": "Boulder",
   "state": "CO",
-  "attendance": null,
+  "attendance": 3868,
   "espn": "401909767",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375904,
@@ -4148,11 +4146,10 @@
   "venue_id": 204,
   "city": "Provo",
   "state": "UT",
-  "attendance": null,
+  "attendance": 17890,
   "espn": "401921744",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375933,
