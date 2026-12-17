@@ -4157,10 +4157,10 @@
   "tbd": false,
   "home": "West Virginia",
   "away": "Northern Arizona",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 82,
+  "ap": 65,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4173,7 +4173,8 @@
   "attendance": null,
   "espn": "401921770",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375934,
@@ -4181,10 +4182,10 @@
   "tbd": false,
   "home": "UCF",
   "away": "Florida International",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 76,
+  "ap": 85,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4197,7 +4198,8 @@
   "attendance": null,
   "espn": "401921758",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375943,
@@ -4205,10 +4207,10 @@
   "tbd": false,
   "home": "Oklahoma State",
   "away": "Oral Roberts",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 79,
+  "ap": 64,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4221,7 +4223,8 @@
   "attendance": null,
   "espn": "401919044",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 375945,
