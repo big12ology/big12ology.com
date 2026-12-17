@@ -4232,10 +4232,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "Portland",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 75,
+  "ap": 68,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4248,7 +4248,8 @@
   "attendance": null,
   "espn": "401917576",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373191,
