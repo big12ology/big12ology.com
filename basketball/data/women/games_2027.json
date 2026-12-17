@@ -5536,14 +5536,13 @@
   "venue_id": null,
   "city": "Lawrence",
   "state": "KS",
-  "attendance": null,
+  "attendance": 2652,
   "espn": "401906972",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401913065,
@@ -5564,14 +5563,13 @@
   "venue_id": null,
   "city": "Tucson",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 4669,
   "espn": "401913065",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401915988,

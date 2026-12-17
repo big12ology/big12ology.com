@@ -4170,11 +4170,10 @@
   "venue_id": 87,
   "city": "Morgantown",
   "state": "WV",
-  "attendance": null,
+  "attendance": 8695,
   "espn": "401921770",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375934,
@@ -4195,11 +4194,10 @@
   "venue_id": 10,
   "city": "Orlando",
   "state": "FL",
-  "attendance": null,
+  "attendance": 4686,
   "espn": "401921758",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375943,
@@ -4220,11 +4218,10 @@
   "venue_id": 175,
   "city": "Stillwater",
   "state": "OK",
-  "attendance": null,
+  "attendance": 4364,
   "espn": "401919044",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 375945,
@@ -4245,11 +4242,10 @@
   "venue_id": 173,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 5102,
   "espn": "401917576",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373191,
@@ -5020,30 +5016,6 @@
   "aseed": null
  },
  {
-  "id": 373294,
-  "start": "2026-12-29T21:00:00.000Z",
-  "tbd": false,
-  "home": "Baylor",
-  "away": "Mississippi Valley State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": false,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Foster Pavilion",
-  "venue_id": 332,
-  "city": "Waco",
-  "state": "TX",
-  "attendance": null,
-  "espn": "401909758",
-  "hseed": null,
-  "aseed": null
- },
- {
   "id": 376195,
   "start": "2026-12-29T21:00:00.000Z",
   "tbd": false,
@@ -5088,6 +5060,30 @@
   "state": "OH",
   "attendance": null,
   "espn": "401921752",
+  "hseed": null,
+  "aseed": null
+ },
+ {
+  "id": 373294,
+  "start": "2026-12-30T00:00:00.000Z",
+  "tbd": false,
+  "home": "Baylor",
+  "away": "Mississippi Valley State",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": false,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Foster Pavilion",
+  "venue_id": 332,
+  "city": "Waco",
+  "state": "TX",
+  "attendance": null,
+  "espn": "401909758",
   "hseed": null,
   "aseed": null
  },
