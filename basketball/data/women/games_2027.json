@@ -5590,14 +5590,13 @@
   "venue_id": null,
   "city": "Stanford",
   "state": "CA",
-  "attendance": null,
+  "attendance": 2330,
   "espn": "401915988",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ACCNX"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401912962,
