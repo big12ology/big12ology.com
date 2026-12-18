@@ -5577,10 +5577,10 @@
   "tbd": false,
   "home": "Stanford",
   "away": "Arizona State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 53,
+  "ap": 74,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5596,7 +5596,8 @@
   "aseed": null,
   "tv": [
    "ACCNX"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401912962,
