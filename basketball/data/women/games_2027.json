@@ -5604,10 +5604,10 @@
   "tbd": false,
   "home": "Tennessee",
   "away": "Baylor",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 88,
+  "ap": 86,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -5623,7 +5623,8 @@
   "aseed": null,
   "tv": [
    "ESPN2"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922856,
