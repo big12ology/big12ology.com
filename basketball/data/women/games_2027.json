@@ -5631,10 +5631,10 @@
   "tbd": false,
   "home": "Arizona",
   "away": "BYU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 71,
+  "ap": 74,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -5650,7 +5650,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922857,

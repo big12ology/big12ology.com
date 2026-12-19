@@ -4327,10 +4327,10 @@
   "tbd": false,
   "home": "Wake Forest",
   "away": "West Virginia",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 69,
+  "ap": 83,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4343,7 +4343,8 @@
   "attendance": null,
   "espn": "401909735",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376015,
@@ -4351,10 +4352,10 @@
   "tbd": false,
   "home": "UCF",
   "away": "Virginia Tech",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 68,
+  "ap": 69,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4367,7 +4368,8 @@
   "attendance": null,
   "espn": "401920407",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376022,
