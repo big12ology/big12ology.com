@@ -4546,10 +4546,10 @@
   "tbd": false,
   "home": "Florida State",
   "away": "Houston",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 70,
+  "ap": 81,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4562,7 +4562,8 @@
   "attendance": null,
   "espn": "401909703",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376056,
@@ -4570,10 +4571,10 @@
   "tbd": false,
   "home": "Oklahoma State",
   "away": "Northwestern",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 96,
+  "ap": 71,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4586,7 +4587,8 @@
   "attendance": null,
   "espn": "401919045",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376058,
