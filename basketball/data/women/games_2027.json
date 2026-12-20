@@ -5644,14 +5644,13 @@
   "venue_id": null,
   "city": "Tucson",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 6301,
   "espn": "401922856",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401922857,
@@ -5672,14 +5671,13 @@
   "venue_id": null,
   "city": "Manhattan",
   "state": "KS",
-  "attendance": null,
+  "attendance": 3462,
   "espn": "401922857",
   "hseed": null,
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401922859,
