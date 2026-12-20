@@ -4338,7 +4338,7 @@
   "venue_id": 57,
   "city": "Greensboro",
   "state": "NC",
-  "attendance": null,
+  "attendance": 6329,
   "espn": "401909735",
   "hseed": null,
   "aseed": null
@@ -4386,7 +4386,7 @@
   "venue_id": 150,
   "city": "Fort Worth",
   "state": "TX",
-  "attendance": null,
+  "attendance": 4553,
   "espn": "401919053",
   "hseed": null,
   "aseed": null
@@ -4434,11 +4434,10 @@
   "venue_id": 357,
   "city": "Phoenix",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 13182,
   "espn": "401909747",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376003,
@@ -4459,11 +4458,10 @@
   "venue_id": 173,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 5161,
   "espn": "401921761",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376027,
@@ -4484,11 +4482,10 @@
   "venue_id": 431,
   "city": "Cincinnati",
   "state": "OH",
-  "attendance": null,
+  "attendance": 3501,
   "espn": "401918081",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373215,
@@ -4500,20 +4497,19 @@
   "ap": 79,
   "final": true,
   "status": "final",
-  "neutral": false,
+  "neutral": true,
   "conf": false,
   "tourney": false,
   "notes": null,
   "season_type": "regular",
-  "venue": "Alaska Airlines Arena",
-  "venue_id": 207,
+  "venue": "Climate Pledge Arena",
+  "venue_id": 411,
   "city": "Seattle",
   "state": "WA",
-  "attendance": null,
+  "attendance": 5672,
   "espn": "401909756",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376046,
@@ -4537,8 +4533,7 @@
   "attendance": null,
   "espn": "401921677",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373229,
@@ -4562,8 +4557,7 @@
   "attendance": null,
   "espn": "401909703",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376056,
@@ -4587,8 +4581,7 @@
   "attendance": null,
   "espn": "401919045",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376058,
