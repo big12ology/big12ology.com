@@ -4496,10 +4496,10 @@
   "tbd": false,
   "home": "Washington",
   "away": "Baylor",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 70,
+  "ap": 79,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4512,7 +4512,8 @@
   "attendance": null,
   "espn": "401909756",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376046,
@@ -4520,10 +4521,10 @@
   "tbd": false,
   "home": "San Diego State",
   "away": "BYU",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 70,
+  "ap": 69,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4536,7 +4537,8 @@
   "attendance": null,
   "espn": "401921677",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373229,
