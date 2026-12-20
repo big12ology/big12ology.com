@@ -4421,10 +4421,10 @@
   "tbd": false,
   "home": "Arizona",
   "away": "Arkansas",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 81,
+  "ap": 72,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4437,7 +4437,8 @@
   "attendance": null,
   "espn": "401909747",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376003,
