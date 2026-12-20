@@ -4446,10 +4446,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "Sam Houston",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 68,
+  "ap": 79,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4462,7 +4462,8 @@
   "attendance": null,
   "espn": "401921761",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376027,
