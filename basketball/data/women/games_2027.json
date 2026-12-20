@@ -5741,10 +5741,10 @@
   "tbd": false,
   "home": "TCU",
   "away": "Cincinnati",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 71,
+  "ap": 64,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -5760,7 +5760,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922860,
@@ -5768,10 +5769,10 @@
   "tbd": false,
   "home": "Kansas",
   "away": "Oklahoma State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 64,
+  "ap": 83,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -5787,7 +5788,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922863,
