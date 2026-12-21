@@ -4554,7 +4554,7 @@
   "venue_id": 15,
   "city": "Jacksonville",
   "state": "FL",
-  "attendance": null,
+  "attendance": 5132,
   "espn": "401909703",
   "hseed": null,
   "aseed": null
@@ -4578,7 +4578,7 @@
   "venue_id": 461,
   "city": "Tulsa",
   "state": "OK",
-  "attendance": null,
+  "attendance": 3279,
   "espn": "401919045",
   "hseed": null,
   "aseed": null
@@ -4602,11 +4602,10 @@
   "venue_id": 203,
   "city": "Tempe",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 5936,
   "espn": "401917582",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373238,
@@ -4614,10 +4613,10 @@
   "tbd": false,
   "home": "Baylor",
   "away": "University of The Ozarks",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 83,
+  "ap": 49,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4630,7 +4629,8 @@
   "attendance": null,
   "espn": "401909757",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373237,
@@ -4641,7 +4641,7 @@
   "hp": null,
   "ap": null,
   "final": false,
-  "status": "scheduled",
+  "status": "in_progress",
   "neutral": false,
   "conf": false,
   "tourney": false,
