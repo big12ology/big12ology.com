@@ -4713,10 +4713,10 @@
   "tbd": false,
   "home": "Kansas State",
   "away": "Lindenwood",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 89,
+  "ap": 62,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4729,7 +4729,8 @@
   "attendance": null,
   "espn": "401909805",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373239,
