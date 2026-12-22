@@ -4651,11 +4651,10 @@
   "venue_id": 4,
   "city": "Ames",
   "state": "IA",
-  "attendance": null,
+  "attendance": 13036,
   "espn": "401909781",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373241,
@@ -4676,11 +4675,10 @@
   "venue_id": 371,
   "city": "New York",
   "state": "NY",
-  "attendance": null,
+  "attendance": 17327,
   "espn": "401909692",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376082,
@@ -4701,11 +4699,10 @@
   "venue_id": 87,
   "city": "Morgantown",
   "state": "WV",
-  "attendance": null,
+  "attendance": 9731,
   "espn": "401921771",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373236,
@@ -4726,11 +4723,10 @@
   "venue_id": 202,
   "city": "Manhattan",
   "state": "KS",
-  "attendance": null,
+  "attendance": 5626,
   "espn": "401909805",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373239,
@@ -4751,11 +4747,10 @@
   "venue_id": 8,
   "city": "Tucson",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 14327,
   "espn": "401909748",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376125,
@@ -4763,10 +4758,10 @@
   "tbd": false,
   "home": "UCF",
   "away": "Towson",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 83,
+  "ap": 48,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4790,7 +4785,7 @@
   "hp": null,
   "ap": null,
   "final": false,
-  "status": "scheduled",
+  "status": "in_progress",
   "neutral": false,
   "conf": false,
   "tourney": false,
