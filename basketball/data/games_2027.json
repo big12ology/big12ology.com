@@ -4663,10 +4663,10 @@
   "tbd": false,
   "home": "Duke",
   "away": "Texas Tech",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 68,
+  "ap": 48,
+  "final": true,
+  "status": "final",
   "neutral": true,
   "conf": false,
   "tourney": false,
@@ -4679,7 +4679,8 @@
   "attendance": null,
   "espn": "401909692",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376082,
@@ -4687,10 +4688,10 @@
   "tbd": false,
   "home": "West Virginia",
   "away": "South Carolina State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 89,
+  "ap": 64,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4703,7 +4704,8 @@
   "attendance": null,
   "espn": "401921771",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373236,
