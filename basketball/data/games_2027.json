@@ -4782,10 +4782,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "North Dakota",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 106,
+  "ap": 58,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4798,7 +4798,8 @@
   "attendance": null,
   "espn": "401909769",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373261,
