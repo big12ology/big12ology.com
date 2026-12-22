@@ -4638,10 +4638,10 @@
   "tbd": false,
   "home": "Iowa State",
   "away": "Northern Arizona",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "in_progress",
+  "hp": 75,
+  "ap": 52,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4654,7 +4654,8 @@
   "attendance": null,
   "espn": "401909781",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373241,
