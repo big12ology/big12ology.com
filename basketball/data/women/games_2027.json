@@ -5821,10 +5821,10 @@
   "tbd": false,
   "home": "Houston",
   "away": "Baylor",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 73,
+  "ap": 82,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -5840,7 +5840,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922867,
