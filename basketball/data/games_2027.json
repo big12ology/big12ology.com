@@ -4771,7 +4771,7 @@
   "venue_id": 10,
   "city": "Orlando",
   "state": "FL",
-  "attendance": null,
+  "attendance": 4658,
   "espn": "401921759",
   "hseed": null,
   "aseed": null
@@ -4795,11 +4795,10 @@
   "venue_id": 176,
   "city": "Boulder",
   "state": "CO",
-  "attendance": null,
+  "attendance": 4648,
   "espn": "401909769",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373261,
@@ -4820,11 +4819,10 @@
   "venue_id": 1,
   "city": "Lawrence",
   "state": "KS",
-  "attendance": null,
+  "attendance": 15300,
   "espn": "401909794",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376126,
@@ -4845,11 +4843,10 @@
   "venue_id": 14,
   "city": "Cincinnati",
   "state": "OH",
-  "attendance": null,
+  "attendance": 10534,
   "espn": "401921751",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376142,
@@ -4870,11 +4867,10 @@
   "venue_id": 150,
   "city": "Fort Worth",
   "state": "TX",
-  "attendance": null,
+  "attendance": 4488,
   "espn": "401919054",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376124,
@@ -4895,11 +4891,10 @@
   "venue_id": 173,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 5245,
   "espn": "401921762",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376127,
@@ -4920,11 +4915,10 @@
   "venue_id": 204,
   "city": "Provo",
   "state": "UT",
-  "attendance": null,
+  "attendance": 17591,
   "espn": "401921745",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376165,
@@ -4999,6 +4993,30 @@
   "aseed": null
  },
  {
+  "id": 376195,
+  "start": "2026-12-29T19:00:00.000Z",
+  "tbd": false,
+  "home": "Houston",
+  "away": "Texas A&M-Corpus Christi",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": false,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Fertitta Center",
+  "venue_id": 3,
+  "city": "Houston",
+  "state": "TX",
+  "attendance": null,
+  "espn": "401925102",
+  "hseed": null,
+  "aseed": null
+ },
+ {
   "id": 376221,
   "start": "2026-12-29T19:00:00.000Z",
   "tbd": false,
@@ -5019,30 +5037,6 @@
   "state": "OK",
   "attendance": null,
   "espn": "401919046",
-  "hseed": null,
-  "aseed": null
- },
- {
-  "id": 376195,
-  "start": "2026-12-29T21:00:00.000Z",
-  "tbd": false,
-  "home": "Houston",
-  "away": "Texas A&M-Corpus Christi",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": false,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Fertitta Center",
-  "venue_id": 3,
-  "city": "Houston",
-  "state": "TX",
-  "attendance": null,
-  "espn": "401925102",
   "hseed": null,
   "aseed": null
  },
@@ -5311,6 +5305,30 @@
   "aseed": null
  },
  {
+  "id": 376311,
+  "start": "2027-01-02T17:00:00.000Z",
+  "tbd": false,
+  "home": "Iowa State",
+  "away": "Arizona",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
+  "neutral": false,
+  "conf": true,
+  "tourney": false,
+  "notes": null,
+  "season_type": "regular",
+  "venue": "Hilton Coliseum",
+  "venue_id": 4,
+  "city": "Ames",
+  "state": "IA",
+  "attendance": null,
+  "espn": "401922769",
+  "hseed": null,
+  "aseed": null
+ },
+ {
   "id": 376304,
   "start": "2027-01-02T18:30:00.000Z",
   "tbd": false,
@@ -5403,30 +5421,6 @@
   "state": "OK",
   "attendance": null,
   "espn": "401922771",
-  "hseed": null,
-  "aseed": null
- },
- {
-  "id": 376311,
-  "start": "2027-01-03T01:00:00.000Z",
-  "tbd": false,
-  "home": "Iowa State",
-  "away": "Arizona",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
-  "neutral": false,
-  "conf": true,
-  "tourney": false,
-  "notes": null,
-  "season_type": "regular",
-  "venue": "Hilton Coliseum",
-  "venue_id": 4,
-  "city": "Ames",
-  "state": "IA",
-  "attendance": null,
-  "espn": "401922769",
   "hseed": null,
   "aseed": null
  },
