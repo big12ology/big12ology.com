@@ -4882,10 +4882,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "Southern Utah",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 68,
+  "ap": 58,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4898,7 +4898,8 @@
   "attendance": null,
   "espn": "401921762",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376127,
@@ -4906,10 +4907,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "La Salle",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 78,
+  "ap": 49,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4922,7 +4923,8 @@
   "attendance": null,
   "espn": "401921745",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376165,
