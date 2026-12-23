@@ -4857,10 +4857,10 @@
   "tbd": false,
   "home": "TCU",
   "away": "Houston Christian",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 99,
+  "ap": 79,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4873,7 +4873,8 @@
   "attendance": null,
   "espn": "401919054",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376124,
