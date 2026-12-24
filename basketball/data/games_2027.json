@@ -4926,10 +4926,10 @@
   "tbd": false,
   "home": "Arizona State",
   "away": "Idaho",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 72,
+  "ap": 60,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -4942,7 +4942,8 @@
   "attendance": null,
   "espn": "401921738",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376179,
