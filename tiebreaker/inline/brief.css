@@ -18,25 +18,27 @@
   border:2px dashed var(--dim); border-radius:6px;
   font-size:var(--t-subhead); font-weight:700; color:var(--dim) }
 .side.tbd .seed { background:var(--dim) }
-.seed { display:inline-block; background:var(--accent); color:#fff;
+.seed { display:inline-block; background:var(--accent); color:var(--panel);
   border-radius:6px; font-size:var(--t-label); width:22px; height:22px;
   line-height:22px; text-align:center; vertical-align:3px; margin-right:4px }
 .badge { font-size:var(--t-fine); border-radius:20px; padding:2px 9px;
   vertical-align:1px; font-weight:600; letter-spacing:.03em }
-.badge.ok { background:#13653626; color:#136536 }
-.badge.warn { background:#b4530926; color:var(--warn) }
+.badge.ok { background: color-mix(in srgb, var(--ok) 15%, transparent);
+  color: var(--ok) }
+.badge.warn { background: color-mix(in srgb, var(--warn) 15%, transparent);
+  color: var(--warn) }
 :root { --bg:#f6f4ef; --panel:#fff; --ink:#1a1c20; --dim:#666d7b;
-  --line:#e2ddd2; --accent:#0B6E77; --accent2:#003087; --warn:#b45309;
+  --line:#e2ddd2; --accent:#0B6E77; --accent2:#003087; --ok:#136536; --warn:#b45309;
   --pctl:27%; }  /* lightness set by contrast, not taste: 32%
   put the mid-scale ambers at 3.5:1, below the 4.5:1 WCAG AA
   floor for body text. Hue still carries the meaning. */
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) { --bg:#14161a; --panel:#1d2026;
     --ink:#e8e6e1; --dim:#9aa0aa; --line:#2e323a; --accent:#3FC7CE;
-    --accent2:#7aa2ff; --warn:#fbbf24; --pctl:63%; } }
+    --accent2:#7aa2ff; --ok:#4ade80; --warn:#fbbf24; --pctl:63%; } }
 :root[data-theme="dark"] { --bg:#14161a; --panel:#1d2026; --ink:#e8e6e1;
   --dim:#9aa0aa; --line:#2e323a; --accent:#3FC7CE; --accent2:#7aa2ff;
-  --warn:#fbbf24; --pctl:63%; }
+  --ok:#4ade80; --warn:#fbbf24; --pctl:63%; }
 * { box-sizing:border-box }
 body { margin:0; background:var(--bg); color:var(--ink);
   font:var(--t-body)/1.55 -apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif }

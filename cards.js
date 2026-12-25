@@ -90,6 +90,18 @@
         var btn = document.createElement("button");
         btn.type = "button";
         btn.className = "cardtoggle";
+
+        // A HEADING WITH A LINK IN IT keeps its words outside the button. The
+        // basketball game pages head their first card with two team links, and
+        // a link inside a button is not one a keyboard or a screen reader can
+        // reach, while a press on it both closes the card and leaves the page.
+        // There the chevron alone is the button, and it borrows its name.
+        var linked = !!h2.querySelector("a, button, input, select");
+        if (linked) {
+          btn.className += " cardtoggle-bare";
+          btn.setAttribute("aria-label",
+            (h2.textContent || "").replace(/\s+/g, " ").trim());
+        }
         // The heading's parts go into a span, not straight into the button.
         // The button is a flex row so the chevron can sit at the far end,
         // and a heading made of several nodes — "What if… " plus a dim
@@ -98,7 +110,12 @@
         var label = document.createElement("span");
         label.className = "cardlabel";
         while (h2.firstChild) label.appendChild(h2.firstChild);
-        btn.appendChild(label);
+        if (linked) {
+          h2.classList.add("cardhead-linked");
+          h2.appendChild(label);
+        } else {
+          btn.appendChild(label);
+        }
         btn.insertAdjacentHTML("beforeend", CHEV);
         h2.appendChild(btn);
 
@@ -167,6 +184,37 @@
     }
   }
 
+  /* A table wider than its box scrolls sideways, and a box with nothing in it
+     to focus cannot be scrolled from a keyboard at all: the far columns exist
+     for a mouse and a finger only. Only the ones that overflow get a tab stop,
+     since a stop on a table that fits is one more press for nothing, and
+     whether it fits depends on the width, so this is asked again on resize. */
+  var WRAPS = ".tablewrap, .tablescroll, .table-scroll, .drawwrap, .bumpwrap, " +
+              ".scorewrap";
+  function reach() {
+    var boxes = document.querySelectorAll(WRAPS);
+    for (var i = 0; i < boxes.length; i++) {
+      var b = boxes[i];
+      var ours = b.hasAttribute("data-reach");
+      var wants = b.scrollWidth > b.clientWidth + 1 &&
+        !b.querySelector("a[href], button, input, select, [tabindex]");
+      if (wants && !ours && !b.hasAttribute("tabindex")) {
+        b.setAttribute("data-reach", "");
+        b.setAttribute("tabindex", "0");
+        b.setAttribute("role", "region");
+        var card = b.closest(".card, .chart-card, main");
+        var head = card && card.querySelector("h1, h2, h3");
+        b.setAttribute("aria-label",
+          ((head && head.textContent) || "Table").replace(/\s+/g, " ").trim() +
+          ", scrolls sideways");
+      } else if (!wants && ours) {
+        ["data-reach", "tabindex", "role", "aria-label"].forEach(function (a) {
+          b.removeAttribute(a);
+        });
+      }
+    }
+  }
+
   // The attendance tracker and the pools app build their cards after load, so
   // one pass at DOMContentLoaded would find half a page. Re-running is safe:
   // a card that already carries a toggle is skipped.
@@ -179,11 +227,18 @@
     // frame before its class lands. A frame of flash beats a card that never
     // opens again.
     dropPrepaint();
+    reach();
+    window.addEventListener("load", reach);
+    var sized = null;
+    window.addEventListener("resize", function () {
+      clearTimeout(sized);
+      sized = setTimeout(reach, 150);
+    });
     if (!window.MutationObserver) return;
     var due = null;
     new MutationObserver(function () {
       if (due) return;
-      due = setTimeout(function () { due = null; setup(); }, 120);
+      due = setTimeout(function () { due = null; setup(); reach(); }, 120);
     }).observe(document.body, { childList: true, subtree: true });
   }
 

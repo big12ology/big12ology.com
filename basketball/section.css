@@ -46,7 +46,7 @@ details > summary { padding:8px 0 }
 .bbslot { display:flex; align-items:center; gap:6px; padding:2px 0;
   color:var(--dim); white-space:nowrap }
 .bbslot.bbwin { color:var(--ink); font-weight:600 }
-.bbmatchup.bbmaybe { border-style:dashed; opacity:.75 }
+.bbmatchup.bbmaybe { border-style:dashed }
 .bbseed { min-width:16px; text-align:right; font-variant-numeric:tabular-nums;
   color:var(--dim); font-weight:400 }
 .bbprob { font-size:var(--t-fine); color:var(--dim); text-align:right }
@@ -66,7 +66,7 @@ a.bbmeta:hover { color:var(--ink); text-decoration:underline }
   cursor:pointer }
 .labpick:hover { border-color:var(--accent) }
 .labpick.on { background:var(--accent); border-color:var(--accent);
-  color:#fff; font-weight:600 }
+  color:var(--panel); font-weight:600 }
 .labpick:focus-visible, .labact:focus-visible { outline:2px solid var(--accent);
   outline-offset:2px }
 .labat { color:var(--dim); font-size:var(--t-fine) }

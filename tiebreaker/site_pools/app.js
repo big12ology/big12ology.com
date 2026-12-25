@@ -334,7 +334,12 @@
      them by game_id rather than teaching the client to slugify. Failing the
      fetch loses only the links. */
   function mergePeeks(s) {
-    return previewWeek(s.week).then(function (pv) {
+    return previewIndex().then(function (ix) {
+      // The index first: once a week is played it has no preview file, and
+      // asking anyway was a 404 on every visit after the season ended.
+      if (!ix || (ix.weeks || []).indexOf(s.week) < 0) return null;
+      return previewWeek(s.week);
+    }).then(function (pv) {
       if (pv) {
         var by = {};
         pv.games.forEach(function (g) { by[g.game_id] = g.preview; });
@@ -344,6 +349,29 @@
       }
       return s;
     });
+  }
+
+  /* The season is over: the newest slate is graded to the last game and the
+     schedule holds nothing after it. The API goes on serving that slate, as it
+     should, but the page around it went on calling it this week's and asking
+     people to sign in and pick it, from the title game until August. */
+  function whenSeasonDone(s, then) {
+    if (LEAGUE !== "cfb" || !s.locked) return;
+    if (!s.games.every(function (g) { return !!g.result; })) return;
+    previewIndex().then(function (ix) {
+      if (ix && ix.weeks && !ix.weeks.length) then();
+    });
+  }
+  function seasonDoneNote(note, s, href, name) {
+    if (!note) return;
+    note.textContent = "";
+    note.appendChild(document.createTextNode(
+      "The " + s.season + " season is finished. "));
+    var a = el("a", "", name);
+    a.href = href;
+    note.appendChild(a);
+    note.appendChild(document.createTextNode(" has the final standings."));
+    show(note, true);
   }
 
   /* When a week's picks open: the Tuesday 09:00 UTC before its lock — the
@@ -1027,6 +1055,12 @@
       return mergePeeks(slate).then(function () {
         renderSlate(r[2] || {});
         slateWeekSelector(slate.week);
+        whenSeasonDone(slate, function () {
+          $("slatecardtitle").textContent = "The last slate";
+          show($("signedout"), false);
+          seasonDoneNote($("slateload"), slate, "/pools/pickem/board.html",
+                         "The Board");
+        });
       });
     }).catch(function (err) {
       var n = $("slateload");
@@ -3847,6 +3881,27 @@
       });
   }
 
+  /* Basketball has no one moment a week locks, and a week the books have not
+     priced yet has no lock_at at all, which left the strip reading "Week 3
+     locks" and nothing after it. Every survivor pick closes at its own tip, so
+     the next one is the time worth printing. */
+  function svNextTip(slate) {
+    var now = serverNow() / 1000;
+    var next = slate.games.map(function (g) { return g.kickoff_at; })
+      .filter(function (t) { return t && t > now; })
+      .sort(function (a, b) { return a - b; })[0];
+    var word = $("svweek").nextSibling, lt = $("lockat"), cd = $("cd");
+    if (word) {
+      word.nodeValue = next ? " \u00b7 each pick locks at its own tip. Next, "
+                            : " \u00b7 every game has tipped.";
+    }
+    show(cd && cd.parentNode, !!next);
+    if (!next || !lt) return;
+    lt.setAttribute("datetime", new Date(next * 1000).toISOString());
+    lt.textContent = fmtWhen(next * 1000);
+    startCountdown(next);
+  }
+
   function initSurvivor(me) {
     var form = $("svform");
     if (!form) return;
@@ -3869,7 +3924,9 @@
         return mergePeeks(slate).then(function () {
         show($("svlock"), true);
         $("svweek").textContent = slate.week;
-        if (slate.lock_at) {
+        if (LEAGUE !== "cfb") {
+          svNextTip(slate);
+        } else if (slate.lock_at) {
           var lt = $("lockat");
           lt.setAttribute("datetime",
             new Date(slate.lock_at * 1000).toISOString());
@@ -3891,6 +3948,12 @@
           al.textContent = board.alive + " of " + board.entrants +
             (board.entrants === 1 ? " run" : " runs") + " still alive.";
         }
+        whenSeasonDone(slate, function () {
+          $("svcardtitle").textContent = "The last week";
+          show($("svsignedout"), false);
+          seasonDoneNote($("svnote"), slate, "/pools/survivor/pool.html",
+                         "The Pool");
+        });
         });
       })
       .catch(function (err) {

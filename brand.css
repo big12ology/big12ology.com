@@ -147,6 +147,13 @@
   border-radius: 3px;
 }
 .cardlabel { min-width: 0; }
+/* A heading that holds links keeps them; only the chevron is the button. */
+.card > :is(h2, h3).cardhead-linked { display: flex; align-items: center;
+  gap: 8px; }
+.card > :is(h2, h3) .cardtoggle.cardtoggle-bare { width: auto;
+  margin-left: auto; padding: 5px; }
+[data-reach]:focus-visible { outline: 2px solid var(--b12-accent);
+  outline-offset: 2px; border-radius: 3px; }
 
 /* Prose stops at a readable measure even where the page does not. The notes
    under the boards are full-width children of a full-width card, so at 1320

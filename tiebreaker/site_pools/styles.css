@@ -628,7 +628,7 @@
    rows stay aligned, and says nothing, because there is nothing yet to say. */
 .pk-res-none { padding: 0; background: none; }
 .pk-res.locked  { color: var(--dim);
-                  background: color-mix(in srgb, var(--dim) 12%, transparent); }
+                  background: color-mix(in srgb, var(--dim) 9%, transparent); }
 .pk-res.live    { color: var(--warn); font-weight: 700;
                   background: color-mix(in srgb, var(--warn) 16%, transparent); }
 .pk-res.pending { color: var(--dim); background: none; }
@@ -741,6 +741,9 @@
 
 /* A game you never picked has no record to show, so the whole row recedes. */
 .pk-locked .pk-slate-game:not(:has(input:checked)) { opacity: .6; }
+/* Unless nothing was picked at all, or nobody is signed in: with no card to
+   recede behind, it is only a faded page. */
+.pk-locked:not(:has(input:checked)) .pk-slate-game { opacity: 1; }
 
 /* --- the look-ahead ------------------------------------------------------
    Before the first slate publishes, the upcoming week renders through the
@@ -838,7 +841,9 @@
 
 .pk-hkey { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: 0 0 6px;
            font-size: var(--t-meta); color: var(--dim); }
-.pk-hchip { display: inline-flex; align-items: center; gap: 6px; }
+/* opacity: the chip wears its line's class for the stroke, and the room's line
+   is drawn at .65, which faded the word along with it. */
+.pk-hchip { display: inline-flex; align-items: center; gap: 6px; opacity: 1; }
 /* A 20-unit line in a 20-unit box, so the dasharray on the shared class draws
    at the same scale it does on the chart. */
 .pk-hswatch { width: 20px; height: 6px; flex: none; overflow: visible; }
@@ -1056,7 +1061,11 @@
    else on the domain. */
 .card { min-width: 0; }
 .table-wrap { border-radius: 8px; }
-.table-scroll { overflow-x: auto; overscroll-behavior-x: contain; }
+/* Positioned, so the sr-only spans in the far columns are clipped with the
+   table: they are absolute, and an unpositioned wrapper let them out to widen
+   the page itself. The Pool slid sideways on every phone for that. */
+.table-scroll { overflow-x: auto; overscroll-behavior-x: contain;
+  position: relative; }
 .table-scroll > table { min-width: 100%; }
 
 /* A survivor game whose own kickoff has passed, on a week that is still open
@@ -1328,7 +1337,7 @@ thead .pk-gabbr { color: var(--dim); }
   border: 1px solid color-mix(in srgb, var(--ink) 18%, transparent); }
 .pk-leagues a:hover { border-color: var(--accent); color: var(--ink); }
 .pk-leagues a.on { background: var(--accent); border-color: var(--accent);
-  color: #fff; font-weight: 600; }
+  color: var(--panel); font-weight: 600; }
 .pk-leagues a:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 /* A basketball game under way: shut, while the rest of the card is open. */
 .pk-slate-game.pk-started { opacity: .7; }
