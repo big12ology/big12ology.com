@@ -10,6 +10,7 @@ worth making at all.
 import datetime
 import os
 import sys
+import tempfile
 
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, HERE)
@@ -78,6 +79,25 @@ far = [dict(g, start="2027-03-01T01:00:00.000Z") for g in games]
 check(not market.wanted(far, now), "a month out is not")
 check(not market.wanted([dict(g, final=True) for g in games], now),
       "finished games are not")
+
+print("what an empty answer costs:")
+with tempfile.TemporaryDirectory() as tmp:
+    market.DATA, market.ARCHIVE = tmp, os.path.join(tmp, "odds")
+    calls = []
+    feed = []
+    market.market.key = lambda: "k"
+    market.market._get = lambda *a: (calls.append(1), (feed, {}))[1]
+    quiet = lambda *a: None
+    ask = lambda h: market.refresh(2027, games, log=quiet,
+                                   now=now + datetime.timedelta(hours=h))
+    ask(0), ask(1), ask(6)
+    check(len(calls) == 1, "three builds in six hours pay for one empty "
+                           "answer, not three")
+    feed = raw
+    ask(12)
+    check(len(calls) == 2, "twelve hours on, it is asked again")
+    check("odds_empty" not in market._meta(2027),
+          "an answer that prices a game clears the wait")
 
 if FAIL:
     print(f"\n{len(FAIL)} FAILED")

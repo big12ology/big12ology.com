@@ -307,6 +307,32 @@ def due(lines, now=None, min_age_hours=MIN_AGE_HOURS, source=SOURCE):
     return (now - last).total_seconds() >= min_age_hours * 3600
 
 
+# How far out a kickoff can be and still be worth asking about. Books post
+# about a week ahead (see THE HORIZON, above), so a call made with nothing
+# nearer than this is billed in full and prices nothing.
+HORIZON = datetime.timedelta(days=10)
+
+
+def wanted(games, now=None):
+    """Is any game on the schedule still to come, and near enough to price?
+
+    due() cannot answer this. It reads the age of the newest capture, and a
+    call that prices nothing writes no capture, so once a season is over the
+    clock never resets and EVERY scheduled run is due. From the title game on
+    2026-12-04 football went on paying three credits a run for a finished
+    schedule, out of the plan it shares with basketball, and by 2026-12-18
+    neither basketball section was getting lines any more.
+    """
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    for g in games:
+        try:
+            if not g.get("completed") and now < _ts(g["start"]) <= now + HORIZON:
+                return True
+        except (AttributeError, KeyError, ValueError):
+            continue
+    return False
+
+
 def _digest(event):
     """What a capture says, ignoring when it said it.
 
@@ -426,8 +452,11 @@ def fetch(year, games, existing=None, force=False):
     was built from.
 
     Returns ({}, quota) without spending a call when the newest capture is
-    younger than MIN_AGE_HOURS, unless `force`.
+    younger than MIN_AGE_HOURS, or when no game is near enough for a book to
+    have posted it (see `wanted`), unless `force`.
     """
+    if not force and not wanted(games):
+        return {}, {"skipped": "not asked: no game inside the feed's horizon"}
     if not force and not due(existing):
         return {}, {"skipped": "recent capture"}
 

@@ -344,6 +344,27 @@ check(recs["1"].get("spread_open_src") == fetcher_.CFBD_SOURCE,
 check("spread_open_src" not in recs["2"],
       "opener: stamped a source on a record with no opening line")
 
+# wanted(): the gate due() cannot be. A finished season writes no captures,
+# so its clock never resets; that spent the month's credits in December 2026.
+def sched(days, completed=False):
+    return [{"id": 9, "completed": completed,
+             "start": (now + datetime.timedelta(days=days)).isoformat()}]
+
+
+check(market.wanted(sched(3), now), "wanted: skipped a game three days out")
+check(not market.wanted(sched(-3, True), now),
+      "wanted: a finished season is worth asking about")
+check(not market.wanted(sched(40), now),
+      "wanted: asked about a game no book has reached")
+check(not market.wanted([], now), "wanted: asked with no schedule at all")
+_get, market._get = market._get, None       # any call would raise
+try:
+    rows, why = market.fetch(2026, sched(-3, True), existing={})
+    check(rows == {} and "skipped" in why,
+          "wanted: fetch paid for a finished season")
+finally:
+    market._get = _get
+
 # PROVENANCE IN THE DATA, so the committed file says which source supplied a
 # broadcast. GitHub serves this repo's Actions run list unauthenticated but
 # refuses the logs (403), so a build-log line needed a credential to read;
@@ -358,6 +379,6 @@ if FAIL:
     for m in FAIL:
         print("  FAIL:", m)
     sys.exit(1)
-print("market join: 41 scenarios: neutral-site flips re-side, prefix "
+print("market join: 46 scenarios: neutral-site flips re-side, prefix "
       "collisions resolve, kicked-off games are never written, and the "
       "credit gate holds; the raw archive dedupes and shards by week")

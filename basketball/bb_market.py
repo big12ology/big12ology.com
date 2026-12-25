@@ -17,8 +17,8 @@ until it does. Where both have a game, this one wins.
 COST. A call is markets x regions in credits, shared with football on one
 500-a-month plan. Spreads and totals on the US region is 2 credits; the
 moneyline is left out because no basketball page shows one. A call is made
-only when a Big 12 game tips in the next two days and the newest capture is
-20 hours old, which is about one a day from November to March, roughly 60
+only when a Big 12 game tips in the next two days, the newest capture is 20
+hours old, and the last call to come back empty is 12, which is about one a day from November to March, roughly 60
 credits a month.
 
 KEPT, like every other fetch: the feed's own events go to
@@ -42,6 +42,11 @@ SOURCE = market.SOURCE
 REGIONS = "us"
 MARKETS = "spreads,totals"
 MIN_AGE_HOURS = 20
+# After a call that priced nothing. Shorter than the above, because the
+# women's market posts late and thin and the line may be there tonight; not
+# zero, which is what it was: an empty answer leaves no capture for
+# market.due to read, so every build until something was priced paid again.
+EMPTY_AGE_HOURS = 12
 AHEAD = datetime.timedelta(days=2)
 DATA = sport.DATA
 ARCHIVE = os.path.join(DATA, "odds")
@@ -65,6 +70,41 @@ def wanted(games, now):
         if t and not g["final"] and now <= t <= now + AHEAD:
             return True
     return False
+
+
+def _meta_path(season):
+    return os.path.join(DATA, f"meta_{season}.json")
+
+
+def _meta(season):
+    """The section's fetch clocks, the file bb_season stamps too."""
+    try:
+        return json.load(open(_meta_path(season)))
+    except (OSError, ValueError):
+        return {}
+
+
+def rested(season, now):
+    """Has it been long enough since the last call that priced nothing?"""
+    t = _meta(season).get("odds_empty")
+    try:
+        return (t is None or now - market._ts(t)
+                >= datetime.timedelta(hours=EMPTY_AGE_HOURS))
+    except (AttributeError, TypeError, ValueError):
+        return True
+
+
+def _note_answer(season, priced, as_of):
+    """Stamp an empty answer, and clear the stamp once one prices a game."""
+    m = _meta(season)
+    if priced:
+        if "odds_empty" not in m:
+            return
+        del m["odds_empty"]
+    else:
+        m["odds_empty"] = as_of
+    with open(_meta_path(season), "w") as f:
+        json.dump(m, f, indent=1, sort_keys=True)
 
 
 def _archive(season, captured, as_of):
@@ -136,7 +176,8 @@ def refresh(season, games, log=print, now=None, force=False):
     now = now or datetime.datetime.now(datetime.timezone.utc)
     have = load(season)
     if not force and not (wanted(games, now) and market.due(
-            have, now=now, min_age_hours=MIN_AGE_HOURS)):
+            have, now=now, min_age_hours=MIN_AGE_HOURS)
+            and rested(season, now)):
         return 0
     try:
         k = market.key()
@@ -149,10 +190,15 @@ def refresh(season, games, log=print, now=None, force=False):
                                   "oddsFormat": "american",
                                   "includeLinks": "true"}, k)
     except RuntimeError as e:
+        # Annotated on the run, not only logged: this feed was down for a
+        # week in December 2026 and the log line was the only sign of it.
+        if os.environ.get("GITHUB_ACTIONS"):
+            log(f"::warning::{sport.NOUN} odds fetch failed ({e})")
         log(f"WARNING: basketball odds fetch failed ({e}); keeping what is on disk")
         return 0
     as_of = now.replace(microsecond=0).isoformat()
     got, captured = records(raw, games, now, as_of)
+    _note_answer(season, bool(got), as_of)
     have.update(got)
     with open(path(season), "w") as f:
         json.dump(have, f, indent=1, sort_keys=True)

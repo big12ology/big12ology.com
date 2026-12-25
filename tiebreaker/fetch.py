@@ -588,6 +588,14 @@ def fetch_lines(year, force_cfbd=False, force_market=False):
         except (KeyError, ValueError):
             pass
 
+    # A FINISHED SCHEDULE HAS NO MARKET. The crons run through December and
+    # the title game is in its first week, so without this three weeks of
+    # builds ask both sources about games that have all been played.
+    if (games and all(str(g["id"]) in started for g in games)
+            and not force_cfbd and not force_market):
+        print(f"{year}: every game has kicked off, no lines to ask for")
+        return existing
+
     if force_cfbd or market_mod.due(existing, now, CFBD_MIN_AGE_HOURS,
                                     CFBD_SOURCE):
         cfbd = _cfbd_lines(year)
