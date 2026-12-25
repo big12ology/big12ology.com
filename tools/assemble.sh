@@ -307,7 +307,7 @@ fi
 
 # --- the hub's numbers ----------------------------------------------------
 # index.html is hand-written and is the only page on the domain that is. It
-# now shows the next kickoff and the projected title game, which are facts
+# now shows the next game and the title game, which are facts
 # about a season rather than things a person types, so build.py writes them
 # to tiebreaker/site/hub.json and they are filled in here — the same
 # arrangement as {{BUILD_STAMP}} directly above, for the same reason.
@@ -317,126 +317,8 @@ fi
 # tools/verify-deterministic.sh checks and pages.yml relies on.
 HUB_JSON="$DIST/season/hub.json"
 if [ -f "$HUB_JSON" ] && grep -q '{{HUB_' "$DIST/index.html" 2>/dev/null; then
-  python3 - "$DIST/index.html" "$HUB_JSON" <<'PY'
-import datetime
-import html, json, sys
-
-page, data = sys.argv[1], sys.argv[2]
-hub = json.load(open(data, encoding="utf-8"))
-e = html.escape
-
-nxt = hub.get("next") or {}
-ccg = hub.get("ccg") or []
-counts = hub.get("counts") or {}
-att = hub.get("attendance") or {}
-spot = hub.get("spotlight")
-
-
-def millions(n):
-    return f"{n / 1_000_000:.1f}M" if n else ""
-
-
-def line(sp):
-    """The home number, written the way the pick'em writes it."""
-    if sp is None:
-        return "no line yet"
-    if sp == 0:
-        return "pick'em"
-    n = f"{abs(sp):g}"
-    # U+2212, and the favorite named rather than a bare sign, because the
-    # hero has room to say it and "-7" alone means nothing at a glance.
-    return f"{nxt.get('home') if sp < 0 else nxt.get('away')} −{n}"
-
-
-def when(iso, tbd=False):
-    """A readable Eastern instant, for before the script runs and instead of it.
-
-    The page rewrites this to the reader's own zone on load, which is the only
-    correct answer: a kickoff has one instant and sixteen local times. Until
-    then it says ET and says so, because a deadline printed without a zone is
-    a bug this project has already decided about, and UTC is a zone nobody
-    watching a game is in.
-
-    A TBD kickoff carries a placeholder hour, so only its date is printed,
-    read off the placeholder's own (UTC) calendar the way build.py's pk_day
-    files it; the page's script leaves it alone.
-    """
-    if not iso:
-        return ""
-    try:
-        t = datetime.datetime.fromisoformat(iso.replace("Z", "+00:00"))
-    except ValueError:
-        return ""
-    if tbd:
-        return t.strftime("%a, %b %-d") + " · time TBD"
-    from zoneinfo import ZoneInfo
-    t = t.astimezone(ZoneInfo("America/New_York"))
-    return t.strftime("%a, %b %-d, %-I:%M %p ET")
-
-
-# Computed before the dict rather than inline, because the alternative is a
-# conditional f-string nested inside an f-string inside a heredoc, and that is
-# how you end up with something nobody can read.
-spot_week = ""
-if spot and spot.get("week") is not None:
-    spot_week = f" in week {spot['week']}"
-
-tok = {
-    "HUB_NEXT_WHEN": e(when(nxt.get("kickoff"), nxt.get("tbd"))),
-    "HUB_NEXT_AWAY": e(nxt.get("away") or ""),
-    "HUB_NEXT_HOME": e(nxt.get("home") or ""),
-    "HUB_NEXT_JOIN": "vs" if nxt.get("neutral") else "at",
-    "HUB_NEXT_LINE": e(line(nxt.get("spread"))),
-    # Empty for a TBD kickoff, so the page's script has no instant to
-    # localize or count down to: the hour behind it is a placeholder.
-    "HUB_NEXT_ISO": e("" if nxt.get("tbd") else (nxt.get("kickoff") or "")),
-    "HUB_CCG_A": e(ccg[0]["team"]) if len(ccg) > 0 else "",
-    "HUB_CCG_B": e(ccg[1]["team"]) if len(ccg) > 1 else "",
-    "HUB_CCG_A_PCT": f"{round(ccg[0]['p'] * 100)}%" if len(ccg) > 0 else "",
-    "HUB_CCG_B_PCT": f"{round(ccg[1]['p'] * 100)}%" if len(ccg) > 1 else "",
-    # The week's biggest conference game, as ONE LINE, or nothing at all.
-    #
-    # It used to be the line plus spot["html"] — the fork, both branches, four
-    # percentages and their arrows — plus a note saying where the arrows were
-    # measured from and whose opinion they are. All of that is right, and all
-    # of it is about 200px of card: on a phone it is the entire bottom row of
-    # a front page whose one job is to show all four sections at once. The
-    # fork is on /season/ where it has the room. This is the sentence that
-    # makes somebody go there.
-    #
-    # Nothing at all, rather than a heading over a blank: before the season
-    # and once every conference game is played there is no next game to point
-    # at, and a heading followed by nothing is worse than a card that simply
-    # does not have the line.
-    #
-    # IT SAYS WHICH WEEK, because it is not necessarily this one. The game
-    # comes from build.py's next_conf_week_ids — the next week with unplayed
-    # CONFERENCE games — and in August that is a month out: this read
-    # "Biggest swing this week" over a September 12 kickoff while the season
-    # had not started. It stays wrong into the season, too, because the
-    # opening weeks are non-conference and the first conference game is week
-    # 2. Naming the week is what /season/'s own card does ("Games that
-    # matter · week 2"), and the two now agree.
-    "HUB_SPOTLIGHT": (
-        f"<p class=live-line>Biggest swing{spot_week}: "
-        f"<b>{e(spot['away'])}</b> at <b>{e(spot['home'])}</b> &middot; "
-        f"{e(spot['when'])} &middot; {spot['total']} points of a title-game "
-        f"berth change hands</p>"
-        if spot else ""),
-    "HUB_SEASON": str(hub.get("season") or ""),
-    "HUB_TEAMS": str(counts.get("teams") or ""),
-    "HUB_GAMES": str(counts.get("games") or ""),
-    "HUB_ATT_SEASONS": str(att.get("seasons") or ""),
-    "HUB_ATT_GAMES": f"{att['games']:,}" if att.get("games") else "",
-    "HUB_ATT_FANS": millions(att.get("fans")),
-}
-
-s = open(page, encoding="utf-8").read()
-for k, v in tok.items():
-    s = s.replace("{{" + k + "}}", v)
-open(page, "w", encoding="utf-8").write(s)
-PY
-  echo "hub numbers: next kickoff and the projected title game"
+  python3 "$ROOT/tools/hub.py" "$DIST/index.html" "$HUB_JSON" "$ROOT/basketball/data"
+  echo "hub numbers: the next game and the title game"
 fi
 
 # The facts were once also dumped out as a static "in figures" list at the
@@ -985,9 +867,10 @@ done < <(find "$DIST" \( -name '.env' -o -name '.env.*' -o -name '.dev.vars' \
                       -o -name 'proxy.mjs' -o -name 'checks.mjs' \
                       -o -name 'seed.mjs' \) 2>/dev/null || true)
 
-# Under /pickem/ the rule is stricter than the named list above, and it has to
-# be. That list is a denylist: it catches app.js and styles.css because those
-# names happen to appear in it, and would wave through a pickem/countdown.js
+# Under /pools/ the rule is stricter than the named list above, and it has to
+# be. (This read /pickem/ for months after the section moved, and so checked
+# one redirect stub.) That list is a denylist: it catches app.js and styles.css because those
+# names happen to appear in it, and would wave through a pools/countdown.js
 # added next year. A gate that silently stops covering new files is worse than
 # no gate, because it still reads as protection.
 while IFS= read -r page; do
@@ -997,7 +880,7 @@ while IFS= read -r page; do
   echo "  NO CACHE-BUST  ${page#"$DIST"/}"
   echo "$bad" | sed 's/^/    /'
   fail=1
-done < <(find "$DIST/pickem" -name '*.html' 2>/dev/null)
+done < <(find "$DIST/pools" -name '*.html' 2>/dev/null)
 
 if [ "$fail" -ne 0 ]; then
   echo "assemble: FAILED"

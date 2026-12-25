@@ -15,6 +15,7 @@ import hashlib
 import json
 import os
 import re
+import shutil
 import sys
 import zoneinfo
 
@@ -990,6 +991,24 @@ def fmt_prob(p, out=False):
 # The Brief, The Race and The Standings are the three that are about who is
 # playing for the title, which is what the card says.
 MATCHCARD_PAGES = {"index.html", "race.html", "standings.html"}
+
+
+def title_game(games):
+    """The championship game once it has been played, or None.
+
+    The season's last game, and the one most of these pages were written
+    before: they stop at who reaches it. After it, "projected" and "leads the
+    standings" are about a race that has a winner."""
+    return next((g for g in games if g.get("ccg") and g["completed"]
+                 and rules.has_score(g)), None)
+
+
+def title_result(g):
+    """(winner, loser, "34–33") for a played championship game."""
+    w = rules.winner(g)
+    loser = g["away"] if w == g["home"] else g["home"]
+    hi, lo = sorted((g["home_points"], g["away_points"]), reverse=True)
+    return w, loser, f"{hi}&ndash;{lo}"
 
 
 def matchcard_for(fname, year, ctx):
@@ -2014,13 +2033,19 @@ def season_frames(games, overrides):
                     if g["completed"] and g["conference_game"]
                     and not g.get("ccg") and rules.has_score(g)})
     everyone = sorted(engine.conf_teams(games))
+    # The title game is a week past the last conference one, so no frame ever
+    # held it, and the page repaints from the last frame on load: Utah went
+    # from the 13–0 in the HTML to 12–0 the moment the script ran. The last
+    # frame is the season as it stands, title game included.
+    title = title_game(games)
     out = []
     for w in weeks:
+        final = title if w == weeks[-1] else None
         # Weeks that had not happened yet are unplayed, not missing. Dropping
         # them outright would tell the clinch analysis the season was over.
         sub = []
         for g in games:
-            if g["week"] <= w:
+            if g["week"] <= w or g is final:
                 sub.append(g)
                 continue
             later = dict(g)
@@ -2037,7 +2062,9 @@ def season_frames(games, overrides):
             "tie_group": None, "log": None, "events": None, "resolved": True,
         } for t in everyone if t not in seen]
         last = max((g["start"] or "" for g in sub
-                    if g["week"] == w and g["completed"]), default="")
+                    if g["completed"]
+                    and (g is final if final else g["week"] == w)),
+                   default="")
         cl = engine.clinch_analyze(sub, overrides)["teams"]
         status = {t: cl.get(t, {}).get("status", "alive") for t in everyone}
         left = []
@@ -2053,7 +2080,7 @@ def season_frames(games, overrides):
         wk_notes = tie_notes(display)
         out.append({
             "w": w,
-            "label": f"Week {w}",
+            "label": "the title game" if final else f"Week {w}",
             "date": pretty_date(last, "short") if last else "",
             "left": left,
             # The two records that decide nothing travel with the frame
@@ -2558,7 +2585,13 @@ def clinch_card(games, overrides, systems, stand_rows, sims,
                  f"{', '.join(esc(t) for t in eliminated)}</p>")
 
     notes = []
-    if res["mode"] == "exact":
+    if not any(i["r"] for i in teams.values()):
+        notes.append(
+            "Every conference game has been played, so nothing here is an "
+            "estimate: these are the two teams the official tiebreaker "
+            "procedure named.")
+        n_sims = 0
+    elif res["mode"] == "exact":
         notes.append(
             f"Clinch/elimination statuses are proven across all "
             f"{res['n_outcomes']:,} remaining outcomes with the full "
@@ -2672,7 +2705,9 @@ def build_brief(year, games, overrides, systems, sims, matchcard,
     stand_rows = engine.standings(games, overrides)
     cl = engine.clinch_analyze(games, overrides)
     cx = engine.chaos_index(stand_rows, cl, sims) if sims else None
-    _now = datetime.datetime.now(datetime.timezone.utc)
+    # Eastern, like the footer on the same page: in UTC an evening build
+    # dated the Brief tomorrow.
+    _now = datetime.datetime.now(zoneinfo.ZoneInfo("America/New_York"))
     stamp = f"{_MON[_now.month - 1]} {_now.day}"
     parts = []
 
@@ -2720,6 +2755,25 @@ def build_brief(year, games, overrides, systems, sims, matchcard,
     last_week = max(lab_week(g, year) for g in done)
     prev = _prev_week_state(games, systems, overrides, last_week, year)
     week_games = [g for g in done if lab_week(g, year) == last_week]
+
+    # The title game is a week of its own and `done` leaves it out, so without
+    # this the Brief stopped at the last regular Saturday and never said who
+    # won the league.
+    final = title_game(games)
+    if final:
+        won, lost, by = title_result(final)
+        rec = next(r for r in stand_rows if r["team"] == won)
+        link = (f" <a class=gamelink href='/schedule/game/{game_slug(final)}'>"
+                f"{icon('note')}Recap</a>" if year == LIVE_YEAR else "")
+        parts.append(
+            f"<div class=card id=champion><h2>{esc(won)} won the Big 12</h2>"
+            f"<p><b>{esc(won)}</b> beat {esc(lost)} {by} in the championship "
+            f"game on {esc(game_date(final, 'long'))}, after going "
+            f"{rec['conf_w']}&ndash;{rec['conf_l']} in the conference."
+            f"{link}</p></div>")
+        # The page's last word, so it carries the date of the news and not of
+        # the build: it is rebuilt daily until the next season replaces it.
+        stamp = game_date(final, "long")
 
     # A week is not over because its first games are. Week 1 of 2026 opened
     # with three Thursday games and twelve still on the schedule, and the
@@ -2774,8 +2828,11 @@ def build_brief(year, games, overrides, systems, sims, matchcard,
                       else f"{names[0]}, {names[1]} and {names[2]}")
             lede_bits.append(f"{joined} share the lead at {rec}")
         else:
-            lede_bits.append(f"<b>{esc(r['team'])}</b> leads the standings "
-                             f"at {rec}")
+            over = not any(g["conference_game"] and not g.get("ccg")
+                           and not g["completed"] for g in games)
+            lede_bits.append(f"<b>{esc(r['team'])}</b> "
+                             f"{'finished first' if over else 'leads the standings'}"
+                             f" at {rec}")
     parts.append(f"<div class=card><h2>Week {last_week}</h2>"
                  f"<p>{'; '.join(lede_bits)}.</p></div>")
 
@@ -3539,7 +3596,8 @@ def slate_card(g, pages=True, extra=""):
     # not offer a Preview link — it would point at a 404, and the page that
     # produced it would look perfectly fine doing so.
     ours = (f"<a class=slatelink href='game/{game_slug(g)}'>"
-            f"{icon('note')}Preview</a>" if pages else "")
+            f"{icon('note')}"
+            f"{'Recap' if g['completed'] else 'Preview'}</a>" if pages else "")
     return (f"<div class=slate>"
             f"<div class=slateteams>{matchup(g)}</div>"
             f"<div class=slatemeta>{when_line(g)}{where(g)}"
@@ -4393,7 +4451,7 @@ def game_row(g, pages=False):
     row = f"{score}{tag}"
     if pages:
         row += (f" <a class=gamelink href='/schedule/game/{game_slug(g)}'>"
-                f"{icon('note')}Preview</a>")
+                f"{icon('note')}{'Recap' if cls == 'done' else 'Preview'}</a>")
     return f"<li class={cls}>{row}</li>"
 
 
@@ -4590,6 +4648,13 @@ def render(year, games):
         status = "Final championship matchup" if not remaining \
             else "Projected championship matchup (if the season ended today)"
         note = f"<p class=note>{esc(ccg['note'])}</p>" if ccg.get("note") else ""
+        final = title_game(games)
+        if final:
+            won, lost, by = title_result(final)
+            status, badge = "Big 12 championship game", (
+                "<span class='badge ok'>final</span>")
+            note = (f"<p><b>{esc(won)}</b> beat {esc(lost)} {by} to win the "
+                    f"Big 12.</p>{note}")
         if not ccg["seed1"]:
             # Two empty slots is not a matchup, it is a sentence. The note
             # already is that sentence, so the panels are dropped rather than
@@ -4867,13 +4932,15 @@ TEAM_CSS = """<style>
 .teamstat{display:flex;flex-direction:column;gap:2px}
 .teamstat b{font-size:1.7rem;font-weight:700;line-height:1.1;color:var(--tc)}
 .teamstat span{font-size:var(--t-meta,.8rem);opacity:.75}
-.spark{display:block}
+.spark{display:block;max-width:100%;height:auto}
 .wklabel{display:block;font-size:var(--t-micro,.72rem);text-transform:uppercase;letter-spacing:.04em;opacity:.7;margin:10px 0 4px}
 .teamgrid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .teamgrid .card{margin:0}
 @media(max-width:820px){
   .teamgrid{grid-template-columns:1fr}
 }
+/* Seven columns on a phone: the table scrolls in its own box, not the page. */
+.teamidx .tablewrap{overflow-x:auto}
 .teamidx td.num,.teamidx th.num{text-align:right;font-variant-numeric:tabular-nums}
 </style>"""
 
@@ -5419,9 +5486,10 @@ def teams_index_body(year, rows, sims, clinch):
     head = ("<th class=num>title game</th><th class=num>exp. wins</th><th></th>"
             if live_cols else "")
     return (f"<div class='card teamidx'><h2>The teams</h2>"
-            f"<table><thead><tr><th></th><th>Team</th><th class=num>conf.</th>"
+            f"<div class=tablewrap><table><thead><tr><th></th><th>Team</th>"
+            f"<th class=num>conf.</th>"
             f"<th class=num>overall</th>{head}</tr></thead><tbody>{''.join(trs)}"
-            f"</tbody></table><p class=note>One page per team: the record, the "
+            f"</tbody></table></div><p class=note>One page per team: the record, the "
             f"odds, every game with the model's line, what matters next, the "
             f"draw, the gates and the history. Standings order, ties sorted for "
             f"readability as on <a href=standings.html>The Standings</a>.</p></div>")
@@ -5915,6 +5983,7 @@ RATINGS_CSS = """
 .rtab .rk { color:var(--dim); width:3.5rem; text-align:right }
 .rtab .rv, .rtab thead th.rv { text-align:right; font-weight:600 }
 .rtab .rc { color:var(--dim); font-size:var(--t-meta) }
+.rtab tbody tr.b12 .rk { color:var(--ink) }
 .rtab tbody tr.b12 td { background:color-mix(in srgb, var(--accent) 7%,
   transparent) }
 /* Ranks are over all of FBS and do not renumber when the list is filtered:
@@ -7156,6 +7225,11 @@ def build_draw_page(year, games, systems, teams):
     span = max(abs(r["vs_average"]) for r in rows) or 1.0
     spread = rows[-1]["vs_average"] - rows[0]["vs_average"]
     hardest, easiest = rows[0], rows[-1]
+    most = max(rows, key=lambda r: r["own"])
+    least = min(rows, key=lambda r: r["own"])
+    n = round(1 / spread) if spread > 0.05 else 20
+    every = ("a season" if n <= 1 else "every other season" if n == 2
+             else f"every {n} seasons")
 
     summary = "".join(
         f"<tr><td class=teamcell>{team_name(r['team'])}</td>"
@@ -7201,8 +7275,7 @@ same thing — and the standings cannot tell you which of them had the harder
 road. This can.</p>
 <p><b>{esc(hardest['team'])} drew the hardest schedule in the league and
 {esc(easiest['team'])} drew the easiest.</b> Between them sits
-<b>{spread:.2f}</b> of an expected win — worth about one game every other
-season, which is roughly the margin that decides a championship-game berth.</p>
+<b>{spread:.2f}</b> of an expected win — worth about one game {every}, which is roughly the margin that decides a championship-game berth.</p>
 {draw_bars(rows, teams, span)}
 <p class=note>Each bar is that team's own schedule measured against what the
 <em>same team</em> would average across all sixteen schedules. Same roster,
@@ -7219,9 +7292,9 @@ the whole trick.</p>
 average across all sixteen. Negative is a harder road than typical. <b>This
 is the only column about scheduling</b>, and the one the table is sorted
 by.</li>
-<li><b>Own draw</b> is mostly the team. Texas Tech expects 7.8 conference
-wins and Oklahoma State 2.3, and that gap is about how good they are, not
-about who they play. Comparing this column down the page tells you very
+<li><b>Own draw</b> is mostly the team. {esc(most['team'])} expects {most['own']:.1f}
+conference wins and {esc(least['team'])} {least['own']:.1f}, and that gap is
+about how good they are, not about who they play. Comparing this column down the page tells you very
 little.</li>
 <li><b>Hardest</b> and <b>easiest slate</b> are the extremes behind the first
 column: the schedule that would cost this team the most wins, and the one
@@ -8140,6 +8213,17 @@ def write_hub(year, games, lines, sims_race, lev_top=None):
     if len(ranked) >= 2 and ranked[0][1] > 0:
         hub["ccg"] = [{"team": t, "p": p} for t, p in ranked[:2]]
 
+    final = title_game(games)
+    if final:
+        won = rules.winner(final)
+        hub["champion"] = {
+            "team": won,
+            "over": final["away"] if won == final["home"] else final["home"],
+            "score": sorted((final["home_points"], final["away_points"]),
+                            reverse=True),
+            "date": game_date(final),
+        }
+
     hub["counts"] = {
         "teams": len(load_teams() or {}),
         "games": len(games),
@@ -8320,7 +8404,11 @@ def build_pools_preview(year, games):
     lines = load_lines(year)
     by_id = {g["id"]: g for g in games}
     outdir = os.path.join(POOLS_SITE, "preview")
-    os.makedirs(outdir, exist_ok=True)
+    # From nothing every time. The directory is tracked, so a week that has been
+    # played kept the file from its last build, and a preview of games long
+    # since decided went on deploying beside an index that no longer named it.
+    shutil.rmtree(outdir, ignore_errors=True)
+    os.makedirs(outdir)
 
     pending = sorted({w for g in games
                       if not g.get("completed")
