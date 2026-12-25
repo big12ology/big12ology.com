@@ -129,14 +129,26 @@ export function stale(expiresAt) {
          expiresAt - Math.floor(Date.now() / 1000) < RENEW_WITHIN;
 }
 
+/**
+ * Push a session's expiry out. Returns the new expiry, or null if there is no
+ * live session to extend.
+ *
+ * A REVOKED ONE STAYS REVOKED. The caller got here on the cached read, which
+ * goes on answering for up to a minute after a sign-out elsewhere, and this
+ * used to write the cache entry back without asking: one request inside that
+ * minute, on a session in its last week, put a signed-out cookie back in KV
+ * for thirty days. The row decides, in the same statement that moves it.
+ */
 export async function extend(env, hash) {
-  const expires = Math.floor(Date.now() / 1000) + TTL;
-  await env.DB.prepare(`UPDATE sessions SET expires_at = ? WHERE sid_hash = ?`)
-    .bind(expires, hash).run();
-  const uid = await env.DB.prepare(
-    `SELECT user_id FROM sessions WHERE sid_hash = ?`).bind(hash).first();
-  if (uid) await env.SESSIONS.put(kvKey(hash), packCache(uid.user_id, expires),
-                                  { expirationTtl: TTL });
+  const now = Math.floor(Date.now() / 1000);
+  const expires = now + TTL;
+  const row = await env.DB.prepare(
+    `UPDATE sessions SET expires_at = ?
+      WHERE sid_hash = ? AND revoked_at IS NULL AND expires_at > ?
+      RETURNING user_id`).bind(expires, hash, now).first();
+  if (!row) return null;
+  await env.SESSIONS.put(kvKey(hash), packCache(row.user_id, expires),
+                         { expirationTtl: TTL });
   return expires;
 }
 
