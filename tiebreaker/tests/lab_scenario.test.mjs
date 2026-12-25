@@ -22,18 +22,20 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
+import { openSeason } from "./open_season.mjs";
 
 const SITE = path.join(path.dirname(fileURLToPath(import.meta.url)), "..",
                        "site");
 
 // Out of the built page rather than rebuilt here, so this runs against what
 // actually deploys -- the same reason race_client.test.mjs reads it there.
+// Wound back to midseason, because a finished one has nothing left to pick.
 function livePayload() {
   const html = fs.readFileSync(path.join(SITE, "lab.html"), "utf8");
   const m = html.match(
     /<script id=payload type=application\/json>([\s\S]*?)<\/script>/);
   assert.ok(m, "no payload in site/lab.html");
-  return JSON.parse(m[1]);
+  return openSeason(JSON.parse(m[1]));
 }
 
 /* Play games that have not been played, newest week first, and say which.

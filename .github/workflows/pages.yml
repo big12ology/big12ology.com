@@ -436,11 +436,24 @@ jobs:
                   continue
               if lock and 0 < lock - now < 8 * 86400:
                   soon.append((p, lock))
+          to_come = False
+          for p in glob.glob("data/games_*.json"):
+              for g in json.load(open(p)):
+                  if g.get("completed") or not g.get("start"):
+                      continue
+                  t = datetime.datetime.fromisoformat(
+                      g["start"].replace("Z", "+00:00")).timestamp()
+                  to_come = to_come or 0 < t - now < 8 * 86400
           if soon:
               p, lock = soon[0]
               when = datetime.datetime.fromtimestamp(
                   lock, datetime.timezone.utc).strftime("%a %d %b %H:%M UTC")
               print(f"slate ready: {p} locks {when}")
+          elif not to_come:
+              # Every run after the title game warned about a refresh that had
+              # nothing left to publish. A warning that is always there is one
+              # nobody reads the week it means something.
+              print("no slate, and no game in the next 8 days to put on one")
           else:
               print("::warning::no pick'em slate locks in the next 8 days — "
                     "the weekly refresh may have failed, and the game has no "

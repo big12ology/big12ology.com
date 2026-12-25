@@ -13,6 +13,7 @@ import fs from "node:fs";
 import path from "node:path";
 import vm from "node:vm";
 import { fileURLToPath } from "node:url";
+import { openSeason } from "./open_season.mjs";
 
 const SITE = path.join(path.dirname(fileURLToPath(import.meta.url)), "..",
                        "site");
@@ -295,7 +296,7 @@ test("a decided season reads as Settled, an open one does not", () => {
   assert.equal(decided.chaos.label, "Settled");
   assert.equal(decided.chaos.score, 0);
 
-  const payload = payloadFor(null);
+  const payload = openSeason(payloadFor(null));
   const open = api.B12Race.computeSync(
     payload.games.map((g) => ({ ...g })), { payload, nSims: 300 });
   assert.ok(open.chaos.score > decided.chaos.score,
@@ -409,7 +410,7 @@ test("a contested berth is split by the size of the tie, not in half", () => {
 
 test("the ensemble margin is the mean of the published favourites", () => {
   const api = loadClient();
-  const payload = payloadFor(null);
+  const payload = openSeason(payloadFor(null));
   const margins = api.B12Race.ensembleMargins(payload);
   // The RATING systems, not every key in payload.favorites — that object
   // also holds their blend and the market, and neither belongs in a mean of
