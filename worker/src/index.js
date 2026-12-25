@@ -16,7 +16,7 @@ import * as session from "./session.js";
 import {
   SESSION_COOKIE, STATE_COOKIE, clear, parseCookies, safeReturn, serialize,
 } from "./cookies.js";
-import { importWeek } from "./slate.js";
+import { importWeek, settledWeeks } from "./slate.js";
 import { fetchScores, scoreAll } from "./scoring.js";
 import { sweepEspn, sweepKickoffs } from "./espn.js";
 import { jobsAt, anyJob, weekNeedsOpening } from "./schedule.js";
@@ -685,8 +685,10 @@ export default {
       // pick'em week would simply not exist: no slate, no picks, nothing to
       // say anything was missing.
       const MAX_WEEK = 25;
+      const settled = await settledWeeks(env, season);
       let misses = 0, imported = 0;
       for (let w = 0; w <= MAX_WEEK && misses < 2; w++) {
+        if (settled.has(w)) { misses = 0; imported++; continue; }
         const r = await importWeek(env, season, w);
         if (!r.ok) {
           misses++;

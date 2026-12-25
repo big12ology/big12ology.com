@@ -7,7 +7,7 @@
 
 import test from "node:test";
 import assert from "node:assert/strict";
-import { importWeek, currentWeek, readSlate } from "../src/slate.js";
+import { importWeek, currentWeek, readSlate, settledWeeks } from "../src/slate.js";
 import { take, LIMITS } from "../src/ratelimit.js";
 import { makeEnv, seedWeek, forceLock, NOW, HOUR } from "./helpers/env.js";
 
@@ -100,6 +100,45 @@ const PLAYED = (over = {}) => ({
       kickoff_at: T0 - 2 * HOUR, spread_x2: -7, spread_raw: -3.5, books: 4 },
   ],
   ...over,
+});
+
+test("a file whose lock is later than ours still lands, and keeps our lock",
+     async () => {
+  // sweepKickoffs moves a lock earlier in the database only. The next changed
+  // file still carries the old, later one, and used to abort on
+  // weeks_lock_monotonic: the week took no more lines for the rest of its life.
+  const env = makeEnv();
+  let stop = serving(WEEK());
+  try { await importWeek(env, 2026, 4); } finally { stop(); }
+  env.raw.prepare("UPDATE weeks SET lock_at = ? WHERE week = 4")
+    .run(T0 + 46 * HOUR);
+
+  const later = WEEK();
+  later.games[1].spread_x2 = 5;
+  stop = serving(later);
+  try {
+    const r = await importWeek(env, 2026, 4);
+    assert.equal(r.ok, true, r.reason);
+  } finally { stop(); }
+  assert.equal(env.raw.prepare(
+    "SELECT spread_x2 s FROM slate_games WHERE game_id=902").get().s, 5);
+  assert.equal(env.raw.prepare(
+    "SELECT lock_at l FROM weeks WHERE week=4").get().l, T0 + 46 * HOUR);
+});
+
+test("a week is settled once scored and a week past its last kickoff",
+     async () => {
+  const env = makeEnv();
+  const stop = serving(WEEK());
+  try { await importWeek(env, 2026, 4); } finally { stop(); }
+  const last = T0 + 50 * HOUR, week = 7 * 24 * HOUR;
+  assert.deepEqual([...await settledWeeks(env, 2026, "cfb", last + week + 1)], [],
+    "never scored, so still fetched");
+  env.raw.prepare("UPDATE weeks SET scored_at = ? WHERE week = 4").run(last);
+  assert.deepEqual([...await settledWeeks(env, 2026, "cfb", last + week)], []);
+  assert.deepEqual([...await settledWeeks(env, 2026, "cfb", last + week + 1)], [4]);
+  assert.deepEqual([...await settledWeeks(env, 2026, "wbb", last + week + 1)], [],
+    "another league's weeks are its own");
 });
 
 test("a kickoff that has not happened yet can be corrected", async () => {
