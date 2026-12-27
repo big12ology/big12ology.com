@@ -310,3 +310,13 @@ test("basketball reveals each game's room at its own tip", async () => {
     "/api/consensus?league=mbb&games=901,902")).json();
   assert.deepEqual(Object.keys(con.games), ["901"]);
 });
+
+test("a football season outlives New Year's Day and turns over in June", () => {
+  const at = (iso) => L.seasonOf({}, "cfb", Date.parse(iso));
+  assert.equal(at("2026-12-31T23:59:59Z"), 2026);
+  assert.equal(at("2027-01-01T00:00:00Z"), 2026,
+    "the boards must still find the season that just finished");
+  assert.equal(at("2027-05-31T23:59:59Z"), 2026);
+  assert.equal(at("2027-06-01T00:00:00Z"), 2027);
+  assert.equal(L.seasonOf({ SEASON: "2025" }, "cfb"), 2025);
+});

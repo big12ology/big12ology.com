@@ -16,12 +16,13 @@ import * as session from "./session.js";
 import {
   SESSION_COOKIE, STATE_COOKIE, clear, parseCookies, safeReturn, serialize,
 } from "./cookies.js";
-import { importWeek } from "./slate.js";
+import { importWeek, settledWeeks } from "./slate.js";
 import { fetchScores, scoreAll } from "./scoring.js";
 import { sweepEspn, sweepKickoffs } from "./espn.js";
 import { jobsAt, anyJob, weekNeedsOpening } from "./schedule.js";
 import { HOOPS_LEAGUES, sweepLeague } from "./hoops.js";
 import * as bracket from "./bracket.js";
+import { seasonOf } from "./league.js";
 
 const { json, fail } = api;
 
@@ -361,15 +362,20 @@ async function handle(req, env, ctx) {
 
   // ------------------------------------------------------------ needs a user
 
-  const user = await session.read(env, rawSession);
+  let user = await session.read(env, rawSession);
 
   // Re-issue only when the session is close to expiring. A sliding expiry that
   // wrote on every request would spend the KV free tier's daily budget in an
   // afternoon.
   let refresh = null;
   if (user && user.expiresAt && session.stale(user.expiresAt)) {
-    await session.extend(env, user.hash);
-    refresh = serialize(SESSION_COOKIE, rawSession, { maxAge: session.TTL });
+    // Null means the row says this session is over and only the cache had not
+    // heard, so the request is a signed-out one.
+    if (await session.extend(env, user.hash)) {
+      refresh = serialize(SESSION_COOKIE, rawSession, { maxAge: session.TTL });
+    } else {
+      user = null;
+    }
   }
 
   const withRefresh = (res) => {
@@ -565,7 +571,7 @@ export default {
    * reason: a slate that landed since the last tick is the answer.
    */
   async scheduled(event, env, ctx) {
-    const season = Number(env.SEASON || new Date().getUTCFullYear());
+    const season = seasonOf(env, "cfb");
 
     // WHICH SLOT, AND WHETHER THIS IS ONE AT ALL.
     //
@@ -679,8 +685,10 @@ export default {
       // pick'em week would simply not exist: no slate, no picks, nothing to
       // say anything was missing.
       const MAX_WEEK = 25;
+      const settled = await settledWeeks(env, season);
       let misses = 0, imported = 0;
       for (let w = 0; w <= MAX_WEEK && misses < 2; w++) {
+        if (settled.has(w)) { misses = 0; imported++; continue; }
         const r = await importWeek(env, season, w);
         if (!r.ok) {
           misses++;

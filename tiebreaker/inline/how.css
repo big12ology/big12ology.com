@@ -1,16 +1,19 @@
 :root {
   --bg: #f6f4ef; --panel: #ffffff; --ink: #1a1c20; --dim: #666d7b;
   --line: #e2ddd2; --accent: #0B6E77; --accent2: #003087;
+  --ok: #136536; --warn: #b45309;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #14161a; --panel: #1d2026; --ink: #e8e6e1; --dim: #9aa0aa;
     --line: #2e323a; --accent: #3FC7CE; --accent2: #7aa2ff;
+    --ok: #4ade80; --warn: #fbbf24;
   }
 }
 :root[data-theme="dark"] {
     --bg: #14161a; --panel: #1d2026; --ink: #e8e6e1; --dim: #9aa0aa;
     --line: #2e323a; --accent: #3FC7CE; --accent2: #7aa2ff;
+    --ok: #4ade80; --warn: #fbbf24;
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--ink);
@@ -53,14 +56,16 @@ table.models th { font-size: var(--t-meta); text-transform: uppercase;
   padding: 6px 10px 10px 2px; }
 .tname { letter-spacing: -.01em; }
 .vs { color: var(--dim); font-weight: 400; font-size: var(--t-subhead); padding: 0 6px; }
-.seed { display: inline-block; background: var(--accent); color: #fff;
+.seed { display: inline-block; background: var(--accent); color: var(--panel);
   border-radius: 6px; font-size: var(--t-label); width: 22px; height: 22px;
   line-height: 22px; text-align: center; vertical-align: 3px;
   margin-right: 4px; }
 .badge { font-size: var(--t-fine); border-radius: 20px; padding: 2px 9px;
   vertical-align: 1px; font-weight: 600; letter-spacing: .03em; }
-.badge.ok { background: #13653626; color: #136536; }
-.badge.warn { background: #b4530926; color: #b45309; }
+.badge.ok { background: color-mix(in srgb, var(--ok) 15%, transparent);
+  color: var(--ok) }
+.badge.warn { background: color-mix(in srgb, var(--warn) 15%, transparent);
+  color: var(--warn) }
 /* One tile, both themes — see the note on .mark in the main sheet. */
 .mark { vertical-align: -3px; margin-right: 7px; object-fit: contain;
   background: #f0ede6; border-radius: 4px; padding: 2px; }

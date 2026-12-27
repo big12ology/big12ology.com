@@ -23,7 +23,8 @@
 set -euo pipefail
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-SEASON="${1:-$(date -u +%Y)}"
+# The season turns in June, as it does for build.py and the Worker.
+SEASON="${1:-$(date -u -d '5 months ago' +%Y)}"
 DB=b12_pickem
 
 cd "$ROOT/worker"

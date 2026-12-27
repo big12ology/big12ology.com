@@ -39,7 +39,7 @@ export const fail = (error, status = 400, extra = {}) =>
 const RENAME_DAYS = 30;
 
 function season(env) {
-  return Number(env.SEASON || new Date().getUTCFullYear());
+  return L.seasonOf(env, L.DEFAULT);
 }
 
 /** A week from the query string, or the current one. */
@@ -183,9 +183,17 @@ export async function deleteMe(env, user) {
   await env.DB.batch([
     env.DB.prepare(`DELETE FROM identities WHERE user_id = ?`).bind(user.userId),
     env.DB.prepare(
-      `UPDATE users SET display_name = ?, display_norm = ?, status = 'active',
+      // A ban outlives the account. This set everybody to 'active', which put a
+      // banned player's picks back on the public boards for pressing delete.
+      `UPDATE users SET display_name = ?, display_norm = ?,
+                        status = CASE WHEN status IN ('banned', 'shadowbanned')
+                                      THEN status ELSE 'active' END,
                         signup_ip_hash = NULL, signup_asn = NULL
         WHERE id = ?`).bind(anon, anon, user.userId),
+    // Every name they went by, which was the link left standing: the rows are
+    // keyed to the same id the kept picks are.
+    env.DB.prepare(`DELETE FROM name_history WHERE user_id = ?`)
+      .bind(user.userId),
     env.DB.prepare(
       `UPDATE sessions SET ip_hash = NULL, ua_hash = NULL WHERE user_id = ?`)
       .bind(user.userId),

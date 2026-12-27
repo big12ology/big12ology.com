@@ -92,7 +92,9 @@ def status_items(games, year, overrides):
     res = engine.clinch_analyze(games, overrides)
     last_game = {}
     for g in games:
-        if not g["completed"] or not g["start"]:
+        # Not the title game: a berth is clinched before it is used, and
+        # counting it re-dated both clinches to an hour after the final.
+        if not g["completed"] or not g["start"] or g.get("ccg"):
             continue
         for t in (g["home"], g["away"]):
             last_game[t] = max(last_game.get(t, ""), g["start"])
@@ -144,7 +146,7 @@ def weekly_wraps(games, year, systems, overrides):
         cx = engine.chaos_index(rows, cl, od)
         leaders = sorted(
             ((v["p_ccg"], t) for t, v in od.items()
-             if not t.startswith("_")),
+             if not t.startswith("_") and v["p_ccg"] > 0),
             reverse=True)[:3]
         lead_txt = ", ".join(f"{t} {p:.0%}" for p, t in leaders)
         items.append({

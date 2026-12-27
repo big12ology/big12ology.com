@@ -159,15 +159,16 @@ print(f"2025: all {len(seen)} games land in exactly one week")
 # --- unpickable games are shown, not dropped -------------------------------
 
 games26, lines26 = load(2026), lines(2026)
-# Not the auto-selected week: 2026 opens with the single Dublin game, and it
-# happens to be one of the seven with a line. Take a week that is actually
-# mixed — with lines for 7 of 120 games, most of the season qualifies.
+# Take the lines off half the games rather than look for a week the market has
+# not reached. In August it had priced 7 of 120 and any week would do; by the
+# end of the season it has priced every one, there is no such week, and this
+# file failed on data that was simply complete.
+lines26 = {k: v for k, v in lines26.items() if int(k) % 2}
 weeks26 = sorted({pickem.week_of(g, 2026) for g in games26} - {None})
 mixed = [pickem.build_slate(2026, games26, lines26, week=w) for w in weeks26]
 w26 = next((s for s in mixed if s["game_count"] > s["pickable_count"]), None)
 check(w26 is not None,
-      "2026 has lines for only 7 of 120 games — some week must have "
-      "unpickable rows to show")
+      "with half the lines removed some week must have unpickable rows")
 noline = [e for e in w26["games"] if e.get("unpickable")]
 check(all("spread_x2" in e and e["spread_x2"] is None for e in noline),
       "an unpickable game must still carry an explicit null spread")

@@ -67,3 +67,20 @@ test("entries written before the expiry was cached still authenticate", async ()
   assert.equal(session.stale(got.expiresAt), false,
     "and an unknown expiry is not treated as due");
 });
+
+test("a revoked session cannot be renewed out of the cache", async () => {
+  const env = makeEnv();
+  seedUser(env, "U4");
+  const { raw, hash } = await session.create(env, "U4");
+  const soon = NOW() + 3600;
+  env.raw.prepare(`UPDATE sessions SET expires_at = ? WHERE sid_hash = ?`)
+    .run(soon, hash);
+  await session.revoke(env, hash);
+  // Another edge, which has not heard about the sign-out yet.
+  await env.SESSIONS.put(`sess:${hash}`, `U4:${soon}`);
+
+  assert.equal(await session.extend(env, hash), null, "nothing to extend");
+  assert.equal(await env.SESSIONS.get(`sess:${hash}`), `U4:${soon}`,
+    "and the stale entry was not given another thirty days");
+  assert.equal(await session.read(env, raw, { strict: true }), null);
+});

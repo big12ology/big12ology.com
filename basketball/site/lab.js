@@ -46,7 +46,7 @@
     return Math.round(p * 100) + "%";
   }
   function heat(p) {
-    return "background:color-mix(in srgb, var(--accent) " + Math.round(p * 70) + "%, transparent)";
+    return "background:color-mix(in srgb, var(--accent) " + Math.round(p * 45) + "%, transparent)";
   }
   function runs(list) {
     var out = [], run = [];

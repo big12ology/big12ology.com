@@ -50,7 +50,8 @@ jobs:
         run: |
           set -e
           fail=0
-          for p in / /season/ /schedule/ /basketball/ /attendance/ /pools/; do
+          for p in / /season/ /schedule/ /basketball/ \
+                   /womens-basketball/ /attendance/ /pools/; do
             c=$(curl -s -o /dev/null -w '%{http_code}' --max-time 20 \
                   "https://big12ology.com$p" || echo 000)
             echo "  $p -> $c"

@@ -85,15 +85,20 @@ export async function importWeek(env, season, week, league = DEFAULT) {
   const now = Math.floor(Date.now() / 1000);
   const stmts = [];
 
-  // The week row. lock_at is guarded by weeks_lock_monotonic, so an upstream
-  // file that somehow pushed the lock later will abort the batch rather than
-  // reopen a week that has already started.
+  // The week row. A lock only ever moves earlier, so a file whose lock is
+  // later than ours keeps ours, as bracket.js does. It must not be written as
+  // an honest attempt for weeks_lock_monotonic to refuse: sweepKickoffs pulls
+  // a lock earlier than the file knows about, and from then on every changed
+  // file would abort its whole batch and the week's new lines never arrive.
   stmts.push(env.DB.prepare(
     `INSERT INTO weeks (league, season, week, status, published_at, lock_at,
                         game_count, pickable_count, source_sha256)
      VALUES (?, ?, ?, 'published', ?, ?, ?, ?, ?)
      ON CONFLICT(league, season, week) DO UPDATE SET
-       lock_at        = excluded.lock_at,
+       lock_at        = CASE
+         WHEN weeks.lock_at IS NULL THEN excluded.lock_at
+         WHEN excluded.lock_at IS NULL THEN weeks.lock_at
+         ELSE MIN(weeks.lock_at, excluded.lock_at) END,
        game_count     = excluded.game_count,
        pickable_count = excluded.pickable_count,
        source_sha256  = excluded.source_sha256`)
@@ -171,6 +176,29 @@ export async function importWeek(env, season, week, league = DEFAULT) {
     return { ok: false, reason: String(e.message || e) };
   }
   return { ok: true, games: slate.games.length, hash };
+}
+
+// How long after its last kickoff a scored week is still fetched again.
+const SETTLED_AFTER = 7 * 86400;
+
+/**
+ * The weeks an import can skip: scored, and a week past their last kickoff.
+ *
+ * Every sweep used to fetch every week of the season to learn that its hash
+ * had not changed. By February the noon tick, which sweeps all three leagues,
+ * would have spent most of an invocation's subrequest allowance on finished
+ * weeks, with football and the heartbeat last in line for what was left.
+ */
+export async function settledWeeks(env, season, league = DEFAULT,
+                                   now = Math.floor(Date.now() / 1000)) {
+  const { results } = await env.DB.prepare(
+    `SELECT w.week FROM weeks w
+      WHERE w.league = ? AND w.season = ? AND w.scored_at IS NOT NULL
+        AND (SELECT MAX(g.kickoff_at) FROM slate_games g
+              WHERE g.league = w.league AND g.season = w.season
+                AND g.week = w.week) < ?`)
+    .bind(league, season, now - SETTLED_AFTER).all();
+  return new Set((results || []).map((r) => r.week));
 }
 
 export function isLocked(week, now = Math.floor(Date.now() / 1000)) {

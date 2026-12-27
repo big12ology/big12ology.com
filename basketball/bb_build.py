@@ -500,8 +500,11 @@ def odds(p, certain_in=False, certain_out=False):
 
 
 def heat(p):
-    """A cell's shade, from nothing to the accent at certainty."""
-    return f"background:color-mix(in srgb, var(--accent) {round(p * 70)}%, transparent)"
+    """A cell's shade, from nothing to the accent at certainty. It stops at 45%
+    because the number is printed on it: at 70 a near-certainty in the dark
+    theme was light text on lit teal, 3:1, the cells most worth reading.
+    site/lab.js shades the same way."""
+    return f"background:color-mix(in srgb, var(--accent) {round(p * 45)}%, transparent)"
 
 
 def model_note(model, sim):
@@ -868,13 +871,24 @@ def game_body(d, st, sim, model, g):
     head += "</div>"
 
     # The two teams as they stand.
+    started = any(x["conf"] and x["final"] for x in d["games"])
     rows = []
     for t in (away, home):
-        ow, ol = overall(d["games"], t)
         r = big12_record(st, t)
-        b12 = f"{r['w']}–{r['l']}, seeded {r['seed']} today" if r else "—"
+        # Only a Big 12 team's whole schedule is in the data. A visitor's
+        # "overall" here would count just the games it played against this
+        # conference, which had Fordham at 0–1 in December. And nobody is
+        # seeded before the first conference game: the team page and the
+        # standings already hold it back until then.
+        if r:
+            ow, ol = overall(d["games"], t)
+            rec = f"{ow}–{ol}"
+            b12 = f"{r['w']}–{r['l']}" + (
+                f", seeded {r['seed']} today" if started else "")
+        else:
+            rec = b12 = "—"
         rows.append(f"<tr><td class=teamcell>{name(t, teams, 18, up)}</td>"
-                    f"<td>{ow}–{ol}</td><td>{b12}</td></tr>")
+                    f"<td>{rec}</td><td>{b12}</td></tr>")
     teams_card = (f"<div class=card><h2>The two teams</h2><div class=tablewrap>"
                   f"<table class=stbl><thead><tr><th>Team</th><th>Overall</th>"
                   f"<th>Big 12</th></tr></thead><tbody>{''.join(rows)}</tbody>"

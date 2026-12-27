@@ -78,6 +78,13 @@ def season(year):
         check(final.get(r["team"]) == (r["conf_w"], r["conf_l"]),
               f"{year}: final frame has {r['team']} at {final.get(r['team'])}, "
               f"standings say {r['conf_w']}-{r['conf_l']}")
+    # Overall too, and it is the one that catches the title game: that is a
+    # week after the last conference frame and decides no conference record.
+    overall = {r["t"]: (r["ow"], r["ol"]) for r in frames[-1]["right"]}
+    for r in rows:
+        check(overall.get(r["team"]) == (r["overall_w"], r["overall_l"]),
+              f"{year}: final frame has {r['team']} {overall.get(r['team'])} "
+              f"overall, standings say {r['overall_w']}-{r['overall_l']}")
     order = [r["t"] for r in frames[-1]["right"]][:len(rows)]
     check(order == [r["team"] for r in rows],
           f"{year}: final frame order differs from the standings")

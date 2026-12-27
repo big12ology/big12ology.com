@@ -20,6 +20,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import worker from "../src/index.js";
+import * as api from "../src/api.js";
 import * as session from "../src/session.js";
 import { SESSION_COOKIE } from "../src/cookies.js";
 import { makeEnv, seedUser, seedWeek, NOW } from "./helpers/env.js";
@@ -148,4 +149,22 @@ test("the ordinary reads stay cheap and keep using the cache", async () => {
   assert.equal(d1Reads, 0,
     `${d1Reads} session lookups hit D1 on ordinary reads; the cache should ` +
     `answer them`);
+});
+
+test("deleting an account takes its old names, and does not lift a ban", async () => {
+  const env = makeEnv();
+  seedUser(env, "U8", { name: "Loud Name", status: "banned" });
+  env.raw.prepare(
+    `INSERT INTO name_history (user_id, display_norm, display_name, set_at)
+     VALUES ('U8', 'loud name', 'Loud Name', 1)`).run();
+  const { hash } = await session.create(env, "U8");
+  const r = await api.deleteMe(env, { userId: "U8", hash });
+  assert.equal(r.status, 200);
+  const u = env.raw.prepare(
+    `SELECT display_name, status FROM users WHERE id = 'U8'`).get();
+  assert.match(u.display_name, /^deleted-/);
+  assert.equal(u.status, "banned", "delete must not put a banned card back up");
+  assert.equal(env.raw.prepare(
+    `SELECT COUNT(*) AS n FROM name_history WHERE user_id = 'U8'`).get().n, 0,
+    "the old name is a link between the kept picks and the person");
 });

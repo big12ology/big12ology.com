@@ -68,7 +68,7 @@ irreplaceable: who signed up and what they picked. Everything else replays.
 ```bash
 cd worker
 npm ci
-npm test                    # node --test, 287 tests, no network
+npm test                    # node --test, no network
 npx wrangler dev            # local, against a local D1
 npm run migrate:local       # apply migrations to the local D1
 ```

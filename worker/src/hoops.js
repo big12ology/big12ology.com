@@ -10,7 +10,7 @@
 // on the noon heartbeat. Never fatal to anything else: a league with nothing
 // published costs two 404s and stops.
 
-import { importWeek } from "./slate.js";
+import { importWeek, settledWeeks } from "./slate.js";
 import { fetchScores, scoreAll } from "./scoring.js";
 import { sweepEspn, sweepKickoffs } from "./espn.js";
 import { seasonOf } from "./league.js";
@@ -24,8 +24,10 @@ const MAX_WEEK = 20;
 export async function sweepLeague(env, league, now = Math.floor(Date.now() / 1000)) {
   const season = seasonOf(env, league, now * 1000);
   let misses = 0, imported = 0;
+  const settled = await settledWeeks(env, season, league, now);
   // From 1, with one missing week tolerated, as the football walk does.
   for (let w = 1; w <= MAX_WEEK && misses < 2; w++) {
+    if (settled.has(w)) { misses = 0; imported++; continue; }
     const r = await importWeek(env, season, w, league);
     if (!r.ok) {
       misses++;

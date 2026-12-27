@@ -68,6 +68,10 @@ const RESCHEDULE = 36 * 3600;
 // scoreboard is asked for: without it one stray far-future row would turn a
 // single call into a request for half a season.
 const HORIZON = 14 * 86400;
+// Basketball plays most nights, so two weeks of it is sixteen dates and
+// sixteen requests, for each of two leagues, in one tick. It is swept daily,
+// and a week ahead is every game several times over before it tips.
+const HOOPS_HORIZON = 7 * 86400;
 
 /** Where a league's kept finals live in KV. Football keeps the key it had. */
 export function espnKey(season, league = DEFAULT) {
@@ -229,7 +233,8 @@ export async function sweepKickoffs(env, season,
   const { results: games } = await env.DB.prepare(
     `SELECT game_id, week, kickoff_at FROM slate_games
       WHERE league = ? AND season = ? AND kickoff_at > ? AND kickoff_at < ?`)
-    .bind(league, season, now, now + HORIZON).all();
+    .bind(league, season, now,
+          now + (league === DEFAULT ? HORIZON : HOOPS_HORIZON)).all();
   if (!games || !games.length) return { skipped: "nothing_upcoming" };
 
   const kicks = games.map((g) => g.kickoff_at);

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate site/history.html — Big 12 tie archaeology, 2011-2025.
+"""Generate site/history.html — Big 12 tie archaeology, 2011-2026.
 
 Every final-standings tie in the modern (post-division) Big 12, broken by
 this site's engine. Honest framing: the engine implements the CURRENT
@@ -22,7 +22,7 @@ from build import esc, logo_img, tie_headline
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 HIST = os.path.join(HERE, "history")
-FIRST, LAST = 2011, 2025
+FIRST, LAST = 2011, 2026
 
 # What actually happened. 2011-2016: no championship game — the conference
 # awarded shared titles on record alone (tiebreakers only picked BCS/CFP
@@ -214,7 +214,7 @@ def ladder_section(all_stats):
     return f"""<div class=card id=ladderdepth>
 <h2>How far down it has gone</h2>
 <p>Each tie is counted once here, by the <em>deepest</em> step it needed —
-not by every step it touched. {len(walks)} tie groups, 2011&#8211;2025.</p>
+not by every step it touched. {len(walks)} tie groups, {FIRST}&#8211;{LAST}.</p>
 <div class="tablescroll scrollbox"><table class="laddertable stepdepth">
 <thead><tr><th colspan=2>Step that finished it</th><th>Ties</th></tr></thead>
 <tbody>{dist}</tbody></table></div>
@@ -247,7 +247,7 @@ turns on step six, the answer to "why this team?" is a number nobody outside
 the transaction can see.</p>
 <p>Step seven is a coin toss, which is at least honest about being
 arbitrary.</p>
-<p class=note>In {len(walks)} tie groups across fifteen seasons, step six has
+<p class=note>In {len(walks)} tie groups across {LAST - FIRST + 1} seasons, step six has
 {'<b>never been reached</b>' if 'f' in never else 'been reached'}. The
 deepest any tie has gone is <b>({walks[0][1]}) {esc(STEP_NAMES[walks[0][1]])}
 </b>{f", which has settled {reached_e} of them" if reached_e else ""} — one
@@ -315,11 +315,12 @@ records are level, the standings have stopped being the answer.</p>
 ten conference games in the same standings, so nothing that season can be
 compared to another one — it is excluded from every analysis on this site
 rather than shown with a caveat.</p>
-<p class=note>Two formats sit in this table. Through 2016 this was a
+<p class=note>Three formats sit in this table. Through 2022 this was a
 ten&#8209;team round robin — nine games meant everyone played everyone, and
-the record was a complete account. From 2024 it is sixteen teams playing
-nine of a possible fifteen, so the same 9&#8209;game denominator now
-describes two teams who did not face the same league.</p>
+the record was a complete account. In 2023 it was fourteen teams, and from
+2024 it is sixteen playing nine of a possible fifteen, so the same
+9&#8209;game denominator now describes two teams who did not face the same
+league.</p>
 </div>"""
 
 
