@@ -4963,11 +4963,10 @@
   "venue_id": 201,
   "city": "Lubbock",
   "state": "TX",
-  "attendance": null,
+  "attendance": 12785,
   "espn": "401921138",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373278,
@@ -4988,11 +4987,10 @@
   "venue_id": 8,
   "city": "Tucson",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 13564,
   "espn": "401909749",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376195,
