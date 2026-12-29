@@ -4998,10 +4998,10 @@
   "tbd": false,
   "home": "Houston",
   "away": "Texas A&M-Corpus Christi",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 95,
+  "ap": 58,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5014,7 +5014,8 @@
   "attendance": null,
   "espn": "401925102",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376221,
@@ -5022,10 +5023,10 @@
   "tbd": false,
   "home": "Oklahoma State",
   "away": "Houston Christian",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 87,
+  "ap": 52,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5038,7 +5039,8 @@
   "attendance": null,
   "espn": "401919046",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376207,
