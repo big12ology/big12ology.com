@@ -5011,11 +5011,10 @@
   "venue_id": 3,
   "city": "Houston",
   "state": "TX",
-  "attendance": null,
+  "attendance": 7035,
   "espn": "401925102",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376221,
@@ -5036,11 +5035,10 @@
   "venue_id": 175,
   "city": "Stillwater",
   "state": "OK",
-  "attendance": null,
+  "attendance": 5804,
   "espn": "401919046",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376207,
@@ -5061,11 +5059,10 @@
   "venue_id": 14,
   "city": "Cincinnati",
   "state": "OH",
-  "attendance": null,
+  "attendance": 10917,
   "espn": "401921752",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373294,
@@ -5086,11 +5083,10 @@
   "venue_id": 332,
   "city": "Waco",
   "state": "TX",
-  "attendance": null,
+  "attendance": 4987,
   "espn": "401909758",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373277,
@@ -5111,11 +5107,10 @@
   "venue_id": 202,
   "city": "Manhattan",
   "state": "KS",
-  "attendance": null,
+  "attendance": 6597,
   "espn": "401909806",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373291,
@@ -5136,11 +5131,10 @@
   "venue_id": 1,
   "city": "Lawrence",
   "state": "KS",
-  "attendance": null,
+  "attendance": 15300,
   "espn": "401909795",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373292,
@@ -5161,11 +5155,10 @@
   "venue_id": 4,
   "city": "Ames",
   "state": "IA",
-  "attendance": null,
+  "attendance": 13956,
   "espn": "401909782",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373293,
@@ -5186,11 +5179,10 @@
   "venue_id": 176,
   "city": "Boulder",
   "state": "CO",
-  "attendance": null,
+  "attendance": 4659,
   "espn": "401909770",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376220,
@@ -5211,11 +5203,10 @@
   "venue_id": 150,
   "city": "Fort Worth",
   "state": "TX",
-  "attendance": null,
+  "attendance": 6278,
   "espn": "401919055",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376211,
@@ -5236,11 +5227,10 @@
   "venue_id": 203,
   "city": "Tempe",
   "state": "AZ",
-  "attendance": null,
+  "attendance": 6379,
   "espn": "401920958",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 373286,
@@ -5261,11 +5251,10 @@
   "venue_id": 173,
   "city": "Salt Lake City",
   "state": "UT",
-  "attendance": null,
+  "attendance": 5290,
   "espn": "401911344",
   "hseed": null,
-  "aseed": null,
-  "src": "espn"
+  "aseed": null
  },
  {
   "id": 376306,
