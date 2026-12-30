@@ -5073,10 +5073,10 @@
   "tbd": false,
   "home": "Baylor",
   "away": "Mississippi Valley State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 112,
+  "ap": 49,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5089,7 +5089,8 @@
   "attendance": null,
   "espn": "401909758",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373277,
