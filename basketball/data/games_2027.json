@@ -5223,10 +5223,10 @@
   "tbd": false,
   "home": "Arizona State",
   "away": "Southern Illinois",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 92,
+  "ap": 71,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5239,7 +5239,8 @@
   "attendance": null,
   "espn": "401920958",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373286,
