@@ -5098,10 +5098,10 @@
   "tbd": false,
   "home": "Kansas State",
   "away": "Omaha",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 76,
+  "ap": 59,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5114,7 +5114,8 @@
   "attendance": null,
   "espn": "401909806",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373291,
@@ -5122,10 +5123,10 @@
   "tbd": false,
   "home": "Kansas",
   "away": "New Orleans",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 93,
+  "ap": 58,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5138,7 +5139,8 @@
   "attendance": null,
   "espn": "401909795",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373292,
@@ -5146,10 +5148,10 @@
   "tbd": false,
   "home": "Iowa State",
   "away": "New Hampshire",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 97,
+  "ap": 41,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5162,7 +5164,8 @@
   "attendance": null,
   "espn": "401909782",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 373293,
@@ -5170,10 +5173,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "Denver",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 73,
+  "ap": 66,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5186,7 +5189,8 @@
   "attendance": null,
   "espn": "401909770",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376220,
@@ -5194,10 +5198,10 @@
   "tbd": false,
   "home": "TCU",
   "away": "Oral Roberts",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 78,
+  "ap": 67,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5210,7 +5214,8 @@
   "attendance": null,
   "espn": "401919055",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376211,
