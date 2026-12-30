@@ -5248,10 +5248,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "Air Force",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 95,
+  "ap": 98,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": false,
   "tourney": false,
@@ -5264,7 +5264,8 @@
   "attendance": null,
   "espn": "401911344",
   "hseed": null,
-  "aseed": null
+  "aseed": null,
+  "src": "espn"
  },
  {
   "id": 376306,
