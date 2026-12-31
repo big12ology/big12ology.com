@@ -5987,10 +5987,10 @@
   "tbd": false,
   "home": "Iowa State",
   "away": "TCU",
-  "hp": 84,
-  "ap": 75,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -6006,8 +6006,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401922865,
@@ -6015,10 +6014,10 @@
   "tbd": false,
   "home": "Colorado",
   "away": "Arizona State",
-  "hp": 54,
-  "ap": 70,
-  "final": true,
-  "status": "final",
+  "hp": null,
+  "ap": null,
+  "final": false,
+  "status": "scheduled",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -6034,8 +6033,7 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ],
-  "src": "espn"
+  ]
  },
  {
   "id": 401922869,
