@@ -6043,10 +6043,10 @@
   "tbd": false,
   "home": "BYU",
   "away": "Kansas State",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 58,
+  "ap": 66,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -6062,7 +6062,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922872,
