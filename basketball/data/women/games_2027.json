@@ -5847,10 +5847,10 @@
   "tbd": false,
   "home": "Utah",
   "away": "Houston",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 89,
+  "ap": 82,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -5866,7 +5866,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922866,
@@ -5874,10 +5875,10 @@
   "tbd": false,
   "home": "Cincinnati",
   "away": "UCF",
-  "hp": null,
-  "ap": null,
-  "final": false,
-  "status": "scheduled",
+  "hp": 77,
+  "ap": 53,
+  "final": true,
+  "status": "final",
   "neutral": false,
   "conf": true,
   "tourney": false,
@@ -5893,7 +5894,8 @@
   "aseed": null,
   "tv": [
    "ESPN+"
-  ]
+  ],
+  "src": "espn"
  },
  {
   "id": 401922864,
